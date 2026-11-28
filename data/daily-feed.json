@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:38:28.966714+00:00",
+  "generated_at": "2026-11-28T23:45:33.264344+00:00",
   "items": [
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -112,9 +112,20 @@
       "kind": "news"
     },
     {
-      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-      "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
-      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-11-28",
       "category": "World",
@@ -123,12 +134,23 @@
       "kind": "news"
     },
     {
-      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-      "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+      "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-11-28",
-      "category": "Science",
+      "category": "Business",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-11-28",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -178,23 +200,12 @@
       "kind": "news"
     },
     {
-      "title": "Flu cases are rising - should you get a vaccine now?",
-      "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-11-28",
-      "category": "Science",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-      "summary": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
-      "date": "2026-11-28",
-      "category": "World",
+      "category": "Entertainment",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -211,12 +222,34 @@
       "kind": "news"
     },
     {
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "summary": "It offers thousands of victims the accountability they have been denied since the killings began.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "date": "2026-11-28",
+      "category": "Asia",
+      "subcategory": "",
+      "region": "Asia",
+      "kind": "news"
+    },
+    {
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "date": "2026-11-28",
       "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "date": "2026-11-28",
+      "category": "Science",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -247,6 +280,17 @@
       "title": "Pharmacies get new powers to swap prescriptions during shortages",
       "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
       "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "date": "2026-11-28",
+      "category": "Health",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Should I get a flu vaccine now?",
+      "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "date": "2026-11-28",
       "category": "Health",
@@ -299,9 +343,9 @@
       "kind": "news"
     },
     {
-      "title": "Wales end Nations Championship with hearty win over Japan",
-      "summary": "Wales end their year with another victory against Japan, winning 40-10 in a six-try display at the Allianz Stadium in Twickenham.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -310,7 +354,18 @@
       "kind": "news"
     },
     {
-      "title": "Whose Man Utd days look numbered? Player ratings",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-11-28",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
       "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -321,9 +376,9 @@
       "kind": "news"
     },
     {
-      "title": "GB miss out on Davis Cup final as Alcaraz stars for Spain",
-      "summary": "Great Britain are unable to give Leon Smith the perfect send-off as Davis Cup captain as Spain claim a 2-0 victory in the semi-finals.",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+      "title": "Difficult to be positive after Brentford loss - Pochettino",
+      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -332,9 +387,9 @@
       "kind": "news"
     },
     {
-      "title": "Are these three brothers British skiing's next family dynasty?",
-      "summary": "With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.",
-      "url": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss",
+      "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
+      "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -343,9 +398,9 @@
       "kind": "news"
     },
     {
-      "title": "Farrell says low Twickenham crowd for Ireland win 'a shame'",
-      "summary": "Ireland head coach Andy Farrell says it was a \"shame\" his side's Nations Championship victory over Australia was played in front of a low crowd at Twickenham's Allianz Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crn4kw7yp8jko?at_medium=RSS&at_campaign=rss",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -354,9 +409,9 @@
       "kind": "news"
     },
     {
-      "title": "Favourite Wendigo wins Gold Cup thriller at Newbury",
-      "summary": "Pre-race favourite Wendigo edges past Regent's Stroll in a thrilling sprint finish at Newbury to win the Gold Cup for jockey Gavin Sheehan.",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cmze7wyxy9yjo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch Saturday's Scottish Premiership highlights",
+      "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
+      "url": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -365,9 +420,9 @@
       "kind": "news"
     },
     {
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
+      "title": "Selby, Williams & Wilson progress at UK Championship",
+      "summary": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -376,9 +431,9 @@
       "kind": "news"
     },
     {
-      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-      "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -387,9 +442,9 @@
       "kind": "news"
     },
     {
-      "title": "Wales 40-10 Japan - highlights",
-      "summary": "Watch the best of the action as Wales round off their Nations Championship campaign with a 40-10 win against Japan.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=RSS&at_campaign=rss",
+      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -398,9 +453,9 @@
       "kind": "news"
     },
     {
-      "title": "Steelers overcome Rodgers drama with win over Broncos",
-      "summary": "Pittsburgh Steelers score 27 points to beat a toothless Denver Broncos side, following a drama-filled week during which they released starting quarterback Aaron Rodgers after publically criticising the franchise.",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=RSS&at_campaign=rss",
+      "title": "Ipswich and Villa extend winless runs with draw",
+      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -409,23 +464,23 @@
       "kind": "news"
     },
     {
-      "title": "Alcaraz sends Spain into Davis Cup final with dominant win against Fery",
-      "summary": "Carlos Alcaraz produces a dominant victory against Great Britain's Arthur Fery to send Spain into the final of the Davis Cup.",
-      "url": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region. The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "source": "The Guardian World",
       "date": "2026-11-28",
-      "category": "Sports",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
     },
     {
-      "title": "Europe-chasing Leeds can 'dream big' - Farke",
-      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "source": "The Guardian World",
       "date": "2026-11-28",
-      "category": "Sports",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -443,7 +498,7 @@
     },
     {
       "title": "Argentina fails to block oil drilling off Falkland Islands",
-      "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the seas (Itlos) on the grounds that the issue lay outside its jurisdiction. Continue reading...",
+      "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
       "source": "The Guardian World",
       "date": "2026-11-28",
@@ -454,7 +509,7 @@
     },
     {
       "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , nearly doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won at least nine of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
+      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
       "source": "The Guardian World",
       "date": "2026-11-28",
@@ -464,9 +519,9 @@
       "kind": "news"
     },
     {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday. Many still appeared to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: “Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
       "source": "The Guardian Business",
       "date": "2026-11-28",
       "category": "Business",
@@ -475,9 +530,9 @@
       "kind": "news"
     },
     {
-      "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-      "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief technology officer has said. The Department for Work and Pensions took down several systems that appeared to still be offline on Saturday morning. David Knott, who led government technology until December 2025, said much infrastructure was outdated, and underinvestment in defence and increasing sophistication of attacks meant it was only getting more vulnerable. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
       "source": "The Guardian Business",
       "date": "2026-11-28",
       "category": "Business",
@@ -574,6 +629,17 @@
       "kind": "news"
     },
     {
+      "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
+      "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief technology officer has said. The Department for Work and Pensions took down several systems that appeared to still be offline on Saturday morning. David Knott, who led government technology until December 2025, said much infrastructure was outdated, and underinvestment in defence and increasing sophistication of attacks meant it was only getting more vulnerable. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
+      "source": "The Guardian Technology",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Google told to cease building Belgian datacentre over lack of planning permit",
       "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval. “Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, told the public broadcaster RTBF . Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
@@ -596,9 +662,9 @@
       "kind": "research"
     },
     {
-      "title": "England v New Zealand: Nations Championship rugby union – live",
-      "summary": "U️pdates from third-place match; 4.40pm (GMT) start Get in touch: mail Lee about the game 4 mins . NZ have the ball back but are struggling to make ground due to the England defence getting up quick and truncating their attempts to play. It doens’t take long for the All Black to start looking a little tired in their carrying in the face of this. 2 mins. A pacier start from NZ as Jordie Barrett rattles Steward and dislodges the ball on halfway. Mo’unga drills a kick to Joseph’s wing and the England mand makes 3o metres on the run back before NZ are penalised in the ruck. Continue reading...",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/28/england-v-new-zealand-nations-championship-rugby-union-live",
+      "title": "Rennie praises ‘excellent’ New Zealand response while Itoje seeks consistency",
+      "summary": "‘It’s been an emotional tour,’ says All Blacks coach England captain says defeat puts ‘extra fuel in the fire’ Dave Rennie paid tribute to his squad, as New Zealand finished their season with a 26-8 win against England on their own patch. After a difficult tour, which featured at the start the death of their head of security, Logan Cadwallader, in the team hotel in Edinburgh, it was vital to be able to return home on a winning note. “The only option we had today was to front up and perform,” said Rennie. “The response was excellent. It’s been an emotional tour. We’ve played 13 out of 17 games away from home. Guys have spent a lot of time away",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/rennie-praises-excellent-new-zealand-response-while-itoje-seeks-consistency",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -607,9 +673,9 @@
       "kind": "news"
     },
     {
-      "title": "Ipswich Town v Aston Villa: Premier League – live",
-      "summary": "️⚽️ U️pdates from 5.30pm (GMT) kick-off at Portman Road ⚽️ Get in touch: mail Scott about the game Gary O’Neil’s turn for a chat with Sky. “Abdul Fatawu, Emersonn and Clarkie have provided moments for us this year … you need them … the structure is one thing but you need somebody to provide moments … they’ve been the most productive … let’s see what they can produce … we’ll have a go … another tough test for us … excellent side, excellent coach … big respect from us … we’re ready to go … let’s see what we can do.” Aston the Christmas Bear Unai Emery speaks to Sky Sports. “A clean sheet is very important [but] we need to score goals … this bal",
-      "url": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
+      "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+      "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar of yearning, a roar of defiance, but not, surely, a roar of expectation. Before long, the television cameras were cutting to Omar Berrada and Jason Wilcox in the stand, glum and glummer, sinking into their coats and trying to ignore the increasingly abusive criticism being hurled at them. By the end, Pochettino was walking off, hope dwindling after a second successiv",
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -618,9 +684,9 @@
       "kind": "news"
     },
     {
-      "title": "Qatar Grand Prix: Formula One qualifying – live",
-      "summary": "Updates from qualifying at Lusail International Circuit Get in touch: email Philip and follow us on BlueSky Today’s FP3 was a familiar story: Kimi Antonelli outpaced his teammate George Russell to top the times again in Saturday’s third and final Qatar Grand Prix free practice, completing a clean sweep of domination for Mercedes. The new world champion finished the session with a best lap in 1min 22.400sec to outpace Russell by 0.249, repeating the outcome of both Friday sessions as the new constructors’ champions reigned supreme. Kimi Antonelli ⁠was fastest under the floodlights in both Qatar Grand Prix practice sessions on Friday in a domin",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live",
+      "title": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+      "summary": "Unai Emery remains adamant that Aston Villa are going in the right direction, but acknowledged he was “a little bit worried” about another lead thrown away in their entertaining 2-2 draw at Ipswich. The result extended Villa’s winless run to seven matches. Villa deservedly went in front twice through Alysson and João Gomes during a one-sided first half, but Emersonn’s smart close-range finish provided a lifeline for the hosts. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -629,9 +695,9 @@
       "kind": "news"
     },
     {
-      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-      "summary": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. Keith Andrews’ team made this fine history for the club because they were ruthless – Callum Wilson’s double preying on the latest Senne Lammens, Lisandro Martínez and Harry Maguire errors and sending them on their way to a memorable triumph. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mavropanos header after 71 minutes denied Stoke the point Mark Robins’ side needed to take over as Championship leaders. But, as welcome as a first victory in seven matches was for West Ham, they must wait anxiously to hear the extent of what appeared to be a right ankle injury to Bowen, which forced the England international to leave the field in discomfort after only 1",
+      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -640,9 +706,20 @@
       "kind": "news"
     },
     {
-      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-      "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after playing almost a quarter of their games, having made light work of a meek Coventry. Sean Longstaff’s double after Dominic Calvert-Lewin’s opener were more than enough, although Leeds should have had plenty more. Guided by Daniel Farke’s efficient and effective tactics and careful recruitment, without breaking the bank, they are rapidly becoming one of the league’s least favoured opposition thanks to their physicality and technical ability. They are yet to lose here this season and never looked ",
-      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
+      "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+      "summary": "Russell dominates to beat teammate into second Piastri fourth, Hadjar fifth, Verstappen sixth George Russell had insisted he wanted to to do his talking on track after a fractious war of words with Max Verstappen and duly did so in emphatic style by taking a commanding pole position for the Qatar Grand Prix. He dominated in securing a one-two with Mercedes teammate Kimi Antonelli, with Verstappen in sixth place, over half a second back. After the pair had clashed in practice at the last round in Las Vegas, Russell had admonished the Dutchman. However when Verstappen went on to win in Nevada, he dismissed Russell as an “absolute joke” and “bel",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+      "source": "The Guardian Sport",
+      "date": "2026-11-28",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Adams and Morgan doubles lead Wales to Nations Championship stroll past Japan",
+      "summary": "5th v 5th: Wales 40-10 Japan Steve Tandy’s side earn third win from four in November A third victory for a northern nation put the Hemisphere Shield tantalisingly within reach. Wales made it three wins out of three on finals weekend after Italy edged past Fiji and Ireland outclassed Australia on Friday. Whether fans understand the shield concept and if things should change for 2028 are pertinent questions. But Japan’s head coach, Eddie Jones, characteristically urged organisers to tweak the format after this fifth-v-fifth game. “I think it’s fantastic,” Jones said of the Nations Championship. “We should make it more like a Ryder Cup … we shou",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/wales-japan-nations-championship-rugby-union-match-report",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -662,9 +739,9 @@
       "kind": "news"
     },
     {
-      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-      "summary": "Steve Evans on the brink after 3-1 home defeat Former England full-back last coached Serie B’s Cesena Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans if the League Two club decide to act. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+      "title": "Gukesh and Sindarov still level after fourth draw in world chess title match",
+      "summary": "Fourth straight draw leaves title match level at 2–all Gukesh draws by threefold repetition on 34th move Sindarov will play with white in Sunday’s fifth game India’s Gukesh Dommaraju and Uzbekistan’s Javokhir Sindarov drew for the fourth game in a row on Saturday afternoon, leaving their world chess championship match all square at 2–2. The defending champion secured the draw by repetition after 34 moves and 3hr 35min of play at the Fondation Martin Bodmer in the Geneva suburbs. Two days after coming within eight seconds of running out of time in Game 3, Sindarov again fell behind on the clock in the early stages. The Uzbek challenger opted f",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/world-chess-championship-game-4-gukesh-sindarov-draw",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -684,9 +761,9 @@
       "kind": "news"
     },
     {
-      "title": "Brit-splaining Botham and the impossible task of defining a sporting life without limits | Will Woodward",
-      "summary": "Explaining the England all-rounder and now great-grandfather reveals a career that refuses to fit in a single box Across the Guardian sportsdesk this week it emerged that a young American colleague didn’t know who Ian Botham was. And why should she? She is young and American. And so the rest of us Brit-splained in five sentences, rehearsed here – and edited to make us sound better than we actually did. Botham is comfortably among the top five most famous living British sportspeople, certainly among those of a certain age. In 1981 he won (almost) single‑handed (arguably) the greatest Ashes series by bending it to his will. He was on the front ",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/brit-splaining-ian-botham-sporting-life-without-limits",
+      "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+      "summary": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivals Two draws in a row. Three draws and a shootout defeat in their past eight games. Three of their past four games have seen a second-half drop-off. Are Arsenal wobbling? Might there actually be some prospect of a title race? It says something for how dominant they have appeared that even slight suggestions they may not be infallible are being seized on in the desperate hope there might be a title race this season. Mikel Arteta may have looked frustrated on the touchline against Borussia Dortmund on Tuesday but his positive wor",
+      "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -695,20 +772,9 @@
       "kind": "news"
     },
     {
-      "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
-      "summary": "Striker determined to raise prostate cancer awareness after father, who scored goals for fun at amateur level in Norway, received terminal diagnosis It is a fresh Friday afternoon at Selhurst Park and, after posing for a couple of pictures in front of the red and blue Holmesdale End, Jørgen Strand Larsen holds a scarf overhead in true new-signing style. This is not the last step before a routine announcement, nor is this a run-of-the-mill club, his manicured moustache a giveaway. The Crystal Palace and Norway striker has joined forces with Prostate Cancer UK to raise awareness of the disease after his father, Atle Wester, was given a terminal",
-      "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
-      "source": "The Guardian Sport",
-      "date": "2026-11-28",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack",
-      "summary": "Renée Slegers’ exit, 18 months on from European glory, was inevitable but much of the blame lies with those higher up The Renéessance is over. Three down, how many more to go? The exit of Arsenal manager, Renée Slegers, 18 months after delivering European glory was somewhat inevitable, her position made untenable after six home draws in six games and just 15 points from 11 games, but will it solve the Gunners’ problems? There were high expectations in north London prior to the season, after difficult starts in back-to-back WSL campaigns put them outside a real title challenge within the opening few games. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
+      "title": "Meat-and-potatoes England revert to dispiriting type with defeat against All Blacks | Andy Bull",
+      "summary": "Predetermined tactics in the rain and the omission of George Furbank and Marcus Smith meant Borthwick’s side never game themselves a chance Just when you thought things were getting interesting, England revert to tripe. The Nations Championship organisers had laid on a display of what was described as “indigenous English culture” before kick-off against New Zealand , all part, you guess, of their efforts to make this into one weekend-long festival of sport. Well, it turned out to be four soaking wet blokes with trumpets parping Jerusalem while a big bald fella in a flat cap with the St George’s Cross stitched across the top bit back his tears",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/meat-and-potatoes-england-revert-to-dispiriting-type-with-defeat-against-all-blacks",
       "source": "The Guardian Sport",
       "date": "2026-11-28",
       "category": "Sports",
@@ -805,9 +871,9 @@
       "kind": "news"
     },
     {
-      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "title": "Neo-Nazi organisation marches through Sweden’s capital",
+      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -816,9 +882,9 @@
       "kind": "news"
     },
     {
-      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-      "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -827,20 +893,9 @@
       "kind": "news"
     },
     {
-      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-      "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-11-28",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-      "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -849,9 +904,9 @@
       "kind": "news"
     },
     {
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+      "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -860,9 +915,9 @@
       "kind": "news"
     },
     {
-      "title": "Mo Salah’s red bus blunder leaves players amused",
-      "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -871,20 +926,9 @@
       "kind": "news"
     },
     {
-      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-      "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-11-28",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "US environmental agency says no rise in contamination after Iowa detonation",
-      "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -893,9 +937,9 @@
       "kind": "news"
     },
     {
-      "title": "Violence erupts at anti-government protests in Albania",
-      "summary": "Violence erupts at anti-government protests in Albania",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+      "title": "Afghan school rocked by deadly blast",
+      "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -904,9 +948,20 @@
       "kind": "news"
     },
     {
-      "title": "Albania police, protesters clash as thousands rally against the government",
-      "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+      "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+      "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-11-28",
+      "category": "Business",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -915,9 +970,9 @@
       "kind": "news"
     },
     {
-      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-      "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-11-28",
       "category": "World",
@@ -926,10 +981,32 @@
       "kind": "news"
     },
     {
-      "title": "Putin unveils new nuclear submarine",
-      "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
       "source": "Al Jazeera English",
+      "date": "2026-11-28",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-11-28",
+      "category": "Business",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+      "source": "NPR News",
       "date": "2026-11-28",
       "category": "World",
       "subcategory": "",
@@ -992,9 +1069,9 @@
       "kind": "news"
     },
     {
-      "title": "131st vs 132nd Amendment Bills: What has changed in new delimitation proposal",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/131st-vs-132nd-amendment-bills-what-has-changed-in-the-centres-fresh-delimitation-proposal/articleshow/136238674.cms",
+      "title": "'Blank cheque to destroy democracy': Rahul hits out at PM Modi over delimitation",
+      "summary": "Rahul Gandhi accused the BJP of attempting to manipulate the electoral landscape by increasing Lok Sabha seats. He argued that this proposed change favors the BJP and undermines democratic processes. Gandhi expressed concerns that the delimitation process would consolidate power and silence minorities. The opposition allies discussed the implications of this potential amendment in their recent meeting. He emphasized that the issue pertains to redrawing constituencies more than state representation.",
+      "url": "https://timesofindia.indiatimes.com/india/rahul-calls-delimitation-bill-a-blank-cheque-to-pm-modi-to-destroy-democracy-loot-nation/articleshow/136255274.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1003,9 +1080,9 @@
       "kind": "news"
     },
     {
-      "title": "‘Pieces of human flesh flying’: Witnesses after Afghanistan blast kills 10",
-      "summary": "An explosion occurred at a school in Kunar province, Afghanistan, resulting in at least 10 fatalities and over 110 injuries, with many affected being children. Preliminary investigations suggest that negligence at a nearby explosives depot may have caused the blast. Witnesses reported chaotic scenes, with debris and injured individuals scattered around the school premises. Local authorities are currently conducting a thorough investigation into the incident.",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/pieces-of-wood-human-flesh-were-flying-witnesses-recount-horror-after-afghanistan-school-blast-kills-10-injures-110/articleshow/136251468.cms",
+      "title": "Sonia Gandhi in '80 voter roll when she wasn’t an Indian, Delhi Police informs court",
+      "summary": "The Delhi Police has reported to the court regarding Sonia Gandhi's citizenship, revealing that she held Italian nationality until April 30, 1983. This information arises from concerns about her voter registration prior to acquiring Indian citizenship. The inquiry has now been delegated to the Tughlak Road police station for a thorough investigation, and the court has extended the deadline for the police to finalize their findings.",
+      "url": "https://timesofindia.indiatimes.com/india/sonia-gandhi-in-80-voter-roll-when-she-wasnt-an-indian-delhi-police-informs-court/articleshow/136257175.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1014,9 +1091,9 @@
       "kind": "news"
     },
     {
-      "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
-      "summary": "A military airstrike in Myanmar resulted in the deaths of at least 30 individuals, including an infant and schoolchildren. The attack occurred during a religious ceremony in a rebel-controlled village and involved multiple aerial bombs. Opposition authorities condemned the action, calling it unprovoked and a potential war crime. Additionally, a separate airstrike during a wedding in another area killed several people, with witnesses reporting chaos.",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms",
+      "title": "Honeytrap in Haryana gang war? India to tap Thai cops",
+      "summary": "In a startling turn of events, Janhvi is under suspicion for orchestrating a honeytrap that led to a gruesome quadruple murder in Rohtak. Reports suggest that she fled to Thailand shortly after, with Indian agencies noting that her passport was issued alarmingly close to the incident. Investigations indicate that she lured her target, Sahil Ritoli, to a fatal hotel meeting, with ties to gangsters in Georgia complicating the case.",
+      "url": "https://timesofindia.indiatimes.com/india/honeytrap-in-haryana-gang-war-india-to-tap-thai-cops/articleshow/136257259.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1025,20 +1102,9 @@
       "kind": "news"
     },
     {
-      "title": "The joy and agony of being a Rishabh Pant fan",
-      "summary": "Keeper-bat can turn a Test in a session, but his refusal to bend to match situations can be equally exasperating.",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/the-joy-and-agony-of-being-a-rishabh-pant-fan/articleshow/136252409.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-11-28",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Deepam row: Stalin accuses CM Vijay of 'hiding', questions Cong's silence",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/deepam-row-stalin-accuses-cm-vijay-of-hiding-behind-officials-questions-congress-silence/articleshow/136250439.cms",
+      "title": "Women are 49% of India, but only 14% of Parliament now",
+      "summary": "The 2029 Lok Sabha elections are poised to usher in a groundbreaking 33 percent women's quota in Parliament. This pivotal change aims to boost female representation, as women currently only hold 14 percent of parliamentary seats despite constituting nearly half of the population. Political parties are encouraged to adopt gender quotas to amplify women's voices in governance. This initiative marks a significant step toward achieving gender equality within Indian politics.",
+      "url": "https://timesofindia.indiatimes.com/india/women-are-49-of-india-but-only-14-of-parliament-now/articleshow/136257271.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1058,9 +1124,9 @@
       "kind": "news"
     },
     {
-      "title": "Michigan neighbours' dock dispute ends with permanent ban and $1 trespass award",
-      "summary": "A Michigan couple's six-year dispute with their neighbour over a dock extending across an underwater property boundary has ended with an appeals court upholding a permanent ban on the structure. The court also retained a $1 trespass award after rejecting the couple's arguments that their claimed rights as lakeside property owners allowed them to use the disputed area.",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-michigan-couple-sued-their-neighbour-in-2020-over-a-dock-extending-across-his-underwater-property-boundary-six-years-later-an-appeals-court-upheld-a-permanent-ban-on-the-dock-and-a-1-trespass-award/articleshow/136246155.cms",
+      "title": "'Hard to digest': Ex-India star slams Gambhir& management over Jadeja's omission",
+      "summary": "Hanuma Vihari has voiced criticism regarding India's decision to exclude Ravindra Jadeja from the Tests against New Zealand. Vihari argues that Jadeja's experience and performance in SENA conditions make him a preferable choice. He points out that Washington Sundar's recent performances have been modest in comparison. Furthermore, Vihari suggests that Jadeja could have impacted India's performance in Wellington as well.",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/hard-to-digest-ex-india-star-slams-gautam-gambhir-and-team-management-over-ravindra-jadejas-omission/articleshow/136257439.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1069,9 +1135,9 @@
       "kind": "news"
     },
     {
-      "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
-      "summary": "Kapil Dev expressed his disappointment over Mohammed Siraj's absence from India's playing XI in the ongoing Test series. Given Siraj's impressive track record in SENA conditions, many, including Jeremy Coney, are baffled by this choice. They emphasised the pacer's earlier performances, notably in England, which showcased his skills.",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-feel-sorry-kapil-devs-strong-reaction-to-mohammed-sirajs-continued-test-snub-in-new-zealand/articleshow/136251365.cms",
+      "title": "NY man alleges brother took mom's home via fake deed; court bars suit vs lawyers",
+      "summary": "A New York appellate court dismissed a case regarding a property deed involving James Guy and his brother. James Guy claimed his brother fraudulently obtained their mother's property deed with legal assistance before her death. The court ruled that James lacked legal standing since he did not possess letters of administration for the estate. The decision affirmed earlier rulings that found James had no established ownership interest in the property.",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-new-york-man-alleged-his-brother-took-their-mothers-queens-property-through-a-fraudulent-deed-but-a-november-25-appeals-court-said-he-could-not-sue-the-lawyers-because-he-was-not-authorised-to-represent-her-estate/articleshow/136219961.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1080,9 +1146,31 @@
       "kind": "news"
     },
     {
-      "title": "Gerrymandering is new buzzword amid delimitation debate: What is it & why is oppn worried",
+      "title": "Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin",
+      "summary": "Retail inflation in India has surpassed the Reserve Bank of India's target, reaching 6.1% in October. The increase is attributed to rising food prices and ongoing demand from festivals and weddings. While domestic economic activity appears strong, oil prices and imported inflation remain concerns for consumers. The growth in manufacturing is expected to continue amid increased orders and easing input costs.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/finance-ministry-says-inflation-to-face-upside-risks-in-coming-month/articleshow/136257398.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-11-28",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
+      "summary": "The NDA government has called a special session of Parliament to discuss crucial matters, including the Delimitation Bill. This move has put opposition unity on trial as key members reassess their stance on the legislation. Significant support has emerged from the Nationalist Congress Party and Dravida Munnetra Kazhagam, while Rahul Gandhi remains a vocal advocate for preserving democracy. The growing discord within the opposition may lead to impending legislative setbacks.",
+      "url": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-11-28",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "No urgency to stay Tata Sons board meet says Bombay high court",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/gerrymandering-is-the-new-buzzword-amid-delimitation-debate-what-is-it-and-why-is-opposition-worried/articleshow/136242275.cms",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bombay-hc-allows-tata-sons-board-meeting-on-november-30-says-no-urgent-relief-warranted/articleshow/136249560.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1091,9 +1179,9 @@
       "kind": "news"
     },
     {
-      "title": "Punjab family takes man’s body to hospital on cart after ambulance fails to arrive",
-      "summary": "Nikka Singh, a 50-year-old man, died after falling into an open drain in Mansa. His body was found the next morning and transported on a motorised cart due to ambulance delays. Opposition parties criticized the AAP government for the incident and alleged failures of emergency services. Congress leaders and others highlighted the issue of open drains leading to such accidents.",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-family-takes-mans-body-to-hospital-on-cart-after-ambulance-fails-to-arrive/articleshow/136252310.cms",
+      "title": "Spanish PhD student traps 7 clouded tiger cats, first to GPS-collar species",
+      "summary": "Spanish researcher Amaia Autor became the first to capture and GPS-track wild clouded oncillas in Costa Rica, successfully trapping seven of the elusive 2-kg cats. Her research is providing new information about their movements, habitat preferences and conservation needs, including threats from shrinking forests and road traffic.",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1102,9 +1190,9 @@
       "kind": "news"
     },
     {
-      "title": "Nearly 300 Sydney buyers hit by A$24m missing deposits; solicitor suspended",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/nearly-300-sydney-apartment-buyers-face-settlements-after-more-than-a24-million-in-deposits-went-missing-on-november-27-regulators-suspended-the-solicitor-whose-firm-handled-the-funds-as-a-recovery-lawsuit-continued/articleshow/136251005.cms",
+      "title": "Australian lawyer saves client's A$33k deposit, then fired; wins nearly $50k",
+      "summary": "In a significant ruling, the Fair Work Commission found that Ms V, an Australian lawyer, was wrongfully dismissed after retrieving a client's deposit. Mr A, the law firm's principal, terminated her employment without just cause. As a result, Ms V was awarded nearly A$50,000 in compensation for lost wages and superannuation contributions, underlining the necessity of fair employment practices within small businesses.",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/an-australian-lawyer-helped-save-a-clients-a33000-home-deposit-but-months-later-her-boss-fired-her-and-threatened-to-call-police-a-tribunal-ordered-nearly-a50000-in-compensation-and-superannuation/articleshow/136231996.cms",
       "source": "Times of India Top Stories",
       "date": "2026-11-28",
       "category": "India",
@@ -1113,14 +1201,36 @@
       "kind": "news"
     },
     {
-      "title": "Tiffany earned $228k per show, bought Chuck Norris' $1.2m home at just 18",
-      "summary": "Singer Tiffany Darwish, who shot to fame with I Think We're Alone Now, has opened up about her finances, revealing how she became a millionaire at 16, earned up to £228,000 per show and received £50,000 for a private performance. She also recalled buying Chuck Norris' former $1.2 million home at 18, losing her house and learning some expensive lessons about managing money.",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/tiffany-darwish-was-a-millionaire-at-16-and-earned-up-to-228000-per-show-the-singer-reveals-her-biggest-paydays-buying-chuck-norris-1-2-million-home-at-18-financial-struggles-and-money-lessons/articleshow/136250447.cms",
-      "source": "Times of India Top Stories",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
       "date": "2026-11-28",
-      "category": "India",
+      "category": "Technology",
       "subcategory": "",
-      "region": "India",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
       "kind": "news"
     },
     {
@@ -1146,6 +1256,83 @@
       "kind": "news"
     },
     {
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "People are pissed about Shrek 5’s new look",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
       "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
       "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
@@ -1158,7 +1345,7 @@
     },
     {
       "title": "Here’s what other Verge readers bought during Black Friday",
-      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
+      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
       "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
       "source": "The Verge",
       "date": "2026-11-28",
@@ -1179,10 +1366,10 @@
       "kind": "news"
     },
     {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
+      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+      "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
+      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1190,10 +1377,10 @@
       "kind": "news"
     },
     {
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves […]",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "source": "The Verge",
+      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+      "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
+      "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1201,10 +1388,10 @@
       "kind": "news"
     },
     {
-      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "source": "The Verge",
+      "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
+      "summary": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday.",
+      "url": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1212,10 +1399,10 @@
       "kind": "news"
     },
     {
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "source": "The Verge",
+      "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+      "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
+      "url": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1223,10 +1410,10 @@
       "kind": "news"
     },
     {
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "source": "The Verge",
+      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
+      "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
+      "url": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1234,10 +1421,10 @@
       "kind": "news"
     },
     {
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "source": "The Verge",
+      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+      "url": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1245,10 +1432,32 @@
       "kind": "news"
     },
     {
-      "title": "The absolute best Black Friday deals you can still get",
-      "summary": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post, and this one will no longer be updated. Black Friday is nearly over, but many of this year’s best deals are still […]",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
+      "title": "The Best Black Friday Action Camera Deals (2026)",
+      "summary": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals.",
+      "url": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
+      "source": "Wired",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
+      "summary": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality.",
+      "url": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
+      "source": "Wired",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
+      "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
+      "url": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
+      "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
       "subcategory": "",
@@ -1267,119 +1476,20 @@
       "kind": "news"
     },
     {
+      "title": "The Best Hatch Black Friday Deals (2026)",
+      "summary": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
+      "url": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+      "source": "Wired",
+      "date": "2026-11-28",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
       "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
       "url": "https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Best Dyson Vacuum Black Friday Deals (2026): Up to $400 Off",
-      "summary": "If a Dyson vacuum is on yours (or a loved one’s) Christmas list, Black Friday is the best time to shop.",
-      "url": "https://www.wired.com/story/best-black-friday-dyson-vacuum-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The Best Black Friday Sonos Deals (2026): Up to 34% Off",
-      "summary": "Always wanted a Sonos speaker but scared off by the price? Black Friday is one of the best times to shop the brand.",
-      "url": "https://www.wired.com/story/best-black-friday-sonos-deals-11-28-26/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-      "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
-      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "7 Pro Tips to Get More Out of the Google Health App",
-      "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
-      "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-      "summary": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
-      "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
-      "summary": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
-      "url": "https://www.wired.com/story/black-friday-robot-vacuum-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "29 Best Black Friday Deals Under $100 (2026)",
-      "summary": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear.",
-      "url": "https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "I Found the 26 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-      "summary": "Why pay more? The best Black Friday tech deals offer deep discounts on great WIRED-tested gear.",
-      "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-28-26/",
       "source": "Wired",
       "date": "2026-11-28",
       "category": "Technology",
@@ -1410,9 +1520,9 @@
       "kind": "news"
     },
     {
-      "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon - The Guardian",
-      "summary": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDZrYTlOdTVmYnJEelBReDNXdF9CRXAyZHUyVlhQNjczRTk0Q0RNM0FYdWlHY3RQc3RZTVZPQ0MwOWZLSExFczk2cGlhMXMyNk81dVVVNGZfUHozUDhCV2xaaEZlNGh1ZmtkeFlsTE94dGhzVEp1UGJKOEg4Si1WdnhqVUNKcFlnTm4wd2NBZDc5TzZDeGh0c1F0OUhEcUxLUjJQSjBVVHp0MFpIay1jZXVUZmNSNXAxb3RJNTU1SkJad3VEWVRwRUhyWUNNRmtXdEJQbmtLWjNMN0NTbWhWdXZhbkUtUzQ?oc=5",
+      "title": "Mapped: The 21 countries dragged into the Russia Ukraine war - The Independent",
+      "summary": "Mapped: The 21 countries dragged into the Russia Ukraine war The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMldDMGVoaVdhTWx4RGJNTnRLalJhZ2VBT2tKQ3BRWVZGZmdIZzB6aklHLWxnQXJBaVZxNEN3V3J5MDJITV8wQUdVNzdMQjF5M3IzT09sS1BFalVlZEFoS3BHUjd5Zjg2NjFyZUZtMEkzSU5OQ2hWaWdVdXJ2NGFEZVplbkIydG1TeWJielhFLVJsUDJwa1FZU25VbTdqYjFQS09sT3k0aXpUdw?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-28",
       "category": "Russia & Ukraine",
@@ -1421,9 +1531,20 @@
       "kind": "news"
     },
     {
-      "title": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump - The Independent",
-      "summary": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWl2OWpLLXZ2LUxGcWdadEtpeGJLQm5qeDFSUjFoYVBtdEFOTlBjRm1ILUVGS3RmblZCa0pMOFNHMzFSMy1aX2c0QmZNR1JGUjNqLWVxYjZRLWNWVzRKWVNoLXgySTlqV2J4Wk53Sko4RnR4b2I4WVMzZ01FZzQxSklYZmhkS0RrLUdrTXVnd2lxeEJ4THFiZkZwTEU5eFdHSmJ6T0RhY01YZXFZNmJ1QnhFbGJIeUVmc3p1Q2pSc1g1bUU?oc=5",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
+      "summary": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+      "source": "Google News · Russia & Ukraine",
+      "date": "2026-11-28",
+      "category": "Russia & Ukraine",
+      "subcategory": "Russia & Ukraine",
+      "region": "Europe",
+      "kind": "news"
+    },
+    {
+      "title": "Ukraine's deep-strike campaign now stretches more than 1,500 miles and spans at least five seas. https://nytimes.visitlink.me/9cmws7 - Facebook",
+      "summary": "Ukraine's deep-strike campaign now stretches more than 1,500 miles and spans at least five seas. https://nytimes.visitlink.me/9cmws7 Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFZkZ2xhelBhMzhKcUh5ZnJ4OHlYcGR2UmU2bk9zUndtcVlRaWEzUDE3cWhfbEZSVVJVbTlhTXJRbFZTWTNHQXJOeGlaVS1PSHJHOTZKTVIwMVdxdElscXFka0doMExnWU9lbGxZeHJONURQVlFYamVuQmw5c0ppdExWcFJwVXRST1VXVEd1N2lGMF9VTThXZGpqcEg3X2lxMG9Td2l1Q1ROZ2ktSzM1ZFZIYkFTbC11b2k4b0taMjQybldBbVM0SDNTODBlMmpxX3ZF?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-28",
       "category": "Russia & Ukraine",
@@ -1465,6 +1586,17 @@
       "kind": "news"
     },
     {
+      "title": "South Korea's KOSPI Eyes Return to 5,000 as Nvidia CEO Hearing, Stabilization Fund Set to Decide Direction - BigGo Finance",
+      "summary": "South Korea's KOSPI Eyes Return to 5,000 as Nvidia CEO Hearing, Stabilization Fund Set to Decide Direction BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdXpVX08tWjZkUGFjNk45SW5lOXZjZGd0aGFLNnVCUk5LNXNQTUN1TElZT2JfdlhkNHU1cFRVUUo5NkpqVDVfbXdVVWg4eGJzbXlYdzFXZUQtYm5lNXFnVXRKanFTQ0RiXzBXMVhwT1VpSDA5cVE?oc=5",
+      "source": "Google News · South Korea",
+      "date": "2026-11-28",
+      "category": "South Korea",
+      "subcategory": "South Korea",
+      "region": "Asia",
+      "kind": "news"
+    },
+    {
       "title": "S Korea monitoring signs of Kim Jong-un visit to China - Taipei Times",
       "summary": "S Korea monitoring signs of Kim Jong-un visit to China Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sajlMeFFSTjF4bDhPWnBscjlxMFIyQ1MwNUpnTTMxNjF1Q2ZuTFV6Z2twOXR0T3BUcEd6dlgyOEF0OWFkWnFRbWpKS0VSbjZ1bnNMd1RfdkZhUmtJc0NQUkxnUVhnT2lhSXZnYThQWWRKM1lOemU3dQ?oc=5",
@@ -1476,9 +1608,9 @@
       "kind": "news"
     },
     {
-      "title": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal - The Hindu",
-      "summary": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObnluZ1FjVjVnYVlqVlBjWERqdFc0YmVYb2dWYk1ZWTVESmFwTXN4WlVXWHU1UHFodlFkYzB6blBhODFLeHN0T1R4ZS12RE5zaWR2OEt0eTF6ekk1U2hwS091VUdkOURYdWVPdlVzcVJaNUw4Mi1DOG5Tbko0cmp6cm5VRWlHeXZ2Q1FBT0g5RFphOEFxNF9RT2I2ODJxRGRXWERueUp0NU1qWWpkWENVVnhpRVVkYUg4OTB3ZXduR0RaOGxwNFVoRnBxeFU3RzNoemIwOHBqaXhsWWljRXNIcmZIUTMyZTFIRnlWQmJuS0Z1VEZHM080WkRVd9IBggJBVV95cUxNMEZPcFRESmhIWGx2SzlEWDFaR3pIZDBtb3BMUGlyZWRXUl81bWk3cVVlRlEwREJHMFpYWVAxZmtRNzFhMVA3TnhKamYtcmUwX0RfNkh5M3lyaEc2VVlVSlJhMGhqT3k1NVN6YlY0WDRieXVhQm9CTzVKTkxaUDNFemJfb0lPX1Q1R0QybjNnTXFfallJOEQweExhVEpranJ5WTdQV0kteXROSXAtdnRhR0dEZ2FvOTZvakF2aExwb3BkSUZWd202cXR3SzB3XzVNMVlHcTJCdWRaQnF2SWJuQW50amV1a3c1V2plbVBVdEJCd3VCbEc2RjVxR2xCdHVlWGc?oc=5",
+      "title": "How BJP Got MK Stalin, Sharad Pawar On Board For Delimitation: The Inside Story - NDTV",
+      "summary": "How BJP Got MK Stalin, Sharad Pawar On Board For Delimitation: The Inside Story NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWVST3FIRms2VHcycTRjWU9lbWpSX0tUSS1JYW51YW0wZDVMV1o4alV1bVA0LU9yRFlVSHVBZ2t2dEtQRFBNUWtranYxTHJBdEhZU2NTTF9xQ29EeE5zOUlOeXEyemZ2aDV2UUFZYkdDdjJnOVY3b25hWVhkWW5uVV8zZndMRGdKMXRVMlF1WmVhaGRyckxPck5CaHlUNS12TnVwVV8zNFpWOGwzUkkyWFI5b3BvOUdpMVHSAcIBQVVfeXFMUF9DUUF4LWVENmVzNTB2ZmprV1hDSFpmWEVzUnM4alN2eEp2OTVudjl1NDhmQ24wczl3NUd6RUZlY1d0MW9JcDJ0XzVFRUxsdEpYVXcxaGJhcDhCc0JQbUNFXzZiaXpIT3ZhOWt6TENmQjVaTnJxQzkwS0JuSzg5ZXNoZEtaTjdtY0EwdTFIUnE2MmEwWmN0TXlsWEJsUmVsdTJOSHJDQ1FVNGlpSGpDQ3F1bGVyQnkxUzlZTHhSTU11VlE?oc=5",
       "source": "Google News · India",
       "date": "2026-11-28",
       "category": "India",
@@ -1487,9 +1619,31 @@
       "kind": "news"
     },
     {
-      "title": "\"Fish Without Water\": Congress' Big Attack On Sharad Pawar After Party's Delimitation Flip - NDTV",
-      "summary": "\"Fish Without Water\": Congress' Big Attack On Sharad Pawar After Party's Delimitation Flip NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLS1CemFDQ3RNLTRRU0xlWFNja0JoT0xkQXRPd01CaTh0NFBxaXRyUVVwRGlmU2JvSDFrVGdyc19PU2pvd0dOZzEwdlczUmgxZHZKS1hxZXZKYmpfRjBHOGFtQUotS1Z0bk9mTVZxYm9BNmVUZFVuWGFES01TWTdyRktMT2w2b2YzdE9CQTlMRjNFMUFIYWV5MDAwUUJXdzZIMGxpUW9LeHhxSzNiS3RFWE5BOUdwVlBqb1VfbGp4RnljX1VlQ0d4UGxVdGZvSkFPbzlvcGxOMHF6aC10NHVycUF30gHqAUFVX3lxTE5DRnZjMW1GQzQwdE1rWS1zLXlrM0dYV0V4RjdDVnpTLW5IbFdhTnFDM1JDX0dMWXFacmFSdGl2Z2ljSGQ2ZzgtenRxZGNOLUhqY2gzd0dfSXgxODhwZ18xZGxHQ2dPOHFvMlhBVVFJYnpkSzh3YnBRNGdxWDR1Vm1lNC1PZS1IMnplN0xrQWVTM1RnUzhEbTFlV3k2NnFSV2ZORkNnVEdoV09CanFCdjhEWV9RWWlYRWRhLUtMLU9ZUFR3Tm1NRXh0YVpEdVQwVjFmVFlhN0NaUWl6dEtPSV96VGIxcE92UXZndw?oc=5",
+      "title": "INDIA bloc to oppose delimitation Bills; Rahul warns of 'murder' of democracy - The Hindu",
+      "summary": "INDIA bloc to oppose delimitation Bills; Rahul warns of 'murder' of democracy The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR2pIMGtLOFhoX1RBVV9rWi1MLTFuc1hpdVJFVUkzSlNTTWk2YnpvbEp5OFg5ZGI0Sk5MaVd2WVh0S1BVV1lPWjN4bUFZbE1ERUxpZW43cUNzNTNZaTFGSUVpUDhXRTd1NnM5a2o2cU0zekRoaWstalhSQWtTN0xqRkNkNXQ5aG9tdlJQWTkxVGVENzZ2akhqRWYyakE3c21RdXh6TUxPRXVMSGVEeExxdS1xeU54bEoyOEdyMlh6RzVmYlZmOUc5T3h3Sm9LOVJlLXRsVlpYalVlVmEtbjVkWFhYV0jSAesBQVVfeXFMUHNfSk1fVjZOaUV4ZENoUHdwUXVfNzJOMEJSRVJ5S1Q4Z2VLa2pFYU94VVB3cEhXR3Y4dmtzSXRpaFVrQTV2dE1keGdmcnYyWEVXbWxXTE50ZU9tVEpSYXdhTDJ3aHoyLTI3NFpJMGRpMGt6eWIydVJuLU9EbldWelAzWXBlOUR4c2VVNUN2dE93YW5qR0U4YTU4d1YxNnJlMUZ4NFVNRzdjYUhTeENxWFhZUWV3bXdLQ2o5UHFQTjR1MTZ1Ynh1VHpVcW1UYjc1aXo0cnVDQnI4SFJ3MXBnaGVZRkpnNUxEMFp0UQ?oc=5",
+      "source": "Google News · India",
+      "date": "2026-11-28",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Honeytrap in Haryana gang war? India to tap Thai cops - The Times of India",
+      "summary": "Honeytrap in Haryana gang war? India to tap Thai cops The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWVlqU0NVb29LZU5kM3BiUEN0RV8zdUt4WmdpNm1Cb2JWbzNXaEV0VE1pamtjeXJEOURnNm92U0cxS01seXRJMFFIMUcxMU1EN0xkWDZHUFJMNlNqZW83WXBSNWdmNDJqU3F5cDNRVFpGejlMZFRMQkpoa2JCSlprOHJNdVY1OUMxQnNZcnB5emdvT21uMlE3UnNoYWE5d01EOVozaGUyMjRhQWlTZHQtOFBXVkpWZW9rNzhidw?oc=5",
+      "source": "Google News · India",
+      "date": "2026-11-28",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+      "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
       "source": "Google News · India",
       "date": "2026-11-28",
       "category": "India",
@@ -1501,17 +1655,6 @@
       "title": "India News Highlights, 28 November 2026: Rahul Gandhi calls delimitation bill BJP’s ‘escape plan’ - The Indian Express",
       "summary": "India News Highlights, 28 November 2026: Rahul Gandhi calls delimitation bill BJP’s ‘escape plan’ The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSjBWaDhDZ0V6TzN1QU0tNEllbUQtNXMwN0RNbmNGdkdiM0ZfQ3lJQk5wMUdhcjg2TDhraFJXSldyLUhBMk5xWjdiX2ppQThyOEQ0VFN3YmtYY1N3cjNvMnR1bEpvSnNpcG1pb2pjMUxyUUZVMmdVeTl0TTJ6Y0thLW9NSGhvb0RXVEw5VlFuanlZQjhiVndSTEJnb3F2aUpObS1RWDZSVHJLck5vNGV5RVFTa2lHZTdUdl9MdW9ZYW9yZ3NZSk40MlNrbHhsRVE1NlR4LU5YZUY4aUZBdS1xUUhlN2NjNmVpZDVaWDA4ZlV3eTU2TkQ1b21GbkRoaWpuSG9FZjdBdw?oc=5",
-      "source": "Google News · India",
-      "date": "2026-11-28",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Breaking News Live November 28: 'We have essentially trapped BJP', says Rahul Gandhi on 'vote chori' - The Times of India",
-      "summary": "Breaking News Live November 28: 'We have essentially trapped BJP', says Rahul Gandhi on 'vote chori' The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmY3ZE42NWEtSmRJTjJ3eDZWOEM3b1NYWXVjblpzZjBmOGxsWFFiN1M3STVvQjNtaFFfYVc5cFh5WTh3T0ZlUUprWHAzQy0zTnJMWUVTX2FtTE8xaVgxcXBtVklZY01vSDV3UDVvZGtfZ0UyRTFlc3FKNm1IRnlnSGFpcGhJMXBZbzRROW9QUHVuT3RzTHhMSXJrcW9SYTBKTWxDdDFiNG9yTVdXWUlMT2Q2ODVGbWvSAbwBQVVfeXFMTTBOcXNLS3U4eEl2eXRFN1hPR0thQkhqNnNQRTNNd1FaVlFlcFo1WWtza0xwNl9RX1MyWFFlcDRReFctcTAyMlpJcXRPTm05V0hSLXRacV9ScDN0bmIzQk5pYlJuX190Y2FpT1F5YUFBN0VSbGxLU1VlallIUVdheGFiSnBTQy14d1hGRV8yVzdHTHhXRkNBTlNCZ2o2Z1NkRmpxODU2aGpBYlVVT1V4Wl9sQ25VZVJEOWVhaDk?oc=5",
       "source": "Google News · India",
       "date": "2026-11-28",
       "category": "India",
@@ -1542,6 +1685,17 @@
       "kind": "news"
     },
     {
+      "title": "\"Fish Without Water\": Congress' Big Attack On Sharad Pawar After Party's Delimitation Flip - NDTV",
+      "summary": "\"Fish Without Water\": Congress' Big Attack On Sharad Pawar After Party's Delimitation Flip NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLS1CemFDQ3RNLTRRU0xlWFNja0JoT0xkQXRPd01CaTh0NFBxaXRyUVVwRGlmU2JvSDFrVGdyc19PU2pvd0dOZzEwdlczUmgxZHZKS1hxZXZKYmpfRjBHOGFtQUotS1Z0bk9mTVZxYm9BNmVUZFVuWGFES01TWTdyRktMT2w2b2YzdE9CQTlMRjNFMUFIYWV5MDAwUUJXdzZIMGxpUW9LeHhxSzNiS3RFWE5BOUdwVlBqb1VfbGp4RnljX1VlQ0d4UGxVdGZvSkFPbzlvcGxOMHF6aC10NHVycUF30gHqAUFVX3lxTE5DRnZjMW1GQzQwdE1rWS1zLXlrM0dYV0V4RjdDVnpTLW5IbFdhTnFDM1JDX0dMWXFacmFSdGl2Z2ljSGQ2ZzgtenRxZGNOLUhqY2gzd0dfSXgxODhwZ18xZGxHQ2dPOHFvMlhBVVFJYnpkSzh3YnBRNGdxWDR1Vm1lNC1PZS1IMnplN0xrQWVTM1RnUzhEbTFlV3k2NnFSV2ZORkNnVEdoV09CanFCdjhEWV9RWWlYRWRhLUtMLU9ZUFR3Tm1NRXh0YVpEdVQwVjFmVFlhN0NaUWl6dEtPSV96VGIxcE92UXZndw?oc=5",
+      "source": "Google News · India",
+      "date": "2026-11-28",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Boost To Centre As DMK Declares Support For Delimitation Bill - NDTV",
       "summary": "Boost To Centre As DMK Declares Support For Delimitation Bill NDTV",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjRHTnE5NkxQWTZha1N5LUdyUWo0Um4zRW9tLWN3YlpPZnpSWkRqQkUxbnozdmZwUDc0dVZVWk1RZnFVQ2I5Snk0S1pOYS1Ta09EWDE3NDV5N25PbTREaWQxcGpNM3ZrN1g1bHV6bDBVN0NIU3YzVW9UazlGcnBzZGdJSzJRSUtQdndLQ0g4Vkl1NDNWWFNkZ3FxbkpIX2JLNndQZHdQa296dW1lQzh1NjExRFRSMk1IbXgwQmVMejlYNi10bG5XZdIB0AFBVV95cUxORlB3MlY0R2JkVUV2eV9XOVNUb2VEcEZWZ25vSjNXRXdfUjMxRmhwZzEycmhpRVc4QnNVRGtYcGNVYUh0SURDODFzMVl1ZldvZlRvTFhYaGs3b0ZGM0NzcTRXN1Rpc2JaM0luUHJfaGljRDZMODZPeEF4c1Z2TU56SXE2ZHpCTU5QNTA2b0dweWhzSG9ZelhaVnJvQlc1bFZLMWNNOGloTzNTVFJqQzJsLWxlalN6VVFHWWNteC1Cb2t5NzlnN1NTWEtYV21ldmVf?oc=5",
@@ -1553,20 +1707,9 @@
       "kind": "news"
     },
     {
-      "title": "Deepam Row: Vijay Allies Congress, Vaiko Oppose Court Order On Lamp Lighting - NDTV",
-      "summary": "Deepam Row: Vijay Allies Congress, Vaiko Oppose Court Order On Lamp Lighting NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTlqd2dlTDU3SWp5OEVZdG1ZcEktaXNpVGlIaWwtc0kyRXZXWmlzbVZYUGp1MkhfWmlqNlhpSnpwejZsZk9VMWladHFyUlpqMjNiZWlkR0xNVzhXUTRDNkJpbTZHcTI2NDAyT3JQaDFfTm5Nc1I4dEZTOWl3MDJHSkp1emh0bC1wS1pYZmVIOHNKRWI2aVNSaEl5dlNzbXVrcGptbDg1alJqNEk3aDJIYXBEd2JnZ9IBvgFBVV95cUxNV2NjUUFOQzUxVnM0ZFZSQm05eEE2UlZYMzk3YTlpLVVHQzY5YnhpamdOQ0lMVmFSNGZMeGpMQWdKaF91WWVfLVdWaVRRd0ZiLTF1c3pNZE5NbnlUc0kwR016OHVHWDJtSmZnNTdMZ3EtcExFX3NoSG12QjVKUF9ET0ljWDFST25ROTZwbXpxSDJoVXdjZVk5MHQwUXhEVXZ3X3dvX2lvblM3S2pOQ2xrcmdRNHdlYnkxeFNDcnJn?oc=5",
-      "source": "Google News · India",
-      "date": "2026-11-28",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "FSSAI finds coliform bacteria in second Bisleri water sample; company seeks review of ‘conflicting’ test results - The Hindu",
-      "summary": "FSSAI finds coliform bacteria in second Bisleri water sample; company seeks review of ‘conflicting’ test results The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGdoUC1pc0Zqc1Vrd21yZWs1N2h5bUlTZnBXUXdBckxOcDRMSlZJVU5BQkM3MXA5N1I0X1BWQkpzcm5SbVVodGc1QldzWFZUdVludVJPT2RvTXVxWll3Z0tLUzNRRmxvVllqN1QtOHNQOXh4SlRzSWttY2FFbkItbDlhcmJTd3BieVlDV2RwNmFieTJUOXRmMHBQQl9OSUdzVUdqc0NaLTY4eGpqUXkxa0hGcFd2cFN2cnhJUF9tTF9pZzU2YmlkM1RuUlLSAdMBQVVfeXFMT05zU2U3M0RQc2EtY2Z0aEZsQ1JhTFJIU0dDZ3VHWFlZamFDblJfQzZVQTVtdlZaWVM2eDAwQ2xha2pVMEM3UG9lbmtFZVBXeFgxdm82Z0VVbnl6dFRyMEdzLTk4bTk1OFZsa01JTGxOYU9WbVdaTnY1T1VjMHJpNXp6Q1M1VHRJdjM5bTNlSG9MYmVNdTRkN1IzR3h3NmQ4QUFsdjg4WVVqd2dMNmNBZ0ZoN0JiYnFMQ2hjaVBCSmhNenFieTJGTHg0S205LU81eVFZbw?oc=5",
+      "title": "\"Think About The Country\": Rahul Gandhi On DMK's Support For Delimitation - NDTV",
+      "summary": "\"Think About The Country\": Rahul Gandhi On DMK's Support For Delimitation NDTV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVJLX3ZwdmY5ZWJqZ05QS0RkS1JOMHRsWGZ0cWpNTzRrZGtWVll0OXN6bWNDbjRtelA1Qjk1enFHOGZhbnhqY0ZJeDJVdXZ1VDBpUk5lMDUxVTdJWXJQUXJNZmxTbmZXRjR5MEpwaGZGQnhKSkg4VzNodHliaVhfQXk2bDBBWmpQVkJEUldSMTBJdGg5Ynp6VENmOVpYVXljbGJJbVBHbzNPQVJEd1Fr0gG3AUFVX3lxTFA0WW9QVloxUUp0WlJDSU8yeTJidWM2OW40UFY3Rk5WbnY1M0FjRV9ubXkwY3M4dXRyMlFoaTNPY3ltZFJNYTNQSFdoT0dwamdJa2tYTi1STGk4WDRZeHdkTm4wZngzcGFRRHNMX1RkQWdSeVNnY0FfaVFmVXotUlh0ZEdvVEdZS2wtV2ZpdTBseG1uWkthbW5HTmtUUF9tSm15ME0tZGRnQ2h5TkR3eUNjOGlxTV9iUQ?oc=5",
       "source": "Google News · India",
       "date": "2026-11-28",
       "category": "India",
@@ -1586,14 +1729,58 @@
       "kind": "news"
     },
     {
-      "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
-      "summary": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos NDTV",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeGNuZnRNUVNqNVF5eXZtbS0zbzJaX1BIOFdoa0xtMzF6dkFXNnBlZm1keVJxMS1kaHhhUHhORjJYUGxhOEJ6b0FPNW5YalJqWk9UZXYwSm1uT3lCNlo1ZklHM2pKUTY4azI3a1lCUzFKMUIxTVE4SEUxb3BkMXljYVlObHQwOUFnZTNzS1VtTGZ5d2c?oc=5",
+      "title": "'Hope it's not the end' - Lyon given path to India, if he wants it - Cricinfo",
+      "summary": "'Hope it's not the end' - Lyon given path to India, if he wants it Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRjJDS3NOSUFsZjhqRmpZQkZzNFdGSXdhekd0eGlXZDFvZGh4Y2RHZWVMZUpyd0FUSWpLTmZxWmd4UnY3ejIwb1NZck55VF9CU1RsbTV5NGJyNkgycUJkWVZkRG9rN19LdWpVc2dhQUpUdU90OTJqVW5ocWlvcDRIV3NsXzRWaEFubURQakFQQWFsZC1DTXdDY1lvNG82TFNvOWZMczlTUTdwUm9rUnlnUjRjZXlGeFFWRmVkclZDUDFZeU9nOUVpZtIB2gFBVV95cUxQQkt3ZmhOMFg1VDRNQWFldmtqOUNHTmFUN2d6TnJ4NjM1NzBFZXVhTGktZUNLOU1GUmhUNk1ObUdlM2k2TTk3bTlDS3MxWjZSeFZGUHdQZ2wyTV9ZNm96R2l1ODFuU040aEhJclcwTFFmMGxQUURkd2RGa3BBRXR4SVE4ZWlXZ1c0SXhhZmZsT1VmTVdLUGxZNkJhaURXWFVZQ0Z4OXZmNnlibngwT0JjR0Nzb0VFMldvcjloVUdpWXVoWXB0Z1dMY1MzZ0NvWVhkTUdLaUxmem4zUQ?oc=5",
       "source": "Google News · India",
       "date": "2026-11-28",
       "category": "India",
       "subcategory": "India",
       "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Khimji's Watches Is Opening a New Chapter in Ahmedabad With an Impressive Line-Up of Watchmaking Maisons - The Hour Markers",
+      "summary": "Khimji's Watches Is Opening a New Chapter in Ahmedabad With an Impressive Line-Up of Watchmaking Maisons The Hour Markers",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSkYyUHJVOWsyMU9JWkxtbmp6NTR1YmVsQ3VUR1lxRS1LZF9vUERLbkdScUFxcVgzbm1mZU1DN2E3U3VYLXQ1QUU0cll0MlRlWlVpWXdnd3dOeEUwMF8wV3ZVSlY2Z3JFSkhERWFPcDFSdEU?oc=5",
+      "source": "Google News · Watches",
+      "date": "2026-11-28",
+      "category": "Watches",
+      "subcategory": "Watches",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Jennifer Lopez Just Doesn’t Do Casual Holiday Dressing",
+      "summary": "Fur-trimmed eveningwear, decadent diamonds, champagne slips: even a Thanksgiving night on the couch calls for a little old Hollywood glamour for Jennifer Lopez.",
+      "url": "https://www.vogue.com/article/jennifer-lopez-doesnt-do-casual-holiday-dressing-2026-11-28",
+      "source": "Vogue",
+      "date": "2026-11-28",
+      "category": "Fashion",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Even Meghan Markle Can’t Resist Winter’s Hottest Coat Trend",
+      "summary": "From sumptuous shearling to fireside cashmere, Meghan Markle is putting a considerably cozier spin on her signature style this holiday season.",
+      "url": "https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28",
+      "source": "Vogue",
+      "date": "2026-11-28",
+      "category": "Fashion",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "summary": "From Gigi Hadid’s “high school curls” to Devon Lee Carlson’s gingersnap red and Julia Fox’s gravity-defying ponytail, this week was all about hair with character.",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-2026-11-28",
+      "source": "Vogue",
+      "date": "2026-11-28",
+      "category": "Fashion",
+      "subcategory": "",
+      "region": "Global",
       "kind": "news"
     },
     {
@@ -1652,6 +1839,17 @@
       "kind": "news"
     },
     {
+      "title": "424 Is Doing Some Pretty Exceptional Things With Leather",
+      "summary": "Summary 424’s Fall/Winter 2026 “ARTIGIANALE” collection explores leather craftsmanship through denim, corduroy, and paper-effect treatments.Fur-lined outerwear and heavily treated leather reinterpret familiar menswear staples through experimental material combinations.The collection introduces two new footwear silhouettes alongside collaborative pieces celebrating Sid Vicious and the Sex Pistols. That denim trucker jacket you’re looking at? It’s leather. The matching five-pocket jeans? Also leather. And that charcoal corduroy racing jacket? You get the point. For Fall/Winter 2026, Guillermo Andrade’s 424 is having quite a bit of fun with leat",
+      "url": "https://hypebeast.com/2026/11/424-fall-winter-2026-artigianale-leather-collection",
+      "source": "Hypebeast Fashion",
+      "date": "2026-11-28",
+      "category": "Fashion",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Jun Takahashi’s UNDERCOVER and Nike Return With a Minimalist GYAKUSOU Capsule",
       "summary": "Summary Nike and UNDERCOVER revive GYAKUSOU after a five-year hiatus.Highlights include the Alphafly 4 SP, Vomero Plus SP, and AeroLoft apparel.Drops start December 3 at UNDERCOVER before a December 11 global release. Jun Takahashi’s UNDERCOVER and Nike have officially unveiled the Holiday 2026 GYAKUSOU collection, marking the running label’s first release since 2021. Centered on 16 years of Nike innovation and Takahashi’s dual perspective as a designer and runner, the capsule evolves the “running in reverse” ethos for a new generation.Rather than using its historically eclectic palettes, GYAKUSOU strips back the colors to tonal whites and ea",
       "url": "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info",
@@ -1696,9 +1894,9 @@
       "kind": "news"
     },
     {
-      "title": "Don’t Snooze on These Sleeping Pokémon Plushies, Now 50% Off for Black Friday Weekend",
-      "summary": "Gotta catch some Zzzs!",
-      "url": "https://www.ign.com/articles/sleeping-pokemon-plushies-deal-black-friday-2026",
+      "title": "Everything Coming to Disney+ and Hulu for the Holiday Season",
+      "summary": "If you just subscribed to the Disney+ and Hulu Black Friday deal or generally want to check in on whether you're getting your money’s worth, here’s everything being added to Disney+ and Hulu in December.",
+      "url": "https://www.ign.com/articles/whats-new-on-disney-plus-hulu-december-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1707,9 +1905,9 @@
       "kind": "news"
     },
     {
-      "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
-      "summary": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona series.",
-      "url": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-kazuhisa-wada-ign30-interview",
+      "title": "Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
+      "summary": "Channing Tatum thinks he's \"too old\" to keep playing Gambit in the MCU's new X-Men movie.",
+      "url": "https://www.ign.com/articles/channing-tatum-thinks-hes-too-old-to-play-gambit-in-the-mcus-new-x-men-movie",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1718,9 +1916,9 @@
       "kind": "news"
     },
     {
-      "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
-      "summary": "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
-      "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+      "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
+      "summary": "It's a pretty good alternative to a 100\" TV.",
+      "url": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1729,9 +1927,9 @@
       "kind": "news"
     },
     {
-      "title": "Everything Coming to Netflix in December 2026",
-      "summary": "For December, Netflix has decided to onboard all the Shreks, Brad Pitt returning as Cliff Booth, and a new Pride and Prejudice adaptation. But that's not all!",
-      "url": "https://www.ign.com/articles/whats-new-on-netflix-in-december-2026",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "summary": "Worth it for Grand Theft Auto 6.",
+      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1740,9 +1938,9 @@
       "kind": "news"
     },
     {
-      "title": "Amazon Has a Bunch of Monopoly Board Games on Sale, Including KPop Demon Hunters and Animal Crossing",
-      "summary": "There's never just one version of Monopoly on sale, and I've rounded up all of the big ones for Black Friday.",
-      "url": "https://www.ign.com/articles/monopoly-board-games-on-sale-for-black-friday-2026",
+      "title": "Save 10% Off the New Xbox Nano Retro-Inspired Gamepad-Style Wireless Controller for Black Friday",
+      "summary": "Bigger isn't always better.",
+      "url": "https://www.ign.com/articles/xbox-nano-controller-deal-black-friday-sale-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1751,9 +1949,9 @@
       "kind": "news"
     },
     {
-      "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-      "summary": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside.",
-      "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
+      "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
+      "summary": "Backed by a 3 year warranty that covers OLED burn-in.",
+      "url": "https://www.ign.com/articles/alienware-gaming-monitor-deals-black-friday-sale-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1762,9 +1960,9 @@
       "kind": "news"
     },
     {
-      "title": "No, It’s Not Just You: Black Friday Is Decidedly Less Exciting This Year For Gamers",
-      "summary": "It's hard to get excited about Black Friday gaming deals this year, and here's why.",
-      "url": "https://www.ign.com/articles/black-friday-is-decidedly-less-exciting-this-year-for-gamers",
+      "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
+      "summary": "If you're looking for a value-priced Apple laptop for basic everyday tasks like browsing, media streaming, word processing, and the like, then the recently released MacBook Neo is right up your alley. For Black Friday , you can get it for $599.99 with free shipping. This was the original launch price of the MacBook Neo before the $100 price hike back in June. I've never seen it drop this low since then and I don't expect it to drop this low again anytime soon. Save $100 Off the 2026 Apple MacBook Neo The MacBook Neo was released on March 11, 2026. This is the only MacBook that's equipped with the A18 Pro chip, the same processor found in the ",
+      "url": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1773,9 +1971,9 @@
       "kind": "news"
     },
     {
-      "title": "Black Friday Sales Are Stacked With Game Deals, Here Are Our 10 Favorites for $30 or Less",
-      "summary": "To help narrow down the search for good video game deals in Black Friday sales this year, we've gathered up 10 of our favorites on sale for $30 or less that are worth grabbing while they're still in stock.",
-      "url": "https://www.ign.com/articles/black-friday-sales-are-stacked-with-game-deals-here-are-our-10-favorites-for-30-or-less",
+      "title": "Sebastian Stan Says Thunderbolts 'Felt Like a Success' Because It 'Had More Nuance' Than Recent MCU Movies",
+      "summary": "Sebastian Stan has said Thunderbolts* had \"more nuance\" than other recent MCU movies after the film struggled to perform in theaters.",
+      "url": "https://www.ign.com/articles/sebastian-stan-says-thunderbolts-felt-like-a-success-because-it-had-more-nuance-than-recent-mcu-movies",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1784,9 +1982,9 @@
       "kind": "news"
     },
     {
-      "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
-      "summary": "Check out Raylo's Black Friday gaming subscriptions, including PS5 and Xbox GTA 6 bundles, Nintendo Switch 2, gaming TVs, and more for a complete setup with £0 upfront.",
-      "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
+      "title": "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
+      "summary": "Choose between Pokemon Pokopia, Donkey Kong Banana, and Mario Kart World.",
+      "url": "https://www.ign.com/articles/nintendo-switch-2-choose-your-game-console-deal-black-friday-sale-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1795,9 +1993,9 @@
       "kind": "news"
     },
     {
-      "title": "Get $20 off the Pokémon TCG: Delta Reign Booster Display Box This Black Friday — Now Its Lowest Ever Price",
-      "summary": "The Pokémon TCG Delta Reign Booster Display Box hits a record-low $199 at Amazon for Black Friday, bringing 36 booster packs down to just $5.53 each.",
-      "url": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-display-box-black-friday-deal",
+      "title": "The New Solos AirGo™ V2 Glasses Are 20% Off for Black Friday",
+      "summary": "For those interested in exploring stylish smart glasses of the future, the Solos lineup is setup for making every day a bit easier, via meeting reminders, music, language translation in real time and more.",
+      "url": "https://www.ign.com/articles/solos-airgo-v2-smart-glasses",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1806,9 +2004,9 @@
       "kind": "news"
     },
     {
-      "title": "The 14 Best Tech Gifts We Recommend for 2026 and Beyond",
-      "summary": "Top (unranked) picks from our staff.",
-      "url": "https://www.ign.com/articles/best-tech-gifts-2026",
+      "title": "Secretlab's Cyber Monday Sale Is Live With Deals on Some of the Most Popular Gaming Chairs",
+      "summary": "As Black Friday continues into the weekend (soon to give way to Cyber Monday) it continues to be a great time to buy games, accessories, and setup upgrades. Consider these from Secretlab, which makes gaming chairs, desks, and numerous accessories. Today, you can save up to 20% on some of Secretlab's best-selling products, including the excellent Titan Evo gaming chair. We've compiled some of our favorite deals available from Secretlab for Black Friday below. Save 20% Off the Secretlab Titan Evo Gaming Chair The Secretlab Titan Evo is one of the best gaming chairs out there, particularly at a 20% discount. It features fantastic customization w",
+      "url": "https://www.ign.com/articles/secretlab-gaming-chair-deals-cyber-monday-2026",
       "source": "IGN",
       "date": "2026-11-28",
       "category": "Gaming",
@@ -1817,10 +2015,43 @@
       "kind": "news"
     },
     {
-      "title": "5 Unnecessary Nintendo Switch 2 Accessories to Buy Yourself Before Black Friday Ends",
-      "summary": "Warning: You may not need these items, but you'll probably end up wanting them.",
-      "url": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026",
+      "title": "Here Are the Top Black Friday 4K TV Deals You Don't Want to Miss, From Budget to Best",
+      "summary": "Best prices of the year on top brands including LG, Samsung, Hisense, TCL, and more.",
+      "url": "https://www.ign.com/articles/best-black-friday-tv-deals-2026",
       "source": "IGN",
+      "date": "2026-11-28",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "How To Unlock Permanent Health, Stamina, And Focus Buffs In GTA 6",
+      "summary": "Activities in Grand Theft Auto 6 tend to be rewarding in more ways than one. Some give you cash, vehicles, and weapons, while others net you new cosmetic options. Likewise, there are those that further improve your characters’ stats and capabilities. Here are several methods to permanently increase your health, stamina, and focus in the game. In This Article The daily grind: Exercising and going to the gym Focus increase: Shirley’s Rum Focus increase: Project Rumba/Brainwashed Health increase: Circles of Hell Stamina increase: Kyle’s Hazardous Materials Stamina increase: The Final Flush The daily grind: Exercising and going to the gym Most of",
+      "url": "https://www.gamespot.com/articles/gta-6-permanent-health-stamina-focus-increase-boosts/",
+      "source": "GameSpot",
+      "date": "2026-11-28",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "All Luxury Watches In GTA 6",
+      "summary": "You’ll barely feel the passage of time while playing Grand Theft Auto 6 . One moment it’s still early evening and you decide to do a couple of missions. The next it’s already noon and you forgot to eat breakfast. With gameplay so engaging, you might as well collect luxury watches so that, at the very least, your characters look more dashing while exploring Leonida. Note that finding all luxury watches in GTA 6 unlocks a pretty nifty cheat that allows you move forward or pause time. In This Article Luxury Watches in Mariana County Luxury Watch #1: Novak Laurent Alcazar Luxury Watch #2: Crowex Octane Elite Luxury Watch #3: B&G Ark Royal Quantum",
+      "url": "https://www.gamespot.com/articles/gta-6-luxury-watches-guide/",
+      "source": "GameSpot",
+      "date": "2026-11-28",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "All Secret Tattoos From Magazines In GTA 6",
+      "summary": "Tattoos are an empowering form of self-expression, and you can choose from various options to make your characters look more badass in Grand Theft Auto 6 . Dozens of parlors dot towns and cities in the game and there are also several unlockables. These items known as Magazine Tattoos need to be scanned using the WAiNK app. In This Article Magazine Tattoo in Mariana County: The Freedom Raft Magazine Tattoos in Kelly County Magazine Tattoo #1: Glide or Die Hovercraft Magazine Tattoo #2: Circles of Hell Skull Magazine Tattoo #3: Home Street Home Magazine Tattoo #4: The Bridge to Enlightenment Magazine Tattoo #5: Tee’d Off Dino Magazine Tattoo #6",
+      "url": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
+      "source": "GameSpot",
       "date": "2026-11-28",
       "category": "Gaming",
       "subcategory": "",
@@ -1858,6 +2089,17 @@
       "category": "Space",
       "subcategory": "",
       "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
+      "summary": "Sydney Thunder fell narrowly short in the chase despite fine hitting from Laura Harris and Tahlia Wilson",
+      "url": "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "date": "2026-11-28",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "India",
       "kind": "news"
     },
     {
@@ -1982,23 +2224,34 @@
       "kind": "news"
     },
     {
-      "title": "O'Rourke returns to New Zealand Test squad for Australia tour",
-      "summary": "Tom Latham, the New Zealand captain, is set to play his 100th Test at the MCG",
-      "url": "https://www.cricinfo.com/ci/content/story/1564489.html?ex_cid=OTC-RSS",
-      "source": "ESPNcricinfo",
-      "date": "2026-11-28",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "“The Masters of Digital Monetisation Top 100 in India” - Indian Startup Times",
       "summary": "“The Masters of Digital Monetisation Top 100 in India” Indian Startup Times",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLVhuZ1JzSDFiLW9FbVlhdU01ckwyVE5HaWkwQXFMSDVsNHA2eHkxZlhSZ0ZPdm5ZZTdjMDBqNEl2QkQwUDAwLVBWdVYyQk5rbi1XMzZ2ZHh5bjU3TF9ZZXhqdTBOMjJvcHBvTF8zMzE5MTFRREQtWDQ2dGdtSEFMQzZDRUdBb0hmNUVWZld1LW9XclotRkQyUA?oc=5",
       "source": "Google News · Marketing Strategy",
       "date": "2026-11-28",
       "category": "Marketing",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "EduStack Academy Expands Digital Marketing and Technology Learning Opportunities in Thiruvananthapuram - Issuewire",
+      "summary": "EduStack Academy Expands Digital Marketing and Technology Learning Opportunities in Thiruvananthapuram Issuewire",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObXhOM2tTTzE3NHN3cElKN3lOZC16ajhfME9UV2R0SnljeVhTaF9PaUhHTGtnVVdDYlVTd1E3ZjdockptcU5GVGxYYmNtWHV5ejZmSjc5b2ZNWlVnM2R3UWg3Y2RGMEEwWmVaRHhiTTQ5VF9qek9GQkJ4Rmtodk9CYXBjbXlQdFpuSWRYYUNoWkwya3RaaDR2UHNCbWhHeHRYNUZKeTRkRXlITkxrWXp0LVNLZjNSTkxvQ2lzSnR6T1Q0WG9lbk1OMWlVX0U0dGdyRm5nR0VJVlhYMThRREE?oc=5",
+      "source": "Google News · Digital Marketing",
+      "date": "2026-11-28",
+      "category": "Marketing",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
+      "summary": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-11-28",
+      "category": "Stocks",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -2037,6 +2290,17 @@
       "kind": "news"
     },
     {
+      "title": "Indian stock markets end in red, Nifty and Sensex snap four-week winning streak - Telangana Today",
+      "summary": "Indian stock markets end in red, Nifty and Sensex snap four-week winning streak Telangana Today",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU82Tkxxb3JQa0R4MVhLSDdoUXZudHRBYTZlalJLN3lEOVlZQ1ROZWVEcllfUmxpdVQtcDJ3UGJBUU5VcWNUTmVhWlY3U2NUdEx0aDVvUFdnMjM5MTU2dFNtU2pHYUhZS1lsTnpIMjBCa0J3NFBBMUlISXpzd1JMUkJKV3cwVHZ0RXpYNVNWeTRmX3ZVSkRSbk1SdjJPRUhMWHJsOEFjZHQ?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-11-28",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
       "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
@@ -2052,17 +2316,6 @@
       "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
       "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "date": "2026-11-27",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
       "date": "2026-11-27",
       "category": "World",
       "subcategory": "",
@@ -2301,17 +2554,6 @@
       "kind": "news"
     },
     {
-      "title": "Inside the control room feeding your weather app",
-      "summary": "BBC Weather's Matt Taylor takes us on a tour of the Met Office control room.",
-      "url": "https://www.bbc.co.uk/weather/videos/c6y0xq8y757ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "date": "2026-11-27",
-      "category": "Science",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
       "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
       "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
@@ -2425,17 +2667,6 @@
       "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
       "summary": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’ A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to the House of Commons on Thursday, a sign of the strained relations between the neighboring countries. Elizabeth May, a Canadian Green party member, originally opened the petition for signatures in July 2026 after a woman from Calgary sponsored it. The petition requests that the Canadian government declare Hoekstra “persona non grata” due to his “US” diplomatic interference in Canadian domestic aff",
       "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-      "source": "The Guardian World",
-      "date": "2026-11-27",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-      "summary": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the province of Quebec barring public sector workers from wearing conspicuous religious symbols, in a closely watched decision that exposes the tensions between minority rights and the power of government to override those rights. In a 6-1 ruling released on Friday morning , the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated charter rights. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
       "source": "The Guardian World",
       "date": "2026-11-27",
       "category": "World",
@@ -2708,17 +2939,6 @@
       "kind": "news"
     },
     {
-      "title": "Can luxury save Macy's?",
-      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "source": "NPR News",
-      "date": "2026-11-27",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "",
       "url": "https://huggingface.co/blog/video-trainium3",
@@ -2728,28 +2948,6 @@
       "subcategory": "",
       "region": "Global",
       "kind": "research"
-    },
-    {
-      "title": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says - The Kyiv Independent",
-      "summary": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2xOLTBrY2RGTDJZRjBfVWlIemJMQmh5SzRKWkhIdXkyeEVRbUc0R1RWR2FLek9rYjgwR2FPcUJ2Qjd2LXV6eDVRd19VUjVpT2xWTVc5S1RtUjNhWUo4OUtKSkZTcGlWTTJscTlWeDdQMDNyT1ZaRFlDcW1vVHBST0ZTZGt5a0ZiU1psZVN4ZVFTMlh4dm9ZRlRMbUc5WW5uZDk2RjdBMjNjakYxSF9felcyV25udkdtSlhvcmNuaGRLU3ZldHN3ZW1n?oc=5",
-      "source": "Google News · Russia & Ukraine",
-      "date": "2026-11-27",
-      "category": "Russia & Ukraine",
-      "subcategory": "Russia & Ukraine",
-      "region": "Europe",
-      "kind": "news"
-    },
-    {
-      "title": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough - BBC",
-      "summary": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT0hCRWtIQ0V5LUJBTTNOSV8zZUY5X3FrRDFKWWRmYTJPVVdGOUZGV0xLREZDamtPWURqSndUVmVqY1NJUG4tNDBKeTdkbW9wdTBJVV9uLS16OUk?oc=5",
-      "source": "Google News · Russia & Ukraine",
-      "date": "2026-11-27",
-      "category": "Russia & Ukraine",
-      "subcategory": "Russia & Ukraine",
-      "region": "Europe",
-      "kind": "news"
     },
     {
       "title": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount - Al Jazeera",
@@ -2774,9 +2972,9 @@
       "kind": "news"
     },
     {
-      "title": "Kyiv offers Black Sea ceasefire to protect grain exports - Al Jazeera",
-      "summary": "Kyiv offers Black Sea ceasefire to protect grain exports Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWW9taURHbFpkMjd6YkFzNEliSVpaOW5zal9CUEY1R0kyS3NWVU9HbkIzRkNhcWtoOWgxUi02WWdWN1dpQTU5UVVpc3dGa04yVVBQbk1NQVMzSFBLVmxvUllTNTVwVEdwR1FtdGI3Nnppb0lvNjNRMUZwYl9EaXI1akI0VE5SRGcxVkxzVzNZbFM2S0RCc2JOdi05R2s1dlg4eVZIdDBB0gGrAUFVX3lxTFB6OWM4c1NpYjVhZUp2MVV1eUppS1lVLW1lNjIwaktRN1lWUDlGOG5meWIySTByVVhUQ2tnSGh4d05pVXN0SWxnSFlFc0lzVzhmQzlWaFRZTW5ELU0yWUpNYTIwVV8tQmhqODBCVzhQMjBseHVydHcydEJya3lJREtMbFd2aW0zMmlndy1oV2M2RHZPbzh2V3FQcV8tNE5xMmx1S3Jfb1NXNXdHVQ?oc=5",
+      "title": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says - The Kyiv Independent",
+      "summary": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2xOLTBrY2RGTDJZRjBfVWlIemJMQmh5SzRKWkhIdXkyeEVRbUc0R1RWR2FLek9rYjgwR2FPcUJ2Qjd2LXV6eDVRd19VUjVpT2xWTVc5S1RtUjNhWUo4OUtKSkZTcGlWTTJscTlWeDdQMDNyT1ZaRFlDcW1vVHBST0ZTZGt5a0ZiU1psZVN4ZVFTMlh4dm9ZRlRMbUc5WW5uZDk2RjdBMjNjakYxSF9felcyV25udkdtSlhvcmNuaGRLU3ZldHN3ZW1n?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-27",
       "category": "Russia & Ukraine",
@@ -2785,9 +2983,9 @@
       "kind": "news"
     },
     {
-      "title": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’ - Al Jazeera",
-      "summary": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’ Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWhTZEtvSHh2TnVxc2VyZHdvaTFta0F0WGI4TTc3aHhIZzk0dV9iZXJSSGk0VEFDd3JQZ2puU3dERnlzc0h2TEdFcVVSaXhOZXVrTlN3MDBmZmZXUlFrQno0MDNWQ1dCU1hsTnVWYzBFOUlXRjQzd21CX3ExWmR1T1JDNEkyTm9yU2JZeW8waFFCTDI1cHB3cmFWXzNuemkyR3NRZ1hnMDdUZHVTOGpjN3U3MDA1QdIBuwFBVV95cUxOd242M2lqRVpQSGdGdEEyMk4wQWZzZjFPTnJBWXoxaURLaFdhUnZHQUpubzlVVTJzYWp2SUtRTVNKS1FhWG5TMGNLSlltVmdFZXNNdUEyUmx0THZ5aTdhQ1ZzTlFQaFJ1TThZY1B0MHpObS1YeGFxeFk4czg3aVZpRElDcVVnYTJjRDB4SjRXYlY4QzkxZ0V1SWNQZ3hnOXRaNWRLam5HdkxZRTF0NzFkWmxicmNEbWNodkxj?oc=5",
+      "title": "Russia’s hybrid war on Europe evolving, but failing: IISS - Al Jazeera",
+      "summary": "Russia’s hybrid war on Europe evolving, but failing: IISS Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1EdWxpNDFBQ2NFLWNNZUJjSHloMDd4cXM0QVIxY2dKOVk1SlA4SThmTWVEVGc1SFB3WTQ0WWZBejU0dUZlRE5CblRjbC04UTBJLWlGSzFEX0gxMVVHQkc4X1dhUmJMRHdKdjdlNV8tUkU3WnhfeHlCQ2h0OXoxUzVIdHI2cC1KMEN4cGUzTG9vTHo4MGxhR1lPTnHSAaIBQVVfeXFMT3ZGMERBTzlsUVd0a240SlpPNVhJYjB0akdlMXI1U1RwR2sxSHdpWjhLWVhNcTcxQWg0MVFZRzY0ZTZpZ0FZRHZ4SzFMdHhKYjNxaTY2RWdpNzcxMVZwXzRfVlpNakw2RlV6cXpKOGMySjJxWTl6QUVpQXBJZWJrOWhGNnhROHUtVzJMb196d3N5dVJjTldtZ19CSnFFYkUxMHNn?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-27",
       "category": "Russia & Ukraine",
@@ -2796,9 +2994,9 @@
       "kind": "news"
     },
     {
-      "title": "Ukraine war briefing: Kyiv launched more long-range strikes in 2026 than rest of war combined, data shows - The Guardian",
-      "summary": "Ukraine war briefing: Kyiv launched more long-range strikes in 2026 than rest of war combined, data shows The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEVienFUcEhQaDhycjBhVEhBWmNKLWpIVXF2SmtKMnBHd1VhOTViamZ2eFRfQlR5YTVBQTdmc1RCMEpTOGpyOTJiUFQtMXRmejJTcEFYMUtGWEdxZVNMYjZwR3Rxd1Jubl81TVJlZnFxYjhxQkZldDUyQUJKMVpPUWs0clJHUXZiNm5IY3lLaF83dHlMem9CZl9ESVdTeE0tamp6OEZReDl2eEpLZ1BVM0tsdzdWTTNTOTFMeGNtOGpRNnVoYUh0U25YUEJEUlZxektTa2JpMHBSdFRCeGVKbjhTOA?oc=5",
+      "title": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough - BBC",
+      "summary": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT0hCRWtIQ0V5LUJBTTNOSV8zZUY5X3FrRDFKWWRmYTJPVVdGOUZGV0xLREZDamtPWURqSndUVmVqY1NJUG4tNDBKeTdkbW9wdTBJVV9uLS16OUk?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-27",
       "category": "Russia & Ukraine",
@@ -2851,28 +3049,6 @@
       "kind": "news"
     },
     {
-      "title": "South Korea lets North Korean fisherman resettle in South and returns six others - Daily Excelsior",
-      "summary": "South Korea lets North Korean fisherman resettle in South and returns six others Daily Excelsior",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcHUwcjNITk5Ud0JZS25ET3BjNEdzc0g2TDR1MkUteDdzYVQxekNWZm5aVzJXUnppdnB1UE9WV1RQVFVRQ211TE9HVzJmd2k3TFB0Ti12YzhFcldlaEtWR2pUSzk3LTcxbUphUmxqU1hCcmJTUUdabFNubkxVTk11Wm1rdmZwekFJT3NlcWw3R3dUSmRXMS03SmpoZE5MRXZVQUlydnlkSGY5dGszX1phRWZR0gG2AUFVX3lxTFB1N2dmNXJhMmxUeXZyX2RPYWZzTV90ZzZsOWo4Mkxsdk9SRzRzTWo1YngtM1luUllmMnp1dllnTHpLTV9teVk1ZEZvYk85em5vQmhVcDZTZDZ0N0Y2UlBGc29NMDV5XzFSUWFXMVBUWDBtelZIcWw1THJoVDlhWU8teUFtZ2pTMGpfemVRQVY2YWFTdXl4cXBxMVFUNXZpU1R0S0puWGNsNTJWMGtXOFlvNnYxS2hn?oc=5",
-      "source": "Google News · South Korea",
-      "date": "2026-11-27",
-      "category": "South Korea",
-      "subcategory": "South Korea",
-      "region": "Asia",
-      "kind": "news"
-    },
-    {
-      "title": "In Return For Sharad Pawar's Delimitation Support, Cabinet Berth For Daughter Supriya Sule: Sources - NDTV",
-      "summary": "In Return For Sharad Pawar's Delimitation Support, Cabinet Berth For Daughter Supriya Sule: Sources NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUjItS29GSThkelktd0swdi0tNDM1OG5jWnZYNmQzTFVOUkgwTlYxbHpzVmdVU3RhTXhWNTljYW1JaWRtc0xBNi1GX1BWcmZyQ3VpZk5HQWVwdGFmejFBcHQtQ3c1UmprZTg0dlA0aUxXTkFyalhuWUE5YWh1YklVTFE1Rml3THFpRjFWTm1FekVENzVxaVBJajRRY25aOTN6WUNoaWJmUGp1X2RrZ0JVNndPS1l4LWZOT1VsM3hFLXY3bXBqUk54enBtYUxrR1FreFcydtIB3AFBVV95cUxPY1FPVHplWDhydGVxTHltSlhwcFVhMzJKcHdmQXk1TEFMVkY0TUhVTkVsSXFGTzc0MjgtQVpHRTEwUXMyR2hxRkJnZzJabDFzVXhiQ0ZXUU1ZR2VKRTlEQW1xNThUeXJRbENsdnJfb2FISVl1Nk9MdDItdFBNeEU3MkNQNDRxMUROMXVSY0x2enQ4V0RYSVdFY1lkWnZEdVBOMGdqNDNWdDJYOXBXSnYyS2RpY3hITUNxTXBLUHQ1b0xjb1dPUTdwY3dYeF9mWFBFVk94bDRoX0FpQ0M0?oc=5",
-      "source": "Google News · India",
-      "date": "2026-11-27",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "Threats to withdraw from hosting the 2030 World Cup grow ahead of Spanish election - Goal.com",
       "summary": "Threats to withdraw from hosting the 2030 World Cup grow ahead of Spanish election Goal.com",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1B2MVJnWXJac1ZlZE8zRzg1a1puTW13S19yVlNDb3hHNXQ3S2NQb3Y5T0FqdlV3V1FPQkFNVG9oaGc1UVI0Vk1ZNjE4OWtxNHJKTnpDRFpGQTk4T251cjVabHpIdnMyZnBQZU5seldmOVNlazVsQ0s5Q2dhc0RXMGU4LTBNbHZpc1FFOVBGcTNnbWFjTnVzUE45dWFscXRwdG1LNEJzSEZYZXNZZURrS2tlSC1tQXdRMUdScy1fRVhuUnZzQ2VVanRpcw?oc=5",
@@ -2887,6 +3063,17 @@
       "title": "Why should we care about Taiwan's nine-in-one elections? - ABC News & Headlines – Australian Broadcasting Corporation",
       "summary": "Why should we care about Taiwan's nine-in-one elections? ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE03eXIzLVBNNEJRUmhpUGRIS2hhNmVybXI3a2V2WDlWYWw3aDF3SHRWRGw3WUpIQ2hlTEdSaUtZaFdlbm1tN3pHcHRZLTZFR20tY3FncnlBcW01MmtFUG1udnA0Ujk4UHlHVGlrUkJUWkN4dFpHTVk2cWNlc0pGemI1OF9yWWNfQVBVZkh6OA?oc=5",
+      "source": "Google News · Politics",
+      "date": "2026-11-27",
+      "category": "Politics",
+      "subcategory": "Politics",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "New Zealand election results: Ruling coalition loses parliamentary majority - BBC",
+      "summary": "New Zealand election results: Ruling coalition loses parliamentary majority BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeGZDb1k0LU9ZTm13YjRiUjhET2xxU3FqaVdkaVN5Y2F1NkR2WVJRVVgyODBSaTFRZW9MNXdNYVJ6U0pUOUx2dlluRy0yOFMyRVFOR3U0VHpiVE0?oc=5",
       "source": "Google News · Politics",
       "date": "2026-11-27",
       "category": "Politics",
@@ -2931,39 +3118,6 @@
       "title": "Stylish Winter Staples to Secure From Reformation’s Black Friday Sale",
       "summary": "Reformation’s Black Friday sale is here. Vogue edits the standout dresses, jackets and skirts from the sale, which offers 25% off across the site.",
       "url": "https://www.vogue.com/article/reformation-black-friday-sale-11-27-2026",
-      "source": "Vogue",
-      "date": "2026-11-27",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Puig To Acquire Parfums de Marly and Initio",
-      "summary": "The two French niche fragrance brands were sold by private equity firm Advent International to Spanish beauty giant Puig.",
-      "url": "https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio",
-      "source": "Vogue",
-      "date": "2026-11-27",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Models Off-Duty Love a Salmon Sneaker—Black Friday 2026 Lets You Get a Pair for Less",
-      "summary": "It’s no secret the model off-duty set loves a comfy shoe, with Salomon sneakers being one of their top choices—get a pair for less this Black Friday.",
-      "url": "https://www.vogue.com/article/salomon-sneakers-black-friday-sale-2026",
-      "source": "Vogue",
-      "date": "2026-11-27",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The ’00s Black Ankle Boot Is Back—And It Goes With Everything",
-      "summary": "Five surprisingly “now” ways to wear the black ankle boots of “then”.",
-      "url": "https://www.vogue.com/article/2000s-black-ankle-boot-pairings",
       "source": "Vogue",
       "date": "2026-11-27",
       "category": "Fashion",
@@ -3159,28 +3313,6 @@
       "kind": "news"
     },
     {
-      "title": "Alan Wake Dev’s Forgotten TV-Action Game Hybrid Is At A Huge Discount Right Now",
-      "summary": "I loved Quantum Break . In fact, I dare say that I still love it to this day. Combining Remedy’s pizzazz for third-person shooters with the boldness to add TV show elements to the narrative experience, Quantum Break’s time-bending power fantasy is one that hooked me from start to finish. After playing it at launch, I let the dust settle before playing it once again in the early 2020s, and now, it’s time for another playthrough—and you may as well join me when it’s this cheap. After Alan Wake’s horror-led approach, with Stephen King vibes oozing from the entire experience, I don’t think any of us expected it to become a larger part of a connec",
-      "url": "https://www.gamespot.com/articles/alan-wake-devs-forgotten-tv-action-game-hybrid-is-at-a-huge-discount-right-now/",
-      "source": "GameSpot",
-      "date": "2026-11-27",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "I Was Wrong About GTA 6",
-      "summary": "Some months ago, I wrote about how, even prior to its full reveal, we already knew what GTA 6 was going to be . Although not unique to the franchise by any means, GTA games had always followed a very clear formula, rarely upending it in any meaningful way. I strongly suspected that the 13-year wait for GTA 6 would result in a very pretty version of a very familiar game. As release approached, I worried that for all of the praise heaped upon its story and incredible level of detail, all of that was merely a veneer on the same game we've been playing for 25 years. And in many ways, that is true; at its most basic level, GTA 6 is still a game ab",
-      "url": "https://www.gamespot.com/articles/i-was-wrong-about-gta-6/",
-      "source": "GameSpot",
-      "date": "2026-11-27",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "The best Black Friday deals Ars could find",
       "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
       "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
@@ -3269,9 +3401,9 @@
       "kind": "news"
     },
     {
-      "title": "China stocks surge most in two years as Beijing vows stronger market support - Reuters",
-      "summary": "China stocks surge most in two years as Beijing vows stronger market support Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp?oc=5",
+      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
+      "summary": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-11-27",
       "category": "Stocks",
@@ -3280,9 +3412,9 @@
       "kind": "news"
     },
     {
-      "title": "Why Has the Stock Market Gotten so Volatile? - Morningstar",
-      "summary": "Why Has the Stock Market Gotten so Volatile? Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2c0VWxBZzJDRHVWaUZZN0FteTM1MTlKLWMxSmFUTElvN2lCTVZtSnNUQmVtYmNjbEJiNWFEc2JibE1nOG9fM2VoRldDTHpIR0pqcmdYUFVMamNPRVFTN2gxdmVkX3F1V200RFNOUHVsX0Q1SFZyYXpvR3pBMkFGUw?oc=5",
+      "title": "China stocks surge most in two years as Beijing vows stronger market support - Reuters",
+      "summary": "China stocks surge most in two years as Beijing vows stronger market support Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-11-27",
       "category": "Stocks",
@@ -3305,28 +3437,6 @@
       "title": "Gold, Stocks Or Debt Funds? What Investors Should Choose Going Into 2027 - NDTV",
       "summary": "Gold, Stocks Or Debt Funds? What Investors Should Choose Going Into 2027 NDTV",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVlpYRW5mdzZEVnV4b0JSQWtDRVJFcWFuN1c1TlBvcmZta1hnUldjNm5ONmxjbm02dnNTWTZjNEhYdXBFQ1NUc1VZTFZkMGJDUDVSaDRvYW0zOEMxeEd1ZUtIdC1idlZvY3NUMzNWaDRLWG5JTnlDVXgwSm42ZXpFNnd5eEc5YnhSeHVNeHhrZ01YX0hHaEpCZGxSODBEZW9UM3MwNnVaeWFvVXUzZVRVNnBMM2hPNU5NWmxOWE5VeHBLZTQ4UjUzT2dfbDZyVml5Tno0R9IB3AFBVV95cUxPVXlTVEV3SW00eXRYNGM5aGlkUksxUkdRTGpOVEZqVldEMXN1bzkybG55UVM4el83VGNueGxrVGpQbUduQjJRTDZaN090clZRWnZ3THpkM1l2MWZaZWxNQ21UdkZQaDdMUzFORzdDOWdMMEQ3NGl0VHNmTHlCbGl3cFc0VXZFNG9wWDlwZmdLdm1XYWdJVklHQVNKSlBmcUVIQjNMOEFpakFGT1o5N1gxWUh6bHVWVlQ4MVFERHg5ajdvTnkyTTJsTlhRS2Nackl4SG1UNmZhVUVTNHFV?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-11-27",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
-      "summary": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-11-27",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "China’s Cabinet Stresses Market Support in Rare Midday Statement - Bloomberg.com",
-      "summary": "China’s Cabinet Stresses Market Support in Rare Midday Statement Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-11-27",
       "category": "Stocks",
@@ -3423,17 +3533,6 @@
       "kind": "news"
     },
     {
-      "title": "U.S. stock market today: Nasdaq futures lead gains ahead of Black Friday session - Traders Union",
-      "summary": "U.S. stock market today: Nasdaq futures lead gains ahead of Black Friday session Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDItMXZXLTlCVS02ODJxQVdDal9IQzNNM0lTZzhJaFBQR0ZLbzZlbjZIS3FnbHRHczBGNlBQM3ZOVTNSVXhRVXltb3dVeFZTOHJhUTl3VEZYWElITHBfXzkxUGJZOXVocTR5ekRyUWFSTXdaaE1NMEJseXN6Y0JOSHNqV1ZueThnb1poakZmZmJFQ25rNDZtWlhGWQ?oc=5",
-      "source": "Google News · US Markets",
-      "date": "2026-11-27",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "United States",
-      "kind": "news"
-    },
-    {
       "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
       "summary": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short Benzinga",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVl92T3dva1RSSV9rc0JZWXA0ODh2Z2xUZXpnRkNpenpQN1F5UGQ2Y3J5MlZxNUY5Nk84c2l6YXN0NzctYWFxNUdfaHBQaHFSZnBYSWhiWTVEN3pmSm9Ud21LOFA4dEIwRUVzeVg3cF9YdDJiUjNlYW9CajVjOG12aTkyNnRRX0g0RUZTWHBxYzlHcTMyVjZPUmgtM3VGMXVScUVsVVJiZ0RyVlZITTUwclREX3BJckZMZFZ5aVZMV2ltaV8tWjZzcjB6cUlrR25FcEU1bktfUmExUmFfREdGM1A0MG1YYVJOMVgwS2NvMENJcG9IUnlxWEp5Tzhwb1VGVFRKaGVOY3Z0Qi1jRzNhZENudk1FcFJ1SkE?oc=5",
@@ -3467,9 +3566,9 @@
       "kind": "news"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - The Times of India",
-      "summary": "Stock Market Today Highlights: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZUVWNkowaUxLWDdON0x6VFJnVFhIV0tIVTNpTFVqaDFqRkhCQkVYSG90SEFwRERkQkc1MDU0aFVsdEg3YWk3UHZpazh5a2NLQU9fd3BsU0pMTFcxYXVmQTRmcDV4S2hwN2ZLS0sxSTlDLXA1ZXM4a0NRdDhjU2NtTEM1S0JMRUlSZXhId2hJajZ6SkJpMU1rai1wUUtEeEJpeUhJaDhfQjRUUkp3dDFuc1g1VVAycHF0b0RpUW15LTF1VzVCSmpabWJUT29TcHhXQUZzUGZtMURCeTFEdU9lTllvVlc0U2JCaGFpd0xkbzdoY283ZWNyVjBGTmpFQ2tnc2N1Y2d1aDRsRDRUdU5rWEVYRmI2Rm44aUN4aUNjV09JcWNlLWJSRHJUVDNxRmIxT3U4LWVB0gG7AkFVX3lxTFBoeGpfbmtJR29TckxINnI1eXBldGw3NXh5bmNCMFFNRDZmcnpTaW9GdzI3T25TTGF3M1NFZ3ZfNnRjdjdJOVR3ZHozMVowNTBwX2tYLVk0eFNZdkRzS1p5d1I0bjJfTGVUMm5qazJlN3dZd2toaTk2VkZxVDdrYjVRU2wxb3J1T2xVYW5xY2Vud2hUUzZRSVY0RjlQVjhzQVo3bTFZY0hYczgtY3lwZFZMMjl5ZzRIcHYxRTZsS1YyM21kZm5wd1huRWFPalVKSUpZUWhaVkdnQW5fc1dJMmtpVmZBMDlnZmwxbFFpSXNVRUdLVXc0ZHVVaVZhdzdGTXNXcV9uWjFkSEZIVGp0REFvTzZjZ2VtRmJ0MG1FWThGQ2Y0UUZOLW9kNFI1S0hPeFJDdXBpeEphdVNoOA?oc=5",
+      "title": "Stock Market Today Highlights: Sensex ends over 350 points; Nifty tops 25,850 despite tariff concerns - The Times of India",
+      "summary": "Stock Market Today Highlights: Sensex ends over 350 points; Nifty tops 25,850 despite tariff concerns The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQYU5Yam5fQllmNHJfQmZpN3Y3dWlVYWZVUEtMS29KYjltcHB3a0N4U01mSFdqejA4NEEtaWd2SDcwY2s4UVdwU1JPYVVKeW5hWll1U0hyUkRHb1hWS0FkVGNrQmtjWW1CSkI0WUM2elhTc2tKTmNBQnZ5TWlrYmdVS1pLbkx0cUMxRTVvbWJacUhnMDlvLWZQY2ZTQlE5SGQtX0xGc2R5ZTNWSVpqVTlmSTZyM2pDbkN3S0RybUtIcGgzNUwxbWtqUHdGNUthSDVOMG1LU3gweUhJdVdFVGFmMXN4SlhSQXhhT0NFMU9PREZVTzB4Y3lhYlE5aHROODNBSFVtRk5Sc3pHbUNlNDNYdGtEVjFCdkt3TGpBcFhjQ28wc0NZWWRMWHF0V1FyQWFNNjM3RDZ3?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-11-27",
       "category": "Stocks",
@@ -3500,6 +3599,28 @@
       "kind": "news"
     },
     {
+      "title": "Closing Bell: Bears take charge; Sensex sinks 989 pts, Nifty at 25,600 - Moneycontrol.com",
+      "summary": "Closing Bell: Bears take charge; Sensex sinks 989 pts, Nifty at 25,600 Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZnNkT0Z0dEg0MzhjX0xJc3ZpMTdYUG1fOGVHeFdJSldYOEh2ZHlSbnVieXNmZkhjanZXNDF3LVBjSzM3RUxNcTNOVWhaT08xTW9mejhUaTJGZzR2akNQLVF4b0I3ak5EbGxxblF4ZE9zSGVnNDM4cWdkUC03RzRIWDRDY18ya3M1WUNKdDloaDlCVWNhdGlLb1FHMlBiSk9fRVEzMm1ENHM2NmdYajlLV2M3MG5uQmllUkc1eUtkdnUzVDg3OVdnbWpkLWQ1eTF4bGJJNW0tRkNHSVB5X1JFWVh4SXBER2NUUXRsUTBJZXhwWFlfN19mSXhDQUpYbE1QXzVIdDk0NzJVSHpNbW1PYzB6VjJqSm5nVjJib3VLcjF5elXSAagCQVVfeXFMTnZlZzRZOV81MjB0d3Z5SGx0WldTMVJ2ellyN0QwWWRvdlFhdU1DUTVEMTI2Ty1iSFlXX0ozd3JVUVM5MGhWZEpEMUoxOFk0X2EySGxNTWEzN1V0bkJwRzhxR0ExS3pzcjNDWldPbHVUenJ6bm4wTlVwNUtxRnZNVHBWMnZJM3JtRDdiLXYxTTRxQTFpLTBwYlZsRzhlLVJzNkhHVmE0VnZ2dkVOLW5QaVlvak54NzduOGpUWVJkRGxIZVgzYXR6c1lrZkVMN0E5M2NuMElGU0FMZVlHM1k3T3JxenA5SU9SdElkVFN2RmN0V0tYV05zcEViMDVSWlZ2eDVLLWNHdnY2THlqVlZHUHdzUGlvZ0JfV1ZaM2NaWjhTek11WDdWeTg?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-11-27",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - The Times of India",
+      "summary": "Stock Market Today Highlights: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZUVWNkowaUxLWDdON0x6VFJnVFhIV0tIVTNpTFVqaDFqRkhCQkVYSG90SEFwRERkQkc1MDU0aFVsdEg3YWk3UHZpazh5a2NLQU9fd3BsU0pMTFcxYXVmQTRmcDV4S2hwN2ZLS0sxSTlDLXA1ZXM4a0NRdDhjU2NtTEM1S0JMRUlSZXhId2hJajZ6SkJpMU1rai1wUUtEeEJpeUhJaDhfQjRUUkp3dDFuc1g1VVAycHF0b0RpUW15LTF1VzVCSmpabWJUT29TcHhXQUZzUGZtMURCeTFEdU9lTllvVlc0U2JCaGFpd0xkbzdoY283ZWNyVjBGTmpFQ2tnc2N1Y2d1aDRsRDRUdU5rWEVYRmI2Rm44aUN4aUNjV09JcWNlLWJSRHJUVDNxRmIxT3U4LWVB0gG7AkFVX3lxTFBoeGpfbmtJR29TckxINnI1eXBldGw3NXh5bmNCMFFNRDZmcnpTaW9GdzI3T25TTGF3M1NFZ3ZfNnRjdjdJOVR3ZHozMVowNTBwX2tYLVk0eFNZdkRzS1p5d1I0bjJfTGVUMm5qazJlN3dZd2toaTk2VkZxVDdrYjVRU2wxb3J1T2xVYW5xY2Vud2hUUzZRSVY0RjlQVjhzQVo3bTFZY0hYczgtY3lwZFZMMjl5ZzRIcHYxRTZsS1YyM21kZm5wd1huRWFPalVKSUpZUWhaVkdnQW5fc1dJMmtpVmZBMDlnZmwxbFFpSXNVRUdLVXc0ZHVVaVZhdzdGTXNXcV9uWjFkSEZIVGp0REFvTzZjZ2VtRmJ0MG1FWThGQ2Y0UUZOLW9kNFI1S0hPeFJDdXBpeEphdVNoOA?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-11-27",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Stock Market Highlights: Bears tighten grip; Sensex plunges 989 pts, Nifty slips below 25,650 - CNBC TV18",
       "summary": "Stock Market Highlights: Bears tighten grip; Sensex plunges 989 pts, Nifty slips below 25,650 CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeEhnR0RwVWtCXzFhbDRJa3JGX0lyNU82dkpYLXpCeWVZLXRpWDRJTFRzdUhPX1lKcWY3NEhqcTNFQVlUMUs3OElRdElKaDJOZVFjamtzTHNjZ0hLNEZtRGlHeDI3S3pIcHVCSTk1Vm5iM1h6Q2NiLXYzbWRqY3pzaVBWSkJjVnNyXzlQTzJrR3F0UVAzTllXbjZBSk1Qc25YN3N5MTNaUTg2MW9sbVJpbDBZcFg1X2JMYTNZNlRnaGM3LTVBZ1N6WlhrTzNlbVZwaWc5b0JBY296NXVRMElZZjVMT0RPYWEwZjRoUFZNMUNRaEM1OXBQYTdXZ0ZRaFBKbE5qddIBigJBVV95cUxQcFFlNjQyZGZtMlNXcHU3QlUwVUE4VGJGTkVRMkYtM09mR2N2eWx0c0dEa2hrNWtMeGxuRWxPTVRmWm9nUUFzbnRFekJTSE4zVDFxU3lZSVhHYWVrbHVRZmNROXZ5Y3VxSzJoYlNtWEQtS0dfX0RocnA3cThzY01Na1lBczBQS3Iya0MtNFNaNWlBVGZVUm5RbFczSG5UUmtVQkQxZ1FmTGlfUVMzamtfaWpHS1J0WDhDdjZnTVk5dTRKMEFBa2l1MTc4eWVZQW9EMzB4SHhuQVN5WUpLU1IwQTFQdGd2WVFaZE80YV9rd0FyUF83Q0Z6MlRZQ1FDWGJZWE5rQkdYS2dPQQ?oc=5",
@@ -3511,20 +3632,9 @@
       "kind": "news"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex ends over 350 points; Nifty tops 25,850 despite tariff concerns - The Times of India",
-      "summary": "Stock Market Today Highlights: Sensex ends over 350 points; Nifty tops 25,850 despite tariff concerns The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQYU5Yam5fQllmNHJfQmZpN3Y3dWlVYWZVUEtMS29KYjltcHB3a0N4U01mSFdqejA4NEEtaWd2SDcwY2s4UVdwU1JPYVVKeW5hWll1U0hyUkRHb1hWS0FkVGNrQmtjWW1CSkI0WUM2elhTc2tKTmNBQnZ5TWlrYmdVS1pLbkx0cUMxRTVvbWJacUhnMDlvLWZQY2ZTQlE5SGQtX0xGc2R5ZTNWSVpqVTlmSTZyM2pDbkN3S0RybUtIcGgzNUwxbWtqUHdGNUthSDVOMG1LU3gweUhJdVdFVGFmMXN4SlhSQXhhT0NFMU9PREZVTzB4Y3lhYlE5aHROODNBSFVtRk5Sc3pHbUNlNDNYdGtEVjFCdkt3TGpBcFhjQ28wc0NZWWRMWHF0V1FyQWFNNjM3RDZ3?oc=5",
-      "source": "Google News · Indian Markets",
-      "date": "2026-11-27",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Stock market outlook today, 27 Nov: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "summary": "Stock market outlook today, 27 Nov: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORk5OOFI0dE5VakUtaGx6ZzF2ZjVnY3poeUtvNXpRdEhYSk9BX2Rsd0k3VFRjNjhNRVA3RUxMMGdpeXhtZ3RqUDlYajFfY1VxNzJCbHpTNWNCSUZxeXFuOVJ2NHgxdFVzYVV2bWY3aFVueERPU2VpUGhBd21YMFk4ZzN5Yy0ya0N1MUtPSnFGMkNLNmhNVk9BQjFRN0dVazFiWjJoN1NUU2dGbkpJNG5ZY0tfeXVGa091SmcwZGVpS3lDbWVRMHU3YXFtSkdIQ1RPRFRPNk1MWGxCaXhTRlRmRmR1OXRDcVZwU19sYzRiajBSNTZPYzA5aEJwVjJvUy0tWmo2TXNOdWNBd9IBjwJBVV95cUxObGg5TnVBODg3LU9PbG9aZWpBU1dnVlNRV29acWZvQ19Sd1lKc0RvajBDM041SlhjS1pmb29hNDQ5OUhVZnNSZ0tqN25KZXdNN1psb1dXRzZMYjVsSmxicm5RUFpkZTM2QzlLeUhRdklSSzFITU9VUEpJcDBHZmdvSmhfQTVRZzRJU1dlNkRHTEE3aDM5X3BleHJKQXFoeUd1bTA0aXhIZlE4WHlMTFFfcEpNM041NVp3MTJsSU1LV3UwbXlOUXR3Ml81S1hJUmxzUG1vOHJSZzZnZlREU29KbDNoQTZTNVFZeHRZS21nNTA2OVZyV0NFdEhkeUZqalE0Q0JGYjhXREduUldzSEdJ?oc=5",
+      "title": "Sensex closes 1,000 points lower: Why 5 reasons behind stock market fall today - India Today",
+      "summary": "Sensex closes 1,000 points lower: Why 5 reasons behind stock market fall today India Today",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTd3U0t4cWdmeFN4b2FWVGROMWU1aldBd0cxN3BORWQ2RzBFcDcta2taR01RcGF6Rkg5aEZMNm1QQl9jZzV6dm05WHpVb2FKQ2VIV2tjamtNdENtanExSS1JYWdqd1FPdmNSajBVY3lBZk5pNzhFYy1BSGU3c3pLeVA5OGtLUmtFY2xPb2pJZnlRaDlZcmN3ZE83dTRFbHY1ZHl6djdLbUhIbHVpSG56bWtnVWpveGfSAbwBQVVfeXFMT1VINFB6QU5SaVJrQi14MU1NamlHREJGbTIxWEd2Z3ZZMTJSSDZ4d0pGT1ZWMXNuWXlXeldaNW00cGlvZjZFY3VLTHNBaHAzVlpNZ0Fab0RyX2xQTDFEdlU0d0pPdE8yN2UyZEJMOUlYS0xFOFE4Umt0OGYwRWkyVDdVLTVtOWt0WHNkdWY5bGI3WUdJMWt1QjlVdkl2dGVrbnQwSk9zdlpXdGM4a0JYWGZVWF95M1hqLWg4bmw?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-11-27",
       "category": "Stocks",
@@ -3621,17 +3731,6 @@
       "kind": "news"
     },
     {
-      "title": "Two screenings of Pakistani TV show cancelled in India after backlash",
-      "summary": "The show, Dar-e-Nijaat, has become a sensation in India but is now embroiled in a political row.",
-      "url": "https://www.bbc.co.uk/news/articles/cky97x7delz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "date": "2026-11-26",
-      "category": "Asia",
-      "subcategory": "",
-      "region": "Asia",
-      "kind": "news"
-    },
-    {
       "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
       "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
       "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
@@ -3704,17 +3803,6 @@
       "source": "BBC Technology",
       "date": "2026-11-26",
       "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
-      "summary": "Both the man and his dog escaped unharmed, the police department says.",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "date": "2026-11-26",
-      "category": "Science",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -3847,6 +3935,17 @@
       "source": "BBC Entertainment",
       "date": "2026-11-26",
       "category": "Entertainment",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "New Zealand v India - second Test scorecard",
+      "summary": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-11-26",
+      "category": "Sports",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -4127,9 +4226,20 @@
       "kind": "research"
     },
     {
-      "title": "Trump Urges Putin to ‘Pull Back’ Military Aggression in Europe - Time Magazine",
-      "summary": "Trump Urges Putin to ‘Pull Back’ Military Aggression in Europe Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEVNcXpOUV9lSWZ0M2lPUjlNeWludVpCOTdTUUE2NFpRSXlqV2V5Q25uUGxydk13Z2NiV2wxUjd4cnFncTBNbzBwenZydWRQLUVkN2k4OHBuMUpNcmRoMm5YWWVrVkNsb1JfakVRTVVSb1lKMXNvbjk3SVJQMWVKTnpITWhKT1IzdkN1Q0ZDdk5kVDVCV1lkWVNIdGtrZU5pMy1GVG9KZEpFWDNaVEZ0NEVHaw?oc=5",
+      "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia - Al Jazeera",
+      "summary": "Ukraine drone attack kills five in Russian-occupied Zaporizhia Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkJGcFdNRHNsLUJweEJkN3dwUmF0YV9zQXNFZFp4OWVfaTRzcVJqdkZSUGFqLUhzdExCNnlIOVJLZ29vNFVSa2hETEdBXy04SnpvampYVE9JR3lQYnZ2RUxuZThQbTNzT2NMcE9FcEg2S1c1czRCbVBoS1lIZzhjVmx1TXBzN0lJeGtjQ3o2eTFWc1h3MVRTTl9kUDJYLVhKQkRsM0dtUdIBrAFBVV95cUxPOE5mb2V4WnlCR2JvSHV1R3dkTXBrdURVU25yekZwZlVrNk5ndDJtN2Qzc0oxM0NwTkRyZDhqZHYtaTFFcXJtUWlZYlJlSkNPVVd6NDFzdHplYVk4b3M3VENrTlpTUkRKMzBGcUpWc0JiNHhVT2JINk1xQmVSRW5uX3k0LU1TT2lrMllIY01tOUw5T1FZQm1WSk1UaDU0aWtlUXVFS0lrRmlYQ2lC?oc=5",
+      "source": "Google News · Russia & Ukraine",
+      "date": "2026-11-26",
+      "category": "Russia & Ukraine",
+      "subcategory": "Russia & Ukraine",
+      "region": "Europe",
+      "kind": "news"
+    },
+    {
+      "title": "Ukraine says five jets damaged in attack on Russia’s Savasleyka airbase - Al Jazeera",
+      "summary": "Ukraine says five jets damaged in attack on Russia’s Savasleyka airbase Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnZLbDdzMzg2dFlMM0c3d2FkbHpsRTB5Uk1QampGSXI4Sk9lZDRxZDA1LWFBVDVtaGlFS0k0ajljeVBDbEhlS0YwZUQ3bkVDalhCREV3RkhoZEcxamNwMTI1c0E0RUhhdzhhX0h3cnFqOXp1UTNYemRUZ1RwUGFYelBnSlZhekZaeXU2WF9oNU1ja0kxV2hXOGd3V3FwN1dleGg5eGZR0gGrAUFVX3lxTE4xZ05BNnZGZ3J0QWtNeFJ0b0hOSXRkZEJDX2RhR3hNRjluNHFRNTQ2YmhaSFFPR3hCd1luNE1WYUhJaE5YWmFZX3hIcEJXQlJJc1JjdjJKTjYzdVdiUWJ1anBpVF9QaTZBNndlRDlNX0hWWDZaLUVuU2phSm9maVFST3lUNUxtTWJ0MTY1SV9fU0pVVVhYYW1UcU01bEd4WEhteURlMXVMQWxwNA?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-11-26",
       "category": "Russia & Ukraine",
@@ -4391,9 +4501,20 @@
       "kind": "news"
     },
     {
-      "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-      "summary": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap Bloomberg.com",
+      "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
+      "summary": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-11-26",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Sensex Soars Close to 400 Pts, Nifty Nears 26,600: 3 Reasons Why the Stock Market Is Up Today - Kotak Neo",
+      "summary": "Sensex Soars Close to 400 Pts, Nifty Nears 26,600: 3 Reasons Why the Stock Market Is Up Today Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-11-26",
       "category": "Stocks",
@@ -4446,9 +4567,9 @@
       "kind": "news"
     },
     {
-      "title": "Stock Market Today Highlights Nov 26: Stock markets rally for 2nd day on foreign fund inflows, buying in IT shares - BusinessLine",
-      "summary": "Stock Market Today Highlights Nov 26: Stock markets rally for 2nd day on foreign fund inflows, buying in IT shares BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDRBQjVYZ0o1TXpSS3RPREF3SGdsRkFJNUtpSzlqZGozVmVZNXVCU281X3BoakxWd2RvWldteE5pak5uMmJNdm5Jc3gtYzFkQ0tYSkp3blJUdUFzZWZ0TlBPQkNHcnlWcTB0RHJVNVoxc0NlcUw1cnhuVkNrUFd4VC1JYnBrQk9qNUdjV3pST3pMYTY1TE1jSVNBZjgxYTMzM256LXRRUnltQWFsS3NnVWdaZldmTjhlV1o2aVQ5RzN4bllHNWZr?oc=5",
+      "title": "Sensex Today | Stock Market Highlights: Sensex ends 390 pts higher, Nifty near 25,900; IT, realty jump up to 3%; HDFC Bank leads - Moneycontrol.com",
+      "summary": "Sensex Today | Stock Market Highlights: Sensex ends 390 pts higher, Nifty near 25,900; IT, realty jump up to 3%; HDFC Bank leads Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPLUJyQ1VlYWNNT295UDJHbmRXSzJCa1BSYnpYcmx3RXpCamp5dVlHQXRGOTFoRjYwek9uV1RLNEdXWjVNb1hPYTU0Z2tuUzF2aWdZLVZrY1B5b0NxbTBHNXhncldGRE1qTVZ5c2J3NXRPVXNNRnNpU1BLNFhOaHlSdUtwNWFiTVc4a28yY3l3SGd1M250OUl3OG5kV2ZRcDIyaU1GaUh6T1daQmtZYnNDbzRNbzZMVTVQY3o5end1MVBDUmZaUjRYanBiaGdZdUFUcnRVMlUyYXBOa1VROEo1Q3RFeWZWUDUtMmZRVkhxUy16UXFvWGpWN1kxMXI4QjJnRzVzY29xTm4yQ2J3N3BvVUF0d05qRjlwWmFqWS1taHlDc0dwaTZCcEd3YjYwSGU3RWtLMkJHVzZuTEEzcTd5b2lRVWhyMk9Gcms0OEZWZWI5Mk5zZTRIVmRqX2hrcUp1OEFvSjdiaVhRX1h5OFAtaDEtYmhQUkdydG9VRnJkSlZIX19fSTZ3OE9WYjl0WUJvd2fSAZcDQVVfeXFMT1FEblg4aVJqYmZ3UXJaczZvN0xwbXBMM1U3WnkxODRXd0s5NUkyUzB3ZV9CcXZYUk4teEdTRjFTaTUtX2tUYzN1Unh5Z0p0SXRVcVc2bFUxYjBPeGxhNDNlZ1BMU2FIdkZoVGhoTGJCQlNyLTdiQlo3S0w5VG1Tc2FTVEUtckhYOG15QUcwQ0NNenR6ME83RE5jejBma05DZEF0X1NYb0tDRll1bDBlejRlYWxkYjhiOTl5N1ZOZWM2a0ptdHR5dHJSZEQ5Y1IzSVkzVDdDLUhhUWpDcU80dE1zVGQzZ2Vnd0R4Q0tXSmN3dzdWZy1HTXJTdE5sbHRNZ3JqbUVJdV9pSm04Y1dlWlg4Q0ZKZmt0czRrcGpzLUdfNTQyTncwV3dONUI1Tm43T01adUlfMDE0RmpFcHptcVEzZXFoMVRqQjlMM0htNDFiclVNSnlLMndKdjl4MVFIeG56T245bk9NZzY4TWtjMWZTNzRNekV6TGs4OXFmb1RTeDU4NV9UU1I5VW5yZjhBeTI4UTFrdnc?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-11-26",
       "category": "Stocks",
@@ -4498,127 +4619,6 @@
       "category": "World",
       "subcategory": "",
       "region": "Middle East",
-      "kind": "news"
-    },
-    {
-      "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
-      "summary": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters, doctors say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Middle East",
-      "date": "2026-11-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Middle East",
-      "kind": "news"
-    },
-    {
-      "title": "Protesters call on Israel to free Palestinian student held without charge",
-      "summary": "Mahdi Tunsi, 26, was taken from his university dormitory earlier this month and has since been held without charge.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p8z9edjlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Middle East",
-      "date": "2026-11-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Middle East",
-      "kind": "news"
-    },
-    {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "summary": "The verdict follows a months-long trial in New York.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "date": "2026-11-25",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "summary": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "date": "2026-11-25",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "date": "2026-11-25",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
-      "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "date": "2026-11-25",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Why tiny cars are taking off across Europe",
-      "summary": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "date": "2026-11-25",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-      "summary": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephants in Cameroon. The group of six tourists, four British, one Swiss and one American, accompanied by local guides, were hiking near the village of Bakingili in the south of the Mount Cameroon national park on 19 November, on a path used by elephants to access a nearby lake, when they encountered the herd of about 15 animals, according to media reports. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-      "source": "The Guardian World",
-      "date": "2026-11-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-      "summary": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connections The UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a southern African country to which he had no connection and where he killed himself. Kishanth Peramalya was part of a group that set sail from India hoping to reach Canada and claim asylum there. The boat was rescued by the Royal Navy in October 2021 when it got into difficulty and brought to Diego Garcia in the remote British Indian Ocean Territory, which hosts a US-UK military base. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-      "source": "The Guardian World",
-      "date": "2026-11-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
-      "summary": "Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the hostages were freed and one man police described as a hostage-taker was killed. Abelardo de la Espriella, the far-right president, travelled to the Caribbean port city of Cartagena to follow the final hours of negotiations and the tactical assault, in which special forces officers broke through blocked entrances and detonated stun grenades. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-      "source": "The Guardian World",
-      "date": "2026-11-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Fishing in Goa before tourism made taxi-drivers of everyone: Karan Kapoor’s best photograph",
-      "summary": "‘They drank, sang and screamed as the men launched a boat held together with rope and tar. If they missed the mackerel, the next village down got the catch. You can’t recognise these places now’ I was born in India in 1962, the year after Goa was liberated from Portuguese rule. My mother was English and my father was Indian. My maternal grandparents worked in a theatre company and toured the east doing Shakespeare plays . My father, Shashi Kapoor, was an actor who worked for my grandparents’ theatre company and met my mother – Jennifer Kendal – there when he was 18. He then became a very successful movie star in India. They had a remarkable, ",
-      "url": "https://www.theguardian.com/artanddesign/2026/nov/25/karan-kapoor-best-photograph-goa-fishing-mackerel",
-      "source": "The Guardian India",
-      "date": "2026-11-25",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
       "kind": "news"
     }
   ],
