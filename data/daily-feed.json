@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T17:44:01.758906+00:00",
+  "generated_at": "2026-12-26T22:00:29.931207+00:00",
   "items": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "date": "2026-12-26",
@@ -24,9 +24,42 @@
       "kind": "news"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "date": "2026-12-26",
       "category": "World",
@@ -41,6 +74,17 @@
       "source": "BBC World",
       "date": "2026-12-26",
       "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "date": "2026-12-26",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -79,28 +123,6 @@
       "kind": "news"
     },
     {
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "US storm continues to disrupt holiday travel",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
       "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
       "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
@@ -112,9 +134,20 @@
       "kind": "news"
     },
     {
-      "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
       "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
       "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-12-26",
       "category": "World",
@@ -134,17 +167,6 @@
       "kind": "news"
     },
     {
-      "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-      "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
-      "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
       "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
       "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
@@ -156,42 +178,9 @@
       "kind": "news"
     },
     {
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
-      "date": "2026-12-26",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Squeezable and stretchable - the year of the squishy",
-      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "How to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top Stories",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-12-26",
       "category": "World",
@@ -211,6 +200,17 @@
       "kind": "news"
     },
     {
+      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+      "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+      "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
       "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
       "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
@@ -219,6 +219,17 @@
       "category": "India",
       "subcategory": "",
       "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "date": "2026-12-26",
+      "category": "Asia",
+      "subcategory": "",
+      "region": "Asia",
       "kind": "news"
     },
     {
@@ -233,12 +244,56 @@
       "kind": "news"
     },
     {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "date": "2026-12-26",
+      "category": "Science",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "date": "2026-12-26",
       "category": "Business",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "date": "2026-12-26",
+      "category": "Business",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -255,9 +310,9 @@
       "kind": "news"
     },
     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -277,9 +332,31 @@
       "kind": "news"
     },
     {
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Lulamba becomes joint-youngest King George winner",
       "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
       "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Rotherham apologise after music played as fan treated",
+      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -299,75 +376,31 @@
       "kind": "news"
     },
     {
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+      "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Pochettino wants Man Utd players to ignore transfer rumours",
       "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Dragons end 22-game losing streak against Cardiff",
-      "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Garnacho wants to leave Villa in January - Emery",
-      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-      "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -464,9 +497,9 @@
       "kind": "news"
     },
     {
-      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-      "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
       "source": "The Guardian Business",
       "date": "2026-12-26",
       "category": "Business",
@@ -475,9 +508,9 @@
       "kind": "news"
     },
     {
-      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
       "source": "The Guardian Business",
       "date": "2026-12-26",
       "category": "Business",
@@ -629,9 +662,20 @@
       "kind": "news"
     },
     {
-      "title": "Hull City v Liverpool: Premier League – live",
-      "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen . “ Not only are Hull superbly organised as a team, they have that great collective attitude of not knowing when they’re beaten. I hope Liverpool have their shooting boots on.” Look on the bright side: whatever the result, AI’s going to kill us all in 2027, so in many ways this is a free hit. It’s been a very difficult week. We’ve had some sickness. Florian [Wirtz] is on the bench but he couldn’t train yesterday. We want to give Virgil [van Dij",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period but he got the green light.” Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "source": "The Guardian Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Andoni Iraola left fuming as John Egan earns Hull point with controversial goal",
+      "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since April 2009. There was heavy controversy over Egan’s goal, scored when Joe Gomez was off the field. The referee, Darren England, had followed this season’s new injury stoppage rule that requires players to leave the pitch for one minute. “Until the goal, we were playing so well,” said an unusually exercised Andoni Iraola, raging again",
+      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -641,7 +685,7 @@
     },
     {
       "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-      "summary": "David Moyes might have expected “sacked in the morning” chants from unforgiving Sunderland fans, having been in charge at the Stadium of Light when the club were relegated from the Premier League in 2017. He will have been taken aback to hear some Everton supporters joining in after his 600th game in charge of the club ended in a hugely damaging defeat. Régis Le Bris’s depleted team were full value for a significant victory in their fight against relegation, delivered by goals in each half from the excellent Nilson Angulo and Noah Sadiki. For Everton, however, seven league games without a win have eroded patience in Moyes. On the evidence of ",
+      "summary": "David Moyes might have expected chants of “sacked in the morning” from unforgiving Sunderland fans, having overseen their club’s relegation from the Premier League in 2017. He would not have expected some Everton supporters to join in, but that was the grim reality as the Scot’s 600th game in charge of the club ended in a hugely damaging defeat. Sunderland were depleted, but well worth a significant win in their fight against relegation, a fight Everton appear destined for. The excellent Nilson Angulo and Noah Sadiki struck in each half to reward a spirited and enterprising away performance and extend Everton’s winless streak to seven league ",
       "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
@@ -651,20 +695,9 @@
       "kind": "news"
     },
     {
-      "title": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
-      "summary": "It will not have escaped Roberto de Zerbi’s attention that the other lot in north London have made a virtue out of forgettable 1-0 wins in recent times. Nothing is ever achieved without a proper defence and while Tottenham are a club with a tradition of attractive football, supporters traumatised by some farcical displays during the past two years will surely forgive the lack of entertainment after watching their team dig deep to put Bournemouth away. There were big blocks, important clearances and plenty of committed tackles as Bournemouth pushed for a late equaliser. Jan Paul van Hecke and Micky van de Ven were resolute at the back, Mateus ",
+      "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some farcical displays during the past two years can forgive their team putting a disappointing Bournemouth away with a passable impression of Mikel Arteta’s Arsenal at their most resolute. This was a game to boost the argument that the Premier League has been short of fantasy, creativity and individual brilliance this season. Both tea",
       "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-      "source": "The Guardian Sport",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-      "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up and the away fans amusing themselves in a near silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of the Fulham head coach, Álvaro Arbeloa. An eventual 4-0 defeat here means Fulham have now gone nine league games without a win. Stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. This was like watching a footballing euthanasia from the moment Brighton took the lead in the sixth minute, ",
-      "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -684,8 +717,19 @@
       "kind": "news"
     },
     {
-      "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
-      "summary": "Levitt looked to have claimed shock victory Leaders Rangers travel to Kilmarnock later Colby Donovan struck the first goal of his career four minutes into stoppage time to deny Motherwell a first win at Celtic Park in 11 years. Motherwell looked like they were heading for a shock victory when substitute Dylan Levitt drilled home through a crowded goalmouth after Celtic failed to clear an 85th-minute corner. But another sub, Donovan, fired high into the net as Celtic secured what could be a valuable point as they chase leaders Rangers, who travel to Kilmarnock later on Saturday afternoon. Continue reading...",
+      "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+      "summary": "Sale 26-29 Gloucester Visitors hang on to ruin Ben Curry’s 200th Sale game As the final whistle sounded, Gloucester’s players leapt in the air like wild men and roared their delight before being serenaded by several hundred supporters waving red and white scarves. It was a deserved moment of glory after a first league win for the Cherry and Whites on this ground since October 2019. They climbed back into the Prem playoff places in stylish fashion after Sale wrecked their own hopes with two late 20-minute red cards for Christ Tshiunza and Tom O’Flaherty. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+      "source": "The Guardian Sport",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+      "summary": "Leaders secure 10th successive win in all competitions Celtic’s late equaliser denies Motherwell historic victory Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park. Already buoyed by Celtic’s draw with Motherwell earlier on Boxing Day, Rangers made a rapid start when the defender Emmanuel Fernandez headed them into the lead after six minutes. The referee, David Dickson, overturned a penalty decision he had awarded in favour of the away side, but Ryan Naderi doubled Rangers’ lead just past the half-hour mark. Continue reading...",
       "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
@@ -695,9 +739,9 @@
       "kind": "news"
     },
     {
-      "title": "Championship roundup: Brereton Díaz’s Sheffield United winner jolts Middlesbrough",
-      "summary": "Blades’ improvement continues as leaders are beaten Bolton win derby to keep Burnley in trouble Middlesbrough ’s four-match unbeaten run come to an end in a 1-0 defeat at Sheffield United . After a poor first-half display from Boro, they improved after the break and created a number of chances without putting one effort on target. A first-half goal from Ben Brereton Díaz was enough to give the hosts three points. Two key players – Michael Cooper and Kalvin Phillips – were missing from Sheffield’s United’s starting lineup due to injury, Cooper’s absence meant Adam Davies made his first league appearance of the season in goal. Continue reading.",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+      "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa. An eventual 4-0 defeat here means Fulham have gone nine league games without a win. And stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. “We have a philosophy, we always play in the way we want to play, we always try to be brave. And we didn’t do it",
+      "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -717,9 +761,9 @@
       "kind": "news"
     },
     {
-      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-      "summary": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as United aim to build momentum going into a busy period of fixtures. United have overseen improvement in performances but the Argentinian has overseen five defeats in his six Premier League games in charge. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going into last weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run together, that does sound like a season in which nobody can find form. Explanations are easy to find. The first few months after a major tournament, particularly a World Cup, always feel slightly anticlimactic; a lot of players – as well as journalists and",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
       "source": "The Guardian Sport",
       "date": "2026-12-26",
       "category": "Sports",
@@ -838,6 +882,105 @@
       "kind": "news"
     },
     {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Can the US block China’s access to AI chips?",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "Artificial Intelligence",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-26",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
@@ -863,105 +1006,6 @@
       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
       "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-26",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
       "source": "Al Jazeera English",
       "date": "2026-12-26",
       "category": "World",
@@ -1047,9 +1091,9 @@
       "kind": "news"
     },
     {
-      "title": "Fresh avalanche in J&K sparks panic after nine killed in two days; several missing",
+      "title": "From Ukraine to Iran: A year of force and faltering truces",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/avalanches-boulder-strike-kill-nine-across-jk-ladakh-25-rescued-several-missing/articleshow/137060780.cms",
+      "url": "https://timesofindia.indiatimes.com/india/from-ukraine-to-iran-a-year-of-force-and-faltering-truces/articleshow/137060108.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-26",
       "category": "India",
@@ -1058,9 +1102,9 @@
       "kind": "news"
     },
     {
-      "title": "US couple arrested in Jaipur for filming obscene videos of children",
-      "summary": "Jaipur police arrested an American couple accused of filming children at their rented home. Police said they allegedly lured local children with money and chocolates, recording objectionable videos. Children aged 14 to 15 were found at the house, where officers seized devices. Children told police they had been lured, while footage and devices remain under examination. A Brahmpuri case was registered, and minister Bedham said officials had requested a report.",
-      "url": "https://timesofindia.indiatimes.com/india/us-couple-arrested-in-jaipur-for-allegedly-filming-obscene-videos-of-children/articleshow/137067073.cms",
+      "title": "‘Will you kill me?’ Coimbatore techie’s last text before boyfriend beheaded her",
+      "summary": "According to the sources, Swathi texted “Will you kill me?” when Sanjay contacted her around 4pm on Wednesday asking her to meet him for the one last time. He reportedly told her that he wanted to give her a birthday gift.",
+      "url": "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-swathi-murder-in-coimbatore-will-you-kill-me-was-her-last-message-to-boyfriend-sanjay-he-reveals-to-cops-the-reason-for-murdering-her/articleshow/137069391.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-26",
       "category": "India",
@@ -1069,31 +1113,31 @@
       "kind": "news"
     },
     {
-      "title": "Watch: Shimla in celebration mode as Mall Road turns into festive hotspots ahead of NY",
-      "summary": "Shimla’s Mall Road and The Ridge drew visitors as festivities and New Year celebrations continued. Mayor Surender Chauhan said the carnival showcased Himachal Pradesh’s heritage and enabled exchanges between performers. Singer Madan Jhalta urged organisers to preserve traditions and provide platforms for artists from Himachal Pradesh.",
-      "url": "https://timesofindia.indiatimes.com/city/shimla/watch-shimla-in-celebration-mode-as-winter-carnival-turns-mall-road-the-ridge-into-festive-hotspots-ahead-of-new-year/articleshow/137066106.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Kothari scripts history, becomes only 2nd Indian to complete billiards Grand Slam",
-      "summary": "Sourav Kothari completed billiards’ Grand Slam, winning national, Asian and world titles in the same year. In Bangkok, he beat Min Sithu Tun 4-2 in the Asian final, earning his second continental crown. He won the national title after his father’s death and retained the IBSF World crown in April. He sealed a four-and-a-half-hour contest with an 86 break after losing his opener for his second Asian title.",
-      "url": "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "2 women killed, 24 injured, including Indians, as missile debris hits Riyadh homes",
+      "title": "Avalanches, landslides ravage J&K, 4 tourists among 9 dead",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/two-women-killed-24-injured-as-debris-from-intercepted-missile-falls-in-riyadh/articleshow/137065523.cms",
+      "url": "https://timesofindia.indiatimes.com/india/avalanches-landslides-ravage-jk-4-tourists-among-9-dead/articleshow/137070916.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "I don’t fear death, says Sheikh Hasina, thanks India",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/i-dont-fear-death-says-hasina-thanks-india/articleshow/137071151.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "BJP reads Chandigarh verdict as precursor to Punjab poll win",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/india/bjp-reads-chandigarh-verdict-as-precursor-to-punjab-poll-win/articleshow/137070994.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-26",
       "category": "India",
@@ -1113,42 +1157,9 @@
       "kind": "news"
     },
     {
-      "title": "Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina",
-      "summary": "A fire killed 14 people and injured eight at a retirement home in southern Brazil. The fire broke out Friday evening at Lírio do Campo in Porto Belo, Santa Catarina. Officials said many residents had limited mobility, while seven survivors were taken to local hospitals. Authorities are investigating the cause, and forensic teams have not identified victims amid structural risks.",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "One word made Scottish farm lease a day too long; court backs tenant's removal",
-      "summary": "A Scottish court ruled that an unregistered farm tenancy did not bind the land’s new owners. By counting its inclusive end date, the lease lasted twenty years and one day, requiring registration. The tenancy began in 2015, and Stormont acquired the land in 2024. Judges held agricultural protections did not displace registration requirements or transfer liabilities to owners. The appeal was allowed, Leslie’s removal ordered, and expenses reserved.",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-scottish-farm-tenants-lease-was-meant-to-run-until-2034-but-one-word-made-it-a-day-longer-than-20-years-so-it-needed-registering-it-never-was-and-judges-have-ruled-that-the-new-owners-can-remove-her-from-the-land/articleshow/137067060.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Richa Ghosh scripts history, becomes second-youngest Indian to play 100 T20Is",
-      "summary": "Richa Ghosh marked her 100th T20I for India against South Africa in Benoni on Saturday, receiving a cap from Shafali Verma as India’s sixth woman to reach the milestone. After winning the toss, Smriti Mandhana chose to bowl. Amanjot returned following a ten-month absence, while Prema Rawat and Nandani Sharma also entered the XI. South Africa’s Laura Wolvaardt urged courage; India’s T20I unbeaten streak dated back to June.",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/richa-ghosh-scripts-history-becomes-second-youngest-indian-to-play-100-t20is-in-womens-cricket/articleshow/137066873.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Hasina's Dec 28 return: Bangladesh sees fresh violence, border security tightened",
+      "title": "Gippy Grewal investment case: ‘Aus link’ unearthed during Punjab searches, claims ED",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-on-edge-ahead-of-hasinas-dec-28-return-fresh-clashes-erupt-security-tightened-along-border/articleshow/137065537.cms",
+      "url": "https://timesofindia.indiatimes.com/india/gippy-grewal-real-estate-investment-case-australia-link-unearthed-during-punjab-searches-claims-ed/articleshow/137070948.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-26",
       "category": "India",
@@ -1157,14 +1168,80 @@
       "kind": "news"
     },
     {
-      "title": "Pennsylvania family gives $250k to help 47 hospital staff repay student loans",
-      "summary": "A $250,000 donation to Bryn Mawr Rehab Hospital will help 47 nurses and therapists repay student loans, offering each up to about $5,000. The gift came from a family grateful for care given to a relative after a traumatic event. Tiffany Gambill, a nurse with two children and $68,000 in debt, said the aid could ease holiday expenses. Hospital officials said it recognizes staff supporting patients through lengthy recoveries.",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
+      "title": "Two Kobe Bryant cards with jersey patches fetch $610k at Texas auction",
+      "summary": "Heritage Auctions’ December sale spotlighted high-profile basketball collectibles, including two reunited Kobe Bryant cards with matching Lakers jersey pieces that sold for a combined $610,000. A Michael Jordan autograph card featuring a 1992 All-Star jersey piece brought $5.551 million, an issue record. His 1998 Bulls uniform fetched $1.586 million, and the auction generated more than $30 million across sports memorabilia.",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-collector-acquired-two-consecutively-numbered-kobe-bryant-cards-separately-then-sent-them-to-the-same-texas-auction-their-jersey-patches-are-believed-to-come-from-one-uniform-and-together-they-fetched-610000/articleshow/137048298.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-26",
       "category": "India",
       "subcategory": "",
       "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "US couple arrested in Jaipur for filming obscene videos of children",
+      "summary": "Jaipur police arrested an American couple accused of filming children at their rented home. Police said they allegedly lured local children with money and chocolates, recording objectionable videos. Children aged 14 to 15 were found at the house, where officers seized devices. Children told police they had been lured, while footage and devices remain under examination. A Brahmpuri case was registered, and minister Bedham said officials had requested a report.",
+      "url": "https://timesofindia.indiatimes.com/india/us-couple-arrested-in-jaipur-for-allegedly-filming-obscene-videos-of-children/articleshow/137067073.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Bengal village erupts in protest over driver’s encounter killing, mother seeks probe",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/village-erupts-in-protest-over-drivers-encounter-death/articleshow/137069286.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Employee quits in 3 months; firm demands Rs 55k, withholds relieving letter",
+      "summary": "A former employee says their employer demanded Rs 55,666 after they left within three months without serving notice. The amount reportedly covered Rs 30,666 in notice pay and Rs 25,000 for training and upskilling. The company allegedly withheld relieving and employment documents pending payment within seven days. Reddit users debated whether the charges were enforceable, noting that the contract and training details could affect any legal outcome.",
+      "url": "https://timesofindia.indiatimes.com/life-style/relationships/work/company-demands-rs-30000-for-quitting-before-the-notice-period-and-rs-25000-as-a-training-fee-from-employee-who-quit-within-three-months-gives-seven-days-to-pay-and-withholds-relieving-letter/articleshow/137036616.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "date": "2026-12-26",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "It’s a tough time for influencers",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "date": "2026-12-26",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "date": "2026-12-26",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
       "kind": "news"
     },
     {
@@ -1267,9 +1344,9 @@
       "kind": "news"
     },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
       "source": "Wired",
       "date": "2026-12-26",
       "category": "Technology",
@@ -1278,9 +1355,9 @@
       "kind": "news"
     },
     {
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "source": "Wired",
       "date": "2026-12-26",
       "category": "Technology",
@@ -1575,9 +1652,31 @@
       "kind": "research"
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends - BBC",
-      "summary": "Russia resumes strikes across Ukraine after ceasefire ends BBC",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire - BBC",
+      "summary": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+      "source": "Google News · Russia & Ukraine",
+      "date": "2026-12-26",
+      "category": "Russia & Ukraine",
+      "subcategory": "Russia & Ukraine",
+      "region": "Europe",
+      "kind": "news"
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "summary": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source": "Google News · Russia & Ukraine",
+      "date": "2026-12-26",
+      "category": "Russia & Ukraine",
+      "subcategory": "Russia & Ukraine",
+      "region": "Europe",
+      "kind": "news"
+    },
+    {
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends - Al Jazeera",
+      "summary": "Kyiv attacked by missiles as Christmas ceasefire ends Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-26",
       "category": "Russia & Ukraine",
@@ -1597,9 +1696,9 @@
       "kind": "news"
     },
     {
-      "title": "Russian missile attack kills one in Ukraine after Christmas truce ends - Al Jazeera",
-      "summary": "Russian missile attack kills one in Ukraine after Christmas truce ends Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant - Al Jazeera",
+      "summary": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-26",
       "category": "Russia & Ukraine",
@@ -1608,14 +1707,25 @@
       "kind": "news"
     },
     {
-      "title": "Can Ukraine and EU endure another year of Russia's war? - DW.com",
-      "summary": "Can Ukraine and EU endure another year of Russia's war? DW.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUEzZjBMTnFHeGZ4Sk5JMlh0VnAtdzFiUTBFMFY3d1JaSU1EV21RZTVIRmVQVFZZa1p4UkZtZTFPRW9PS3c2WXdtUVlYekZjWmJpZTlvbXdyZXBxY09qQVgyOXdBU2dhdVRlVzlIOTk1N0ZodFUxWjBPX3phWE5oSW9INlZGazBVcXltRzE0NWQ2U3hU?oc=5",
-      "source": "Google News · Russia & Ukraine",
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "source": "Google News · South Korea",
       "date": "2026-12-26",
-      "category": "Russia & Ukraine",
-      "subcategory": "Russia & Ukraine",
-      "region": "Europe",
+      "category": "South Korea",
+      "subcategory": "South Korea",
+      "region": "Asia",
+      "kind": "news"
+    },
+    {
+      "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S. - The Hindu",
+      "summary": "South Korean begins work on nuclear submarine, seeks fuel from U.S. The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlIxdHBob1Q5amNDV2JTR3Jkbk9HcXk4S1FqNkZucmtqd1Iwcmw3WkZUNG5GbGVacHZJZG1vSmFiZzdpRmhqOFdpM2luZm1SZTdaa19yUk1hMDVJbWFDbHlyRWFyZGcxM0RMckVIMFkybms5RFVfRlB5U0JSaFhTRjh6MXkycWNEOE92azZjR3o4M0I3eE9Wa3hQTEhOTzEzc3djbFBBOENzc1lLeVg3dTFsaDlNR3VMTk9OT2FPZ2wyUnJHR2530gHOAUFVX3lxTFBqUFJBSlIzNmtyRHowa2lKdERDRFFkUUNIcW5pUWhMQnRXNDVJT1JnanN3ZUpmQnJ3b3Z4UzlIOVBGeTFvMHpuUzZWWW84anN5N2lJdWRTbHBwOVMxMUl6UGsyUVNEMWxxWHN6MjBvWHB6REhjaHU5dWoxbldPQ0wxM2ZseWY4a3h0WGJyNGdVaVh1Y0NsMnFMN3ZKQmZZWGpveTBrblJJUHpWWk1EY3VjMGo0cGJueWZuSlNhdVV3c2F0d3hKZEdVYWUza1V3?oc=5",
+      "source": "Google News · South Korea",
+      "date": "2026-12-26",
+      "category": "South Korea",
+      "subcategory": "South Korea",
+      "region": "Asia",
       "kind": "news"
     },
     {
@@ -1663,20 +1773,20 @@
       "kind": "news"
     },
     {
-      "title": "South Korea starts work on nuclear-powered submarine - Bangkok Post",
-      "summary": "South Korea starts work on nuclear-powered submarine Bangkok Post",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2d6MDBvajRwM0VHeVpZTElEaVBIcEZlT2tiUTVkUE4wM2haVUVGZVc3NklySEdWOE1RcDNmYlo1UlA3bmItRFh3R21JMFZLV2IzMEUydzVGQ0Npa054UkxHS0RKZ2xtWkt1UTRXX240a3dTX1FvelF0cDJBWHpEYS1iQ0gtdGJKWHRZX3VGWVQydDRCYkFFMA?oc=5",
-      "source": "Google News · South Korea",
-      "date": "2026-12-26",
-      "category": "South Korea",
-      "subcategory": "South Korea",
-      "region": "Asia",
-      "kind": "news"
-    },
-    {
       "title": "Indian-Origin Teen Found Dead In New York After \"Relationship\" With Teacher Emerges - NDTV",
       "summary": "Indian-Origin Teen Found Dead In New York After \"Relationship\" With Teacher Emerges NDTV",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUYzTnVJcEtfUVhkRm5fcHFCYVZSRVVZN2QxdHEtUWRraC1qSDk3bFRCMHVCdWNTVlBWWklaTkVKT0p0NXZzbDdWWTRhS0tTbHVOQ0cxbDJUOXZZdXJTcHZ6MUNCQUZnU3hhLXl0c1BWQjFkUUhpdERMakdBUllwRE5HZW5kQTdJVVdTRUljMFBLajlpUmszTU9hR0paVjN3T29rWmN0Uk4yU2NMNkt1S1RvRzU5cHh4aW05bGNQWTc2TEVRNXRmbG1vZHRCQ2lKNXJ2aDJuc9IB3wFBVV95cUxOdGlFSU5EQ3ktRFVZdW5YRnRrT3RGTXBFckl1LVlEV0ZTcDFZbzFiV0ZJV3R4NWRsRzI3TlE5ZGJDNlFmMGRlOXFEdWxCeXFjVk5pdWFlcDNqbFAtNEJ1OFEyakNhVFlUS1lNM3dmQjl5cnloc1pvRVlHWld4aDRFR3RIYVN6RGNlRTZtRFZ1S2ZyRFBWcVhBRkJfTjh0ZDYzb29XU2k5TnUzQUdvRWF4NWY0bHFocU0yVl80YW5TbVpWQlBfczRHRm8tZjZfYURYTFlWWTNtaXhzMGpuaFlZ?oc=5",
+      "source": "Google News · India",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Chandigarh Jolt For AAP Ahead Of Punjab Polls, BJP-Akali Win, Congress Gains - NDTV",
+      "summary": "Chandigarh Jolt For AAP Ahead Of Punjab Polls, BJP-Akali Win, Congress Gains NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa19ESTdFQTRzNHJQS1B0SU4zV2M2VkdoMWJqY0lZcFlkLXpJNTdOZU1PQkZ0QW9tMlRUZmlnemIzdFdJdmZzMFBNSHdPN0VYanBYZmtvQWhkbzRPQWJjb2JTd01kQk5SRzhqTzFYU2NGSVRVclhkSHNKSWVLei1CR0hrcnRmR2Z6LXBCSmphNmtib2F6alJmYmZ6Q1VsVURvU2Q3UC1pYTFIZTczYzE3QU9zN1FwRzJsd1pYSTVaY1RvMEtWS1hlaVNhcjZuSzBOc1JPVnBvOUZFVWRTT3ZibDZZbkstS29N0gHwAUFVX3lxTE4xZjEzUE1mWkl1V2hHWk83WHZVdXhnWmtLWU9uTFNmX2hFZkNMdEZVbGVUOUlxcUNSVWVnY01XN2FGUkJ5T09xMTZXRDdhQUo3cnNGaFFCUUU5YzJXWWJtWUJnMTc1TTVvWmFiOENiNFRLUkhLc1ZHdE11Ty1PaDVTbVdlSDR6U3lMaW1tM2FRdVBMQ3ZyODlaWFN6Z092bEFydlhhd0NRUXB1UFc2alhoODhiWENaSVRTaDZ6RmxpNXBQeDRoY1M5Zm9rVXdMWGpLZnhudWtCSmpCSGQtWVlHd1dzZW8yZTBKMVFWQnBWVg?oc=5",
       "source": "Google News · India",
       "date": "2026-12-26",
       "category": "India",
@@ -1696,9 +1806,9 @@
       "kind": "news"
     },
     {
-      "title": "2026: Protests, viral one-liners and cricket - what got India talking this year - BBC",
-      "summary": "2026: Protests, viral one-liners and cricket - what got India talking this year BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5",
+      "title": "\"Reservation Free India By 2047\": UP BJP Leader Doubles Down Amid Row - NDTV",
+      "summary": "\"Reservation Free India By 2047\": UP BJP Leader Doubles Down Amid Row NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjhQY090RWp5MElsMGt0NmxtRGhxVXlDZWF2NEI0cGlqblF5RVNyV3BGVG5tUG1BbVRQblUwbEI4M2pGVXNLTjhzV1VLWEZBSEFjMGpLYmpQQU5WbUFhZGF2b04wd3ozNDgtODV6R0JCcDFwR0ZORGdWalVmQnI1VUZDWWNmRi1qd1VqekRhaFVIRUxGRk8wNzF5T1NWMTA1MXN6bmRqWDdFRURiYUlMeVNuU1hodk5nQU5qTHJNWWFjd9IBygFBVV95cUxNSW1RZXJQQlo5Y25mTXp4ZDVYaWJHRUlDcGR5SHFfMko4YmFtQVJJUV91MGdWZVZOdERRWWhGVW02X1d5cEFoT2RtbXhrS0htX01TUG5wYVF4cmhfbmRSdGptWWNxMnVsS1lKblNiZEIxSlN6Z05PRkQ5eWRFejF5SnYtY2RtSlJ3RFFZS2FYMXpwYncyQ3FSZE9IaWlaUGVWanlGcFFFTE9IUm5zWkZQSFl6a1RNZ014dHA1aFRXekthQXFLanlfVXNB?oc=5",
       "source": "Google News · India",
       "date": "2026-12-26",
       "category": "India",
@@ -1718,6 +1828,17 @@
       "kind": "news"
     },
     {
+      "title": "2026: Protests, viral one-liners and cricket - what got India talking this year - BBC",
+      "summary": "2026: Protests, viral one-liners and cricket - what got India talking this year BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5",
+      "source": "Google News · India",
+      "date": "2026-12-26",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "‘India always stood by us’: Sheikh Hasina expresses ‘special gratitude’ ahead of proposed Bangladesh return | India News - Hindustan Times",
       "summary": "‘India always stood by us’: Sheikh Hasina expresses ‘special gratitude’ ahead of proposed Bangladesh return | India News Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUnZDd1dMUHRfOWFTYjgzT2JUdloySXhyYjZ5TXF2MlVES3ZCN1VXaERzUy1fMVNCcWFmc3NMV2NkMHBtLXNXQmpuZS1jcC1oY00yZGt0bWRUYTZHMllWZmN2eXk1aFB6ejlsSDJySlJ0R3Ezd0RXU04yR1dOajRMUUI1U1lDSGV2YTYyWGRPZGNYckQzZnpLS0JYM1FHLS1SUmlKdVQ2MzNVb1hZWGRRSlFiSVFkQzc1LW9UY2U1czdlMFlDVnhRMDg2cFNyaENobGxqSllCN1NDSUNVLWJraDVjNzQxYjJJVGEtbjZ2QjVlekp5V2RkWdIB_gFBVV95cUxNNlJfaFhmTlBMM3FoenFpb3BEcGlVU0RTSHFJNWV3M0RheGhxdkxrWHFlcUx6U0tvalpTTUtGSDg3S2hESjhtVXdOZ3VkT1FhZmpUeXB1dVNLelRvRndCdl9WRndzbDZDS0E0TUJkU09VNDhkakFIRVNXbHZYNTU3Vk00MFhtSmpPU1VJSTBBanR4RDRKako0aV9IdzgyRFQ1bTQ0Zkpwc2Y4WlI4NGZ2NWc3c3JhZG9sakkyc1NXMUttTkhENFpoOGNhV29KQzR6WVB2T2RDdWhFSGRTbFF4cVRIcklBU0hRcl9Yd2ItSFc5SlNxMjZ3MHdIWWw3QQ?oc=5",
@@ -1729,9 +1850,9 @@
       "kind": "news"
     },
     {
-      "title": "\"Reservation Free India By 2047\": UP BJP Leader Doubles Down Amid Row - NDTV",
-      "summary": "\"Reservation Free India By 2047\": UP BJP Leader Doubles Down Amid Row NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjhQY090RWp5MElsMGt0NmxtRGhxVXlDZWF2NEI0cGlqblF5RVNyV3BGVG5tUG1BbVRQblUwbEI4M2pGVXNLTjhzV1VLWEZBSEFjMGpLYmpQQU5WbUFhZGF2b04wd3ozNDgtODV6R0JCcDFwR0ZORGdWalVmQnI1VUZDWWNmRi1qd1VqekRhaFVIRUxGRk8wNzF5T1NWMTA1MXN6bmRqWDdFRURiYUlMeVNuU1hodk5nQU5qTHJNWWFjd9IBygFBVV95cUxNSW1RZXJQQlo5Y25mTXp4ZDVYaWJHRUlDcGR5SHFfMko4YmFtQVJJUV91MGdWZVZOdERRWWhGVW02X1d5cEFoT2RtbXhrS0htX01TUG5wYVF4cmhfbmRSdGptWWNxMnVsS1lKblNiZEIxSlN6Z05PRkQ5eWRFejF5SnYtY2RtSlJ3RFFZS2FYMXpwYncyQ3FSZE9IaWlaUGVWanlGcFFFTE9IUm5zWkZQSFl6a1RNZ014dHA1aFRXekthQXFLanlfVXNB?oc=5",
+      "title": "After enticing visitors...: US slams Maldives Christmas ban, warns tourists - India Today",
+      "summary": "After enticing visitors...: US slams Maldives Christmas ban, warns tourists India Today",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdnNJNW5ldHM4SEs5dWRVcko5X29VTEdIeTdQTUZKS2ZSRnZ2em5OeV9jb21UV0V2ZjFYamQ2dHJwTkFPM3FJYkVkZmNiRFJFdUZ5Y2ZzaGtuYjZyQUp0alZuS2lCWTBYWGdwN1JSTTNNTG4zT1NQYjJJMVVmb09rc0VrVXRHaGtOY3Yyajltc2NYcTN1elg4dnFTazFKX0c4emZUa240ZlJqYU9nc214bURpNUdyend1Q0pXZHZsUkRiQUIzMkHSAcsBQVVfeXFMUFZBajBrMEwwY1UtUVdWYnpsd3hqRDYxYVFwLVducm8yV3FtVDRScTZFazhYU0NrNVI4dkllN0gtamlwREI0a2gyQzdEeHc0UW02dEdsZGZMem5QcllqODZidlh0TG5Zd0NmZXlfSHZnclhKX2hVSDBWNU1vekhlTnBJdElJQmZxeGZYTnJqTDhZaVllbmZteHV5dU5qYmlrLVFkSS1GNkhCYnZkd2xrUDBUbUdvRGhTdjdKZmt4REFKYmczVUtfclcxLXc?oc=5",
       "source": "Google News · India",
       "date": "2026-12-26",
       "category": "India",
@@ -1740,9 +1861,9 @@
       "kind": "news"
     },
     {
-      "title": "No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor - NDTV",
-      "summary": "No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnNYOFZHU0ZDbU9BcEM0NHhVSkFSQ2trTHlWTWh3Yl9KZVV0SUZtNkFKSXBqWDZteG9CRmpaUlRIeGtOOEEtWUNvblctTmFGcFpiQmljQmVjcjVyNVFBcDZoZEt0UlR0WllrSlMwQWpSQUtQS3NrRmtzZEFPUXhkUXI4bDFRd0MxOF93bGRsSWhPLXoxWUhqUVVTUGk4bFZvaGwwYTZEUTk2MzR3VTJKaWJxYTdwMEYx0gHAAUFVX3lxTE9YYVQtNklxWjl1RmMwakxoT2FzOGR1MWRjNHhxNnVWOU5QUjhoeTlPeXhiZG5BTjJjRjJxRDdTc1BUVVNuU1JaR2w4cnRGb3RONVl2ZXh4OTdac3RNeG84czdPZVNvaFdGanZ5aExERVhNN2JmUE00azJoNlRqYjJNQ2JxM2NwcU0xcUFJMWtlQW1HTjlWMENBWVcxbG9DZ3BNVzR5b2ROeVBkeGc0cTRER3FEZ2hpN0NleWlfRzRHcg?oc=5",
+      "title": "Goddess Durga Scene From Shah Rukh Khan's 'King' Removed After Huge Row - NDTV",
+      "summary": "Goddess Durga Scene From Shah Rukh Khan's 'King' Removed After Huge Row NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnFwbFp2TUQ0cDhaWnEzcVBSU0c0WnJrX0lNQ3FFVXBJcldyVXN3cFJOSEZPY2E0aFRRZTExU0FlRjJORGkzT3JBa1EwdUs0cjRNVm1vRHZlcDFZRjNHOVB5Q3VybWgtVU5nVmFXbVZfVmRIejFtRzQxNnZ3ejExU2FINDJWcWdQV1ZiU0E4UjRyT1hDRVVjb0V5N2gzSExIdWpxblY5cmFvQnZ6aElXMmlTU3lpUdIBvgFBVV95cUxNRTRqcndqWXl0ZGpUZHpDbjV1enBYTWpNYzluXy0ta3NIcDF2ZWFxRml4Ny1tSWxfczRRVG1JVjMxSlJmY2JvU1FWNzUybnFXQmp4MS1qYVFGQ3dYRU9LQWkyTWcxODlJS3pZejRGQkgwS0JqZC1reXZsTXd5LXRwbUVVZEdlN1VlM0xWa1UtVmRfNDU1OEdJQlhySlJPQk9KSWxYYmNiZldBMExyX1VsMDVyN01ja3N1c1hQT25n?oc=5",
       "source": "Google News · India",
       "date": "2026-12-26",
       "category": "India",
@@ -1754,17 +1875,6 @@
       "title": "Jailed MP Amritpal Singh Gets Parole To Attend Parliament For The First Time - NDTV",
       "summary": "Jailed MP Amritpal Singh Gets Parole To Attend Parliament For The First Time NDTV",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2FXalgtT2lSSVVVbWMybUxuMlJsQlV4V296QkNYWkdaS0ZwSmpoZ3AxcnFIdjRCeHU2MGNBMzBiOTlfOVpDR0hLRm1NR3F6ZU5rRm8xZmYxQWZ6NEhpZGptUzNPa2dQWkJrWnRINWc1eXVxSmhKQzJ1ZjdKejZpQk80NTk2VWJpYm4xSlMtUERQSm5LbE5HZFdJR3hvRnc0NVdoUDFmamxhOE5mNXhBcWlJVTZVTnh30gHAAUFVX3lxTE1mamw5LWtwRmh6cTFvQXliMXQwbDhYaFNnUWYwRklKUVJVXzJmN0pGLUs1N3BLQUZZbldmZVU2U3dGRUViZ19lblVQTlpoN1pjWlpvWjVNTHFCWFl6bk1zR3kwajc0YWVvdWhmQzVEbjZYWXFONS1oMUpCUXRIMy1DbnR6cWpNOVNGZWlPZ21IYTNxSXh6NlM1M3FMUVdiV1BRRmk5a3BwWExRa0sxakdMN2MzUUNyLUZPNW4zTzVjUA?oc=5",
-      "source": "Google News · India",
-      "date": "2026-12-26",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI - Livemint",
-      "summary": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXlQNjRwX25hcnM2OUNvU0I4dXRrUjRBaXQ1RmlheThBLWY2LWtqZHlmc25Hb3FXNHozbnNhV0lDbC05YmIzUjkwSklhNk9URS1vd2o1Vm8xWm9wWHc2S0JSSFRoT2IxNVphc3BvcmJJREFJb0tRU2M0SnN3ajdRZjVLRU90MGhFV3U1X1RTTFVlYmpCU2FkUXBzT050Z2FybEpZWEU2cFRvQ0I0TWw1M09UbWRrYTRIY0ZpTzdOQWRhSHNJZGwwR0pBcm9YclNjRFhSRTNyUlpTV19H0gHiAUFVX3lxTE1PRnluQXVvaGlNRTZDTGhGZVpwcldhYWpIM0pZZ2kwcFVHOWYtd2RqUFNtakh5ZEhCZ0hBTXRwb0ZwV29KYWVoYlRoeUVndFVydWF3OURyZGVwNVM1VkN1bEZGdlBzYUtQQnQwNlBPRmdaelZPcHZYeVlOM2kxSUFlajVTaWRYVWRBbFhnb2JDZFMwazdRU1d6TENPREh6VFpjMmtqTnkzcnhnZjc1QTRDT2pGYm9TRVRJandPdjNoRWxsLTBTSW0ybWViOENMTmI5NTBXbmRWUGFqRFhpOTVodUE?oc=5",
       "source": "Google News · India",
       "date": "2026-12-26",
       "category": "India",
@@ -1795,8 +1905,8 @@
       "kind": "news"
     },
     {
-      "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
-      "summary": "Elections 2027: votes in over 40 countries to reshape world politics Euronews.com",
+      "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews",
+      "summary": "Elections 2027: votes in over 40 countries to reshape world politics Euronews",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
       "source": "Google News · Politics",
       "date": "2026-12-26",
@@ -1813,6 +1923,17 @@
       "date": "2026-12-26",
       "category": "Business",
       "subcategory": "Markets",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "summary": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26",
+      "source": "Vogue",
+      "date": "2026-12-26",
+      "category": "Fashion",
+      "subcategory": "",
       "region": "Global",
       "kind": "news"
     },
@@ -1960,6 +2081,17 @@
       "kind": "news"
     },
     {
+      "title": "Year In Review: The #10 Story of '26: A Visit to Philippe Dufour's Workshop, Thirteen Years Since Our Last",
+      "summary": "It's been 59 years since Dufour finished his school watch, and he's still going strong.",
+      "url": "https://www.hodinkee.com/articles/the-10-story-of-26-a-visit-to-philippe-dufours-workshop-thirteen-years-since-our-last",
+      "source": "HODINKEE",
+      "date": "2026-12-26",
+      "category": "Watches",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Year In Review: The #11 Story of '26: I Spent Last Week In Geneva, And The Andersen Geneve Rattrapante Mondial Was The Best Thing I Saw",
       "summary": "While technically nothing new, it’s also a world first, and I liked it enough to actually write about it.",
       "url": "https://www.hodinkee.com/articles/the-11-story-of-26-i-spent-last-week-in-geneva-and-the-andersen-geneve-rattrapante-mondial-was-the-b",
@@ -2004,10 +2136,43 @@
       "kind": "news"
     },
     {
+      "title": "What to Expect From Nintendo in 2027",
+      "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "source": "IGN",
+      "date": "2026-12-26",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
       "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
       "url": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
       "source": "IGN",
+      "date": "2026-12-26",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 – Leonida Man: Episode 4",
+      "summary": "The Leonida Man is back, and it’s finally time to lock in his fit. Join Jake, Rob, and Jason as they rob the hardworking citizens of Vice City while hunting for the perfect wardrobe.",
+      "url": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
+      "source": "GameSpot",
+      "date": "2026-12-26",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
+      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. \"We got El Alfa in GTA 6 ,\" I texted my older brother. \"Oh my god and Elvis Crespo.\" These names might mean nothing to most people, but they mean the world to me and people like me. And I cannot tell you how shocking and deeply moving it's been to see (or rather, hear) both these artists and their work outside of the relatively small bubble of my own culture. In what is perhaps the warmest feeling a game has given me all year, listening to the Latin radio stations of GTA 6 always feels like coming home. El Al",
+      "url": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
+      "source": "GameSpot",
       "date": "2026-12-26",
       "category": "Gaming",
       "subcategory": "",
@@ -2045,6 +2210,17 @@
       "category": "Space",
       "subcategory": "",
       "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Shafali Verma, Richa Ghosh power India to 1-0",
+      "summary": "Earlier, Renuka Singh picked up two wickets to help restrict South Africa to 157 for 9",
+      "url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "India",
       "kind": "news"
     },
     {
@@ -2158,17 +2334,6 @@
       "kind": "news"
     },
     {
-      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-      "summary": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-26",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction - Livemint",
       "summary": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction Livemint",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWDVTai1velhLVktiUURGRUpzem9XSHo2S3IzOW5NX25YWjJ4YjhZcWI0OWZfQlBhRkVtY0lFdE9xVDFSUnc3ZmR5Tm4xU1Baa3RhZjdvQ0lKVlZPeG1ZSG5KanhEU1JVMV9zVVBESVA2Y0ZLSjhCUlpMa0lmOUZLVGpyaVV5eHlFTW1FT2daR1NadlluVWZOaEJ5dEU3Q1ZpblpKRi1UQVo2OGZBMmFYRkNDR2U2dHZFc3YwbzBaUE5sVE5EYUc1R2x3UnA2NXJWc0JMc29xdFg2YmpBdmVNRW5mR2R6Ql9laUE4dV9iYVpsTGw5UkFCS0ZWZi0tRjNLdE4zTlRBWU1HVWp6QnJv0gGUAkFVX3lxTE4xS0w2YVB5X2s3RENMUDFCUWlTWl9xcm1EUXExTy1kcVd0X2VNY3hfSjIxT2lza0lzRnd6Z3dQS0FFcFhiQl9teEM5RGtTNGRkVzhSVGxMUl93MUpHSHFsbmFtbkdaYVFFTFFWMjdYN3ZrWEU1MWdXVG9naWg0eDdTS0RPbGpIY0hQNFVqR002UmhjV3dCMExnWlIybVprSFd1N2xUcjRvREFUcUlGZ3ZGZnZIMFkzaUU1MXM3MGVQUUVqRjdfM3ZYeE9BZ0NuY2YzTG10cE5OSkNKWnRMdzNiV3lSV28zOEZRZ3ZjS3MxZVg1UzBZQmpfdWdrNWN1aVloTDJyLUVPUXh1bDNBeVRMR1RLQw?oc=5",
@@ -2191,31 +2356,20 @@
       "kind": "news"
     },
     {
+      "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
+      "summary": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-26",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 - Yahoo Finance",
       "summary": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSURwMUhBcmlRSklESzVUWU8yMWpETUZKQ01ROUFnS1hReWVhSHdLTlNNUVVDOHhRakRuZkI4MjhScXBiUmlJbThZN0FtLWQtMmJzUkpLVFhhRzRMemRBTzluU2pQZVAxMS1BdXVYVWhnbWx6TXRhV3ZaUDNWeWZIdEVsYklabzFyengwTnE2NjQwQ1dI?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-26",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 - The Motley Fool",
-      "summary": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnVCZEEzUmZfa2xySG9pUW1HX0czZHk2ekV1UkNQZF9VZmJqWDZaT2F6dlNQZVVlb1ZpbzlwMWdRd1RpVUdObVdBUGxqazZGMHVVYUI3X083U3BtUUd1c2xWQTViN1RMMTlYWXZQMHI5dG5WdkFCWmxXemRMaVJrUjVNX0FHS3RMR1FtbVNEc3FnWW9FQnlhMEs3cFV3Mnh2VzE4?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-26",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom - Livemint",
-      "summary": "Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2pYZTRKeEFsZ295ZWs2Vi1MY00yd202TG9ScW5PSG4zN3UtR1Atb0lfbzZpNE1pT05pUjd1UlprYkZKNjB4Ry1mYi1NX3FYZ2hFejhoUXNfMENZeGFka0psVkp5QTR2WExsaklUTXFyX01mbklaZUc4T0tqVU9Lek9wS21vUGdNa1JudjJfR09jbE1sMC1XSVZYMEtWWFhxdk51WVJ1RDMxSWpPUWs2V2tXYzNJdlNDX0hUZTVEODhiUmwzWXF0ZnhyTV94aVQ4WHV5cjBtNTBISzVpYjAtNEZUT0FvWFFXV3J3RFVGemV3LVF0aHFMSHR0X2N5ZXh5cWM5ZXVUMmVQaG85clJmODVKWdIBmAJBVV95cUxNT0RVYkxGMFYzVUQxeHcxNE9hb1NoUjRiUzRjSHg5d2FNRVpHMldPRkNTbmV6RGU0dktWSlNqVGhiUjgxc2I0amJ0elVrek9OOTZTOUx6NFNVeU5oellXWlZGM3U5R3k0azZQVFZ3YnJLaVFDWkxSaFdsS2lUdld4YW93dlZ1Z0NibmU2Q3pFVF84RjFQdXJpNmh1ODBVTVFXUFNMUWV2cy1WYW80WXUyT0pQaVpQdTNJQ2ZWN04xTWx3UUNpNTBQVjVWTWhrMURjT1FmWXIzSHFIZmIyMWEzZnozaWRJbVpRaE95cGZXcEsxSWRiRzRsbDlXS3l1YzY3SnRxU1BIMDRLeTkzbDdJX3duR0ZtWkhO?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-12-26",
       "category": "Stocks",
@@ -2241,28 +2395,6 @@
       "source": "BBC World",
       "date": "2026-12-25",
       "category": "Science",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "date": "2026-12-25",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "date": "2026-12-25",
-      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -2477,17 +2609,6 @@
       "kind": "news"
     },
     {
-      "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
-      "summary": "Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat grease and trapped rage. You’ll be fine! Probably! Just going to tiptoe off over here now and cram a few more handfuls of kitchen-bin After Eights into my mouth, watch 10 minutes of a forgotten Dalton-era Bond called Tomorrow Always Fingers and think about the incredible Boxing Day deals on a wide range of insinkerator units at Appliance Panic Madh",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
-      "source": "The Guardian Sport",
-      "date": "2026-12-25",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
       "summary": "Amanda sets out to host the most bougie-cool Christmas soiree ever – and, of course, it’s carnage! She’s the comedy gift that may never stop giving It’s Christmas Eve in a quite nice part of north-west London, and Amanda (Lucy Punch) has driven her somewhat challenging mother Felicity (Joanna Lumley) to the airport to spend Christmas abroad, leaving Amanda to focus on simple traditions. A tree, some festive candles and an elegant seasonal wreath: all have been lovingly arranged, displayed and, once they’ve been Instagrammed, packed back up and readied for a series of tense encounters with tinsel-clad shop assistants as Amanda tries to score a",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
@@ -2631,9 +2752,9 @@
       "kind": "news"
     },
     {
-      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
-      "summary": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "title": "Finland says it likely shot down an armed Russian cruise missile - Al Jazeera",
+      "summary": "Finland says it likely shot down an armed Russian cruise missile Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-25",
       "category": "Russia & Ukraine",
@@ -2650,28 +2771,6 @@
       "category": "Russia & Ukraine",
       "subcategory": "Russia & Ukraine",
       "region": "Europe",
-      "kind": "news"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC",
-      "summary": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
-      "source": "Google News · Russia & Ukraine",
-      "date": "2026-12-25",
-      "category": "Russia & Ukraine",
-      "subcategory": "Russia & Ukraine",
-      "region": "Europe",
-      "kind": "news"
-    },
-    {
-      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-      "source": "Google News · South Korea",
-      "date": "2026-12-25",
-      "category": "South Korea",
-      "subcategory": "South Korea",
-      "region": "Asia",
       "kind": "news"
     },
     {
@@ -2744,17 +2843,6 @@
       "title": "Like Mother, Like Daughter: Kate Middleton and Princess Charlotte Bring Festive Polish to Christmas at Sandringham",
       "summary": "The Princess of Wales, Kate Middleton, joined Prince William and their children, Prince George, Princess Charlotte and Prince Louis, at the Christmas morning service at Sandringham, Norfolk, in line with longstanding royal tradition.",
       "url": "https://www.vogue.com/article/kate-middleton-princess-charlotte-festive-polish-christmas-at-sandringham",
-      "source": "Vogue",
-      "date": "2026-12-25",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
-      "summary": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date.",
-      "url": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
       "source": "Vogue",
       "date": "2026-12-25",
       "category": "Fashion",
@@ -2972,20 +3060,31 @@
       "kind": "news"
     },
     {
-      "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
-      "summary": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
-      "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
-      "source": "ESPNcricinfo",
-      "date": "2026-12-25",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "Top Stocks for 2027: Ten value picks to consider in the new year - Business Standard",
       "summary": "Top Stocks for 2027: Ten value picks to consider in the new year Business Standard",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTc1OGtyMnMzaVd5bEFMd1lDa3VkU3k0TXFCUkRsdDlUNm9XOE1WZ0ZRRU5UdG5pVFB4ajB2bnI1N2RYQ215dlZXWDlKa3lfUWUzVzd3b29FdXo2VmNzOVNZa0wtVWFSY21hMV9mSFlPc3FHbWxNd3NoQmN6cVZJclFPeDhqZDF6TDJUVS03cHVyN3JpdGRHYlhMT1BHNlM4YVh5MjdrcUE3QS1pd2VUQlNCbG5BR2dPdHdBcDlKX2JZMXFGeVR1bW9R0gHPAUFVX3lxTE5iWDR2a2N5YmR1ZXR4LXltWHJZckhUMTJKdm12VlBvVXhVNm9KRVRBME5sSWl3QllRd0NyN29wQXNEbWRhX01yTEZjM3YtekZpZ0VEZ2hiaHUyd2Y2a0ZTSXM1a1ZiWWlabGlYemxneWFFd3ladmJYaURVQk5fNlVmRnR5ZHJfM0MtNjY1TndhNlBlTGlMeWNSY01yQjlxOXNfUU1ZNWxsUms3b3drTE9qOHl2Y3piMWZ2aFRpUi1ndjdheGJ5SDJ3eG5PcWQwVQ?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-25",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "META_TITLE_QUOTE - Yahoo Finance",
+      "summary": "META_TITLE_QUOTE Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-25",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Up to 41% loss this year! Ambuja Cements, IRFC, Infosys among top 10 worst-performing NIFTY100 stocks in 2026 - Upstox",
+      "summary": "Up to 41% loss this year! Ambuja Cements, IRFC, Infosys among top 10 worst-performing NIFTY100 stocks in 2026 Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSnVWWTRjWHZ2dm9PV1BEUklHQ1B1d2JkM1hyUWp2VWJ3eFI5MGRud01IalBvMkQ1REFOc1dwTEdHYmNTRDVOS04tTHdMemFJYmtSYTVxNDQtcFkzRUlOZ2Z3TzVYXzZhSF9uX3ZKZHp0MDJUTnlMUlpXTkdIeG40Nm54dUhzazBUX2RUdjQ5dlZyZnZGQnJIYWJONHdYWE1MblYxNkh1bEZBMmR5TUVNcWMzQTZhY0h5U0xLRDA4VnFWZWh6MWxic19iQmp1bEdQbmU4NFhtU3BjSjFwdG9lRG9FQ1BlLTFHNGNNd0lGQnRXcDM5bTVudA?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-12-25",
       "category": "Stocks",
@@ -3544,17 +3643,6 @@
       "kind": "news"
     },
     {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "date": "2026-12-24",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -3668,17 +3756,6 @@
       "title": "India, Nepal committed to taking ties to new heights: Modi - The Hindu",
       "summary": "India, Nepal committed to taking ties to new heights: Modi The Hindu",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcndremtEZlVYNWJRaGhOUkk2NDJkTWROVDhRQmJ0ZHg2UFJXb25RRHZnQzEtbUlORU1MSkV2V1dzRXdZVnF5eXdfU2FrNGpPQV9fN2VucDZBNFJLRnNLa1NROTZFYTdadU5YMWY1NWg1TlZtRHg1Vk5RUHBXNTlJMy11TlpOS3ZCZ3lOZGdnUUxzbEdoM08yeU9BdUVNWW5aR19pVVF3QnkxNDdlWk9ycTZmUHBYZ9IBvAFBVV95cUxPd0FoS2pSeEtDVFYxZGRPM05yNXB1aFlKNlBOMkZ6NnlSaDZPdDVSRVoxbW5zRUJVbEFyNmlGYXRVMFk3S280ZlV1MkZnVW5FdUZYeHhyU2ZNZGRNaWQxdmhkLXFuLTZpMFhyN1RYRWQ1aXZIcEFCaVpJS1F5d05xbWdLTHFaamNESUIxenYzdDQzWTZIVFMtNDVNNzd1eVBMNkZ6SzZsdmprSkVRMHk1cHJXME5VcGJfNFY2NA?oc=5",
-      "source": "Google News · India",
-      "date": "2026-12-24",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "India news: Dense fog descends over New Delhi - DW.com",
-      "summary": "India news: Dense fog descends over New Delhi DW.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5",
       "source": "Google News · India",
       "date": "2026-12-24",
       "category": "India",
@@ -3885,17 +3962,6 @@
       "kind": "news"
     },
     {
-      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
-      "summary": "Best deal on a Lenovo gaming laptop right now.",
-      "url": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
-      "source": "IGN",
-      "date": "2026-12-24",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
       "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Pets. Everyone loves them, and video games give us plenty of opportunities to meet some unforgettable animal companions. This year's releases feature everything from furry felines and cool canines, to rambunctious rodents and even a few boss-like behemoths. Here’s our list of the best video game pets and animal companions in 2026. Grand Theft Auto 6 - Dolores In Grand Theft Auto 6 , the state of Leonida--a fictionalized version of Florida--has a vibrant ecosystem filled with diverse wildlife. Alligators and c",
       "url": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
@@ -3932,28 +3998,6 @@
       "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
       "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the former made dropping into matches feel less terrifying and made me more likely to bring in stronger gear. Marathon is much more competitive, and the result is that, after some time, you may not want to risk your hard-earned loot. However, with the new PvE-focused Expeditions mode out now, it’s better than ever, and you can grab it at its lowest price yet to celebrate. I have a fair amount of playtime across the various extraction shooters on the",
       "url": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
-      "source": "GameSpot",
-      "date": "2026-12-24",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Fire Emblem: Fortune’s Weave Changed How I Think About My Army",
-      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to let a careless mistake take someone away. But when Guzran died in Fortune's Weave, I let him stay dead. He was a mercenary who had joined my army to fight for his keep, and I hadn't spent much time getting to know him. When he fell in battle, it felt like a fitting end for someone who had made a living fighting. That decision speaks to something I lo",
-      "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
-      "source": "GameSpot",
-      "date": "2026-12-24",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "2026 Was A Golden Year For Warhammer 40K Games",
-      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. 2026 had no shortage of great games, with industry heavyweights like The Legend of Zelda: Ocarina of Time remake and Grand Theft Auto 6 making for a standout year. But it was also a banner year for one franchise in particular: Warhammer 40,000. Warhammer 40K video game adaptations have been a staple of the industry for decades. Games from the early '90s like Space Crusade and Space Hulk adapted the tabletop wargames of Games Workshop's gothic space opera into virtual ones. In modern times, Warhammer 40K games",
-      "url": "https://www.gamespot.com/articles/2026-was-a-golden-year-for-warhammer-40k-games/",
       "source": "GameSpot",
       "date": "2026-12-24",
       "category": "Gaming",
@@ -4204,6 +4248,17 @@
       "kind": "news"
     },
     {
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
+      "summary": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com NSE India",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-12-24",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points - DD News",
       "summary": "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points DD News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFJfbmp3X1p4c0Nkb2REMHhWSVNoTE9qTUNiaUloTy10aXVLalZ5TUN4WER5R2w4Y3V0Yzg3TXdsOG9TZFRkdE9INUZsTEZETmRHQmliTWw2d0VPZjNrWTVmNk5lSVBFMFJ5Q0NhVEtZanF1VUpGV2tCUUh2RG5acTNlcWY4Ykc4NWNtQVowRDZqelJRTnJFamprZ3R4dw?oc=5",
@@ -4237,17 +4292,6 @@
       "kind": "news"
     },
     {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "date": "2026-12-23",
-      "category": "World",
-      "subcategory": "",
-      "region": "Europe",
-      "kind": "news"
-    },
-    {
       "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
       "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
       "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
@@ -4278,17 +4322,6 @@
       "category": "World",
       "subcategory": "",
       "region": "Europe",
-      "kind": "news"
-    },
-    {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Middle East",
-      "date": "2026-12-23",
-      "category": "World",
-      "subcategory": "",
-      "region": "Middle East",
       "kind": "news"
     },
     {
@@ -4545,31 +4578,20 @@
       "kind": "news"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "date": "2026-12-23",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "source": "TechCrunch",
-      "date": "2026-12-23",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Ukraine war latest: One killed in 'ballistic missile attack' on Kyiv - hours after ceasefire ended - Sky News",
-      "summary": "Ukraine war latest: One killed in 'ballistic missile attack' on Kyiv - hours after ceasefire ended Sky News",
+      "title": "Ukraine war latest: Russia 'stockpiling missiles' and preparing 'massive attack', says Zelenskyy, as he calls on Trump to aid diplomatic efforts - Sky News",
+      "summary": "Ukraine war latest: Russia 'stockpiling missiles' and preparing 'massive attack', says Zelenskyy, as he calls on Trump to aid diplomatic efforts Sky News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3g1T3hlV2I5SlNRcHhVeU14TmtUUGt0d1ZvM2pfdU4yNG1xOVpRU3NYZTVTLUVjVC14TF9PSngyQmU5dkNKWjJIZzZ3YVdjVnp3MUpRTTVlMEZEc2Y4a2hscUdndzFNelEwdWZBN083WVNvcXdfNGlMbVFNTk8tdFdFcGdFUTZHT0h6ZnI5NlpHVF9SUFVpbU9GRC15Zw?oc=5",
+      "source": "Google News · Russia & Ukraine",
+      "date": "2026-12-23",
+      "category": "Russia & Ukraine",
+      "subcategory": "Russia & Ukraine",
+      "region": "Europe",
+      "kind": "news"
+    },
+    {
+      "title": "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations",
+      "summary": "How the War in Ukraine Changed in 2026, in Seven Charts Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-23",
       "category": "Russia & Ukraine",
@@ -4592,28 +4614,6 @@
       "title": "Year In Review: The #16 Story of '26: The Sylvain Pinaud Tourbillon",
       "summary": "The independent watchmaker combines the design language of the Origine with a 30-second tourbillon and zero-reset system for a limited run of watches.",
       "url": "https://www.hodinkee.com/articles/the-16-story-of-26-hands-on-with-the-sylvain-pinaud-tourbillon",
-      "source": "HODINKEE",
-      "date": "2026-12-23",
-      "category": "Watches",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The Business of Watches Podcast: EveryWatch Co-Founder Giovanni Prigigallo",
-      "summary": "Reports on the top climbers of 2026, investment grade picks, and the F.P. Journe 'Definitive Collector's Guide.'",
-      "url": "https://www.hodinkee.com/articles/everywatch-co-founder-giovanni-prigigallo",
-      "source": "HODINKEE",
-      "date": "2026-12-23",
-      "category": "Watches",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Year In Review: The #17 Story of '26: A Truly Wild Tudor Collector Meet Up In Geneva",
-      "summary": "Some of the rarest and most special vintage watches from Tudor's past were recently brought together for an incredible event in Geneva.",
-      "url": "https://www.hodinkee.com/articles/the-17-story-of-26-a-truly-wild-tudor-collector-meet-up-in-geneva",
       "source": "HODINKEE",
       "date": "2026-12-23",
       "category": "Watches",
