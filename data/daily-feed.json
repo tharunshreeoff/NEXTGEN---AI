@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-30T20:03:54.435472+00:00",
+  "generated_at": "2026-12-30T23:44:40.422023+00:00",
   "items": [
+    {
+      "title": "Match of the Day: Premier League highlights",
+      "summary": "All the goals from the final round of Premier League fixtures in 2026.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-31",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
     {
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -16,17 +38,6 @@
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "date": "2026-12-30",
       "category": "World",
@@ -134,7 +145,29 @@
       "kind": "news"
     },
     {
-      "title": "Watch: Ukrainians hope for respite as two-day ceasefire due to begin",
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top Stories",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
       "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
@@ -167,7 +200,7 @@
       "kind": "news"
     },
     {
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
+      "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
       "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
@@ -178,12 +211,12 @@
       "kind": "news"
     },
     {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+      "summary": "Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top Stories",
       "date": "2026-12-30",
-      "category": "Entertainment",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -197,6 +230,17 @@
       "category": "India",
       "subcategory": "",
       "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "date": "2026-12-30",
+      "category": "Asia",
+      "subcategory": "",
+      "region": "Asia",
       "kind": "news"
     },
     {
@@ -277,6 +321,17 @@
       "kind": "news"
     },
     {
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "date": "2026-12-30",
+      "category": "Science",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -321,9 +376,31 @@
       "kind": "news"
     },
     {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment",
+      "date": "2026-12-30",
+      "category": "Entertainment",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment",
+      "date": "2026-12-30",
+      "category": "Entertainment",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment",
       "date": "2026-12-30",
       "category": "Entertainment",
@@ -335,17 +412,6 @@
       "title": "'Giant of Northern Soul' Russ Winstanley dies",
       "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
       "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment",
-      "date": "2026-12-30",
-      "category": "Entertainment",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "New video games and industry trends to watch in 2027",
-      "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
-      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment",
       "date": "2026-12-30",
       "category": "Entertainment",
@@ -376,20 +442,9 @@
       "kind": "news"
     },
     {
-      "title": "Where are Banksy's Spraycation artworks five years on?",
-      "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment",
-      "date": "2026-12-30",
-      "category": "Entertainment",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "'We'll see if I come back' - Smith's uncertain future",
-      "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -398,9 +453,9 @@
       "kind": "news"
     },
     {
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -409,9 +464,9 @@
       "kind": "news"
     },
     {
-      "title": "Loughnane breaks McCoy's record for most winners in a year",
-      "summary": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -420,9 +475,9 @@
       "kind": "news"
     },
     {
-      "title": "Ruthless Anderson books spot in 11th quarter-final",
-      "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -431,9 +486,9 @@
       "kind": "news"
     },
     {
-      "title": "Bristol City appoint Oxford's Ramsey as head coach",
-      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -442,9 +497,9 @@
       "kind": "news"
     },
     {
-      "title": "England to discuss moving Root and Brook up order",
-      "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -453,9 +508,9 @@
       "kind": "news"
     },
     {
-      "title": "Sporting director Freedman leaves role amid Premier League return links",
-      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -464,9 +519,9 @@
       "kind": "news"
     },
     {
-      "title": "'Sky is the limit for Beau' - what next for trailblazer Greaves?",
-      "summary": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
+      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -475,9 +530,9 @@
       "kind": "news"
     },
     {
-      "title": "How a South African teenager ended up playing with England's 1966 winners",
-      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -486,9 +541,9 @@
       "kind": "news"
     },
     {
-      "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
-      "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+      "title": "Cricketer Woakes among New Year Honours recipients",
+      "summary": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -497,12 +552,34 @@
       "kind": "news"
     },
     {
-      "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
-      "summary": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she prepares to return to action after seven months out with injury.",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
+      "title": "Cricket coach honoured after 30 years of service",
+      "summary": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "date": "2026-12-30",
       "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the posit",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "source": "The Guardian World",
+      "date": "2026-12-30",
+      "category": "World",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -519,19 +596,8 @@
       "kind": "news"
     },
     {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
       "source": "The Guardian World",
       "date": "2026-12-30",
@@ -544,17 +610,6 @@
       "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
       "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, on an hourly basis”. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-      "source": "The Guardian World",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-      "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress. The organization said that while the US strike on Cuba was illegal under international and US law, the Cuban government was an “example of an alternative to US capitalism, imperialism and neocolonialism”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
       "source": "The Guardian World",
       "date": "2026-12-30",
       "category": "World",
@@ -662,7 +717,7 @@
       "kind": "news"
     },
     {
-      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "title": "NHS using private ambulance firms to respond to millions of 999 calls",
       "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has found. Private operators are being sent to hundreds of thousands of emergency calls a year, and in some areas of England non-NHS paramedics attend one in 10 of all such callouts. Private ambulance crews attended 2,183,250 emergency calls to the 999 service in the five years between April 2020 and the end of March 2025. The number of 999 call",
       "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
       "source": "The Guardian Business",
@@ -750,6 +805,17 @@
       "kind": "news"
     },
     {
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "source": "The Guardian Technology",
+      "date": "2026-12-30",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
       "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
@@ -770,17 +836,6 @@
       "subcategory": "",
       "region": "Global",
       "kind": "news"
-    },
-    {
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "source": "The Guardian AI",
-      "date": "2026-12-30",
-      "category": "Artificial Intelligence",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "research"
     },
     {
       "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
@@ -849,6 +904,17 @@
       "kind": "news"
     },
     {
+      "title": "Black and Asian women significantly less likely to have successful IVF, study finds",
+      "summary": "Exclusive: UK researchers find disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "source": "The Guardian Science",
+      "date": "2026-12-30",
+      "category": "Science",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "The space arms race is pushing us towards destruction. But it can be stopped – and this is how | Laura Grego",
       "summary": "At times of high tension, catastrophic errors of judgment become more likely. Act now, and we might avert a devastating chain reaction ‘Was that the starting gun of the space arms race?” I’ve heard this sobering question many times since the US secretary of the air force, Troy Meink, acknowledged for the first time in September that it has deployed weapons in orbit. It was later revealed that the purpose of the deployment is to target adversary satellites that enable attacks on the US. Rather than signalling the start of an arms race, the announcement by the US, which has long been secretive about its military space programmes, is better view",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction",
@@ -871,9 +937,9 @@
       "kind": "news"
     },
     {
-      "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-      "summary": "⚽️ Premier League match updates | Aston Villa v Liverpool ⚽️ Live scores | Latest table | Top scorers | And mail Barry Thomas Frank believes Crystal Palace’s fighting spirit will be crucial to their chances of avoiding relegation and is delighted that some of his “big players” such as Adam Wharton have raised their game in recent weeks. Continue reading...",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+      "summary": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the other end of that seesawing contest at Anfield but this time he was able to celebrate as Chiesa scored with his first touch to cap a wild comeback, sparked by the first-half dismissal of Tyrone Mings. Chiesa has found appearances, let alone big performances hard to come by since joining Liverpool but he will go down as a cult hero because of moments like this. He has more Premier League goals (three) than starts (two). By",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -882,9 +948,42 @@
       "kind": "news"
     },
     {
-      "title": "Aston Villa v Liverpool: Premier League – live",
-      "summary": "⚽️ Premier League updates from Villa Park | Clockwatch ⚽️ Live scores | Latest table | Top scorers | And email Scott Warming to this particular theme, let’s peruse some instructive xG data. Liverpool’s season total so far, through 17 Premier League matches, is 32.05, a mark only bettered by Manchester City and Brighton; in reality, they’re eight shy of that total with 24. Aston Villa by contrast have scored 31 of your real-world goals despite only having an xG of 27.06. Plenty of things for Andoni Iraola to decode and consider; plenty more evidence of Unai Emery’s magic touch. Liverpool passed up a worryingly high number of chances at Hull on",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary": "Manchester United are up to 15th after registering a second consecutive league win for the first time this season, their hero again Marcus Rashford who, after striking on Sunday in the 2-0 victory against Nottingham Forest , scored the opener on Wednesday night and assisted Bruno Fernandes’s goal in the second half. Mauricio Pochettino’s impressive unit could even afford a missed Fernandes penalty against Sunderland who, like Forest, were held in a chokehold for large periods of the contest. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+      "source": "The Guardian Sport",
+      "date": "2026-12-30",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "summary": "Weather reports warned of impending snow and ice in the north east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late. Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underestimated Forest’s resilience and rather fell apart after Oliver Glasner’s team began the second half with two quick goals from Liam Delap and Morgan Gibbs-White. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+      "source": "The Guardian Sport",
+      "date": "2026-12-30",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+      "summary": "Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they end 2026 bottom of the Premier League. Ten days, and two games beyond the axing of Gary O’Neil, the managerial vacancy remains unfilled. After Anthony Barry turned down the opportunity, advanced talks with Carlos Corberán are yet to bear fruit. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "source": "The Guardian Sport",
+      "date": "2026-12-30",
+      "category": "Sports",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from the champions. And that statement was: we’re not really that good, but we will keep coming. And we are for now better than the rest of you, even with only two engines functioning and a small fire in the galley area. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
       "source": "The Guardian Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -915,9 +1014,9 @@
       "kind": "news"
     },
     {
-      "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
-      "summary": "England have to sort out what to do with their keepers while South Africa showed their versatility and fighting spirit He falls ill, someone else takes the gloves, and then he has to bat at three against KG. It ends in a way that triggers black-and-white flashbacks to Australia, when Scott Boland also discovered the gap between bat and pad. Jamie Smith has had it tough these past few days, the job swap going wrong, a first-innings nine followed by a first-baller. With Asa Tribe ruled out of the second Test , England opted against what worked at the end of the summer, when Jordan Cox was at first drop and Smith was behind the stumps at No 7. C",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+      "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+      "summary": "Anderson routs Gurney, Smith’s 170 finish sinks Bunting Luke Humphries sees off Wattimena to reach last eight Gary Anderson kept alive his bid to become the oldest ever PDC world champion, breezing past Daryl Gurney 4-0to set up a blockbuster quarter-final against Ross Smith. The 56-year-old Anderson, victorious here in 2015 and 2016, lost only three legs in another dominant display at Alexandra Palace. Gurney had stunned the No 2 seed, Gian van Veen, in the previous round but had no answer to Anderson, who hit eight 180s and averaged 100.82 to his opponent’s 93.98. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
       "source": "The Guardian Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -926,9 +1025,9 @@
       "kind": "news"
     },
     {
-      "title": "‘Us old boys can still play’: Gary Anderson sweeps Daryl Gurney aside in vintage display",
-      "summary": "Anderson, 56, into quarter-finals after 4-0 victory Gilding denies Schindler, Soutar edges past Crabtree Gary Anderson kept alive his bid to become the oldest ever PDC world champion by breezing past Daryl Gurney 4-0 in the last 16 at Alexandra Palace. The 56-year-old, victorious here in 2015 and 2016, lost only three legs to set up a quarter-final date with either Ross Smith or Stephen Bunting. Gurney had stunned the No 2 seed, Gian van Veen, in the previous round but had no answer to Anderson, who hit eight 180s and averaged 100.82 to his opponent’s 93.98. Continue reading...",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+      "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+      "summary": "England have to sort out what to do with their keepers while South Africa showed their versatility and fighting spirit He falls ill, someone else takes the gloves, and then he has to bat at three against KG. It ends in a way that triggers black-and-white flashbacks to Australia, when Scott Boland also discovered the gap between bat and pad. Jamie Smith has had it tough these past few days, the job swap going wrong, a first-innings nine followed by a first-baller. With Asa Tribe ruled out of the second Test , England opted against what worked at the end of the summer, when Jordan Cox was at first drop and Smith was behind the stumps at No 7. C",
+      "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
       "source": "The Guardian Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -948,42 +1047,9 @@
       "kind": "news"
     },
     {
-      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
-      "summary": "Former Arsenal midfielder joins from Oxford United Championship club without a win since 31 October Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. His first game will be at home against West Ham on Friday. Bristol City dropped a place to 23rd after a 3-0 home defeat by Stoke on Tuesday and are winless in 11 matches. The 36-year-old former Arsenal midfielder joins from Oxford United, whom he guided to second in League One this season in his first full-time management post since retiring as a player. He did not take charge of their 2-1 d",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
-      "source": "The Guardian Sport",
-      "date": "2026-12-30",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
       "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner , Easter Sunday . Continue reading...",
       "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
-      "source": "The Guardian Sport",
-      "date": "2026-12-30",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-      "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular league – just like the one in Spain” and said: “So why not? Right now, I see myself at Espanyol this Christmas. We’ll have to see what happens after that.” It has not taken long for suitors to emerge, with Everton thought to be willing to pay Fernández’s £29m release clause. Manchester United have also been linked with the Spain int",
-      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
-      "source": "The Guardian Sport",
-      "date": "2026-12-30",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The women’s cricket team of the year",
-      "summary": "The Spin’s 2026 women’s World XI, covering three formats, seven countries and a heap of captain’s innings (and spells) Inevitably, the women’s cricket highlights of 2026 mostly involved Australia. The biggest moment of the year was probably Sophie Molineux and co lifting the T20 World Cup in July (no sandpaper required). The only reason the Australians didn’t also win the inaugural Test at Lord’s was because they didn’t play in it. Instead, that honour went to India, who humbled England in their own back yard. It has also been the year of high-profile retirements: farewell Sophie Devine, Suzie Bates, Lea Tahuhu , Tammy Beaumont, Heather Knigh",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/the-womens-cricket-team-of-the-year-spin",
       "source": "The Guardian Sport",
       "date": "2026-12-30",
       "category": "Sports",
@@ -1080,6 +1146,127 @@
       "kind": "news"
     },
     {
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "date": "2026-12-30",
+      "category": "World",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
       "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
@@ -1091,120 +1278,10 @@
       "kind": "news"
     },
     {
-      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "Business",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-      "summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Aston Villa vs Liverpool LIVE: Premier League",
-      "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "Sports",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      "summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "source": "Al Jazeera English",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "source": "NPR News",
       "date": "2026-12-30",
       "category": "World",
       "subcategory": "",
@@ -1311,20 +1388,9 @@
       "kind": "news"
     },
     {
-      "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-      "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-      "source": "NPR News",
-      "date": "2026-12-30",
-      "category": "World",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Pakistani woman kills 5-year-old son to complete dark web game punishment task",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistani-woman-kills-5-year-old-son-to-complete-dark-web-game-punishment-task/articleshow/137173148.cms",
+      "title": "Arunachal claim, Tibet dam, Pak support ‘undercut’ China’s India outreach: Report",
+      "summary": "‘China has likely considered setting up military bases in 4 nations in India’s neighbourhood’",
+      "url": "https://timesofindia.indiatimes.com/india/arunachal-claim-tibet-dam-pak-support-undercut-chinas-india-outreach-pentagon-report/articleshow/137178060.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1333,9 +1399,20 @@
       "kind": "news"
     },
     {
-      "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
+      "title": "Centre constitutes delimitation commission; CEC to serve as ex officio member",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-30",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "After 'stranding' IRGC members in Phuket, US eyes next target in pressure campaign",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1355,20 +1432,9 @@
       "kind": "news"
     },
     {
-      "title": "Op Sindoor, ‘end of Naxalism’ now part of NCERT Class X social science textbook",
+      "title": "Japan’s SMBC to take control of Yes Bank in Rs 70,000 crore deal",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/operation-sindoor-end-of-naxalism-now-part-of-ncert-class-x-social-science-textbook/articleshow/137181568.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-30",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
-      "summary": "Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey’s Ediz Gurel in the final and taking his total world titles to 22. India’s players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women’s event, China’s Zhu Jiner claimed her maiden title, defeating 11-year-old Bodhana Sivanandan. Koneru Humpy finished seventh.",
-      "url": "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/japans-smbc-to-take-control-of-yes-bank-in-rs-70000-crore-deal/articleshow/137182283.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1388,9 +1454,9 @@
       "kind": "news"
     },
     {
-      "title": "The Indian dream of going abroad: What changed and what got tougher in 2026",
+      "title": "Op Sindoor, ‘end of Naxalism’ now part of NCERT Class X social science textbook",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/world/us/from-us-uk-to-new-horizons-how-2026-reshaped-the-indian-dream-of-going-abroad/articleshow/137170233.cms",
+      "url": "https://timesofindia.indiatimes.com/india/operation-sindoor-end-of-naxalism-now-part-of-ncert-class-x-social-science-textbook/articleshow/137181568.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1399,9 +1465,9 @@
       "kind": "news"
     },
     {
-      "title": "Alberta man used road for over 20 years; judge rejects claim it was public",
-      "summary": "An Alberta court dismissed Vern Emard’s bid to declare Grassy Mountain Road public or secure access rights. Emard used the route since 1993, but landowners installed a locked gate and claimed ownership. The judge found agreements and usage evidence showed owners retained control; public use did not prove dedication. Necessity failed because another route existed, despite its length and poor condition. Defendants may submit cost arguments within 45 days.",
-      "url": "https://timesofindia.indiatimes.com/world/canada/an-alberta-man-used-a-mountain-road-to-reach-his-land-for-more-than-20-years-then-a-mining-company-bought-land-along-it-and-put-up-a-locked-gate-and-a-judge-rejected-his-claim-that-the-road-was-public/articleshow/137133084.cms",
+      "title": "Virginia couple paid $18k for bathroom never built; court upholds $54,562 award",
+      "summary": "A Virginia couple paid builder Erick Aleman $18,487.50 for a bathroom renovation, but work never began: no materials were ordered and no permits secured. When asked to repay them, Aleman cited financial problems. Bank records showed the deposit entering his wife's account amid company-fund transfers. A court awarded $54,562.50 for breach and wilful consumer violations; appeals judges upheld the award December 22, 2026, while ordering a clerical correction.",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-paid-an-18487-deposit-for-a-new-bathroom-but-no-work-was-ever-done-the-builder-said-he-could-not-refund-it-and-a-court-has-upheld-an-award-of-54562-that-he-must-pay-personally/articleshow/137139856.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1410,9 +1476,20 @@
       "kind": "news"
     },
     {
-      "title": "India to gain more from FTAs on back of faster growth: PM Modi to ministers",
+      "title": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
+      "summary": "Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey’s Ediz Gurel in the final and taking his total world titles to 22. India’s players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women’s event, China’s Zhu Jiner claimed her maiden title, defeating 11-year-old Bodhana Sivanandan. Koneru Humpy finished seventh.",
+      "url": "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
+      "source": "Times of India Top Stories",
+      "date": "2026-12-30",
+      "category": "India",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Kirti Azad asks Speaker Om Birla to probe Mahua Moitra’s ‘fictitious invoices’",
       "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/india-to-gain-more-from-ftas-on-back-of-faster-growth-pm-modi-to-ministers/articleshow/137180758.cms",
+      "url": "https://timesofindia.indiatimes.com/india/kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitras-fictitious-invoices/articleshow/137182315.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1421,20 +1498,9 @@
       "kind": "news"
     },
     {
-      "title": "7ft snow, failing health: Ladakh village pleads for evacuation",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/7ft-snow-failing-health-ladakh-village-pleads-for-evacuation/articleshow/137180876.cms",
-      "source": "Times of India Top Stories",
-      "date": "2026-12-30",
-      "category": "India",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Oklahoma school secretary served 38 years; community builds her home in 33 days",
-      "summary": "After 38 years as secretary at Pocola Elementary School, Onie Massey had supported generations of students. When her father's deteriorating home was condemned, police officers planned repairs but soon realized it could not be saved. Local businesses and volunteers built Massey a new home in 33 days, donating labor and materials. They preserved her father's front door and restored her old swing.",
-      "url": "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
+      "title": "Visakhapatnam woman writes 118 element symbols on eggshell in under 3 minutes",
+      "summary": "Sravanti Kurada wrote symbols for all 118 elements in the periodic table on an eggshell backwards. She finished the attempt in two minutes, 50 seconds and five milliseconds with a marker pen. India Book of Records confirmed her achievement on December 4, 2026, after her recitations of the elements. She had recited all elements forwards in 47 seconds and backwards in 44 seconds across two attempts.",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/visakhapatnams-sravanti-kurada-chose-an-eggshell-as-her-canvas-and-wrote-the-symbols-of-all-118-elements-of-the-periodic-table-in-reverse-order-in-under-three-minutes-earning-an-india-book-of-records-title/articleshow/137164862.cms",
       "source": "Times of India Top Stories",
       "date": "2026-12-30",
       "category": "India",
@@ -1520,6 +1586,17 @@
       "kind": "news"
     },
     {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Trump signs ban on prediction market gambling involving war and death",
       "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
@@ -1597,9 +1674,9 @@
       "kind": "news"
     },
     {
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
       "source": "Wired",
       "date": "2026-12-30",
       "category": "Technology",
@@ -1608,9 +1685,9 @@
       "kind": "news"
     },
     {
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
       "source": "Wired",
       "date": "2026-12-30",
       "category": "Technology",
@@ -1696,9 +1773,9 @@
       "kind": "news"
     },
     {
-      "title": "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
-      "summary": "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3pPT21nOGp5Ni1rLXp5SWE0WWwyQzhtU1FPcUxnSmg1OVNhUHR6XzI2eG9RcHUxSUNJVTdrckFsaHRmZ2lCekd6aW5NRDhZelBaZHlRS3BpVm1ZSnBEc1BDNmY0N3hXX3lVelc2NXlUZkJCS3FtV0tPZ201cWZoS0RodmRzclcxVlB1Qko0SXZvM0pyNTljRjR3?oc=5",
+      "title": "Ukraine war: New Year ceasefire begins - DW.com",
+      "summary": "Ukraine war: New Year ceasefire begins DW.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yRHlIUzZLaVZ1TVA5QlBLaUcweGs2Y3NiME1RVElRcGFRLS14Njh0a21uZDRNbVV6clNpVGVERFc1TjdfN19kRktRTnNJbkI4dlBPM0RpSzFEXzlmQmtINDhzd3M0WlVkb21WSXB2Y2ZCY2M5X2x4Q1Z6ZmRnQQ?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-30",
       "category": "Russia & Ukraine",
@@ -1718,8 +1795,8 @@
       "kind": "news"
     },
     {
-      "title": "Ukraine war latest: Moscow and Kyiv trade strikes hours before New Year’s ceasefire - The Independent",
-      "summary": "Ukraine war latest: Moscow and Kyiv trade strikes hours before New Year’s ceasefire The Independent",
+      "title": "Ukraine-Russia war latest: Zelensky takes swipe at Trump for saying Putin ‘wants to end war’ - The Independent",
+      "summary": "Ukraine-Russia war latest: Zelensky takes swipe at Trump for saying Putin ‘wants to end war’ The Independent",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTFoY21RV29HbzBaZENNRWVmd1NPdDJFbVRnMWNWM2F4dE5Uc0R0OGNHcmVBVWk3RnNmNm9IWFJlUDlSTWkyWjh4enZEc2xXWkhXNzh4WkRoSDNJMUlMZWR6WHdpSWh1bF9HQWpZd25ONWI5eDcyWUN4TXdpZmdmclpkOW54cVBWTjZIQndia2EzS3A0WmtuU2c4UmtFU1ZuZU9LYU4zRW5VSk5MVGJCZldFeUdmcDNEblJSNDNLQXZTYU9xN0FxRA?oc=5",
       "source": "Google News · Russia & Ukraine",
       "date": "2026-12-30",
@@ -1773,17 +1850,6 @@
       "kind": "news"
     },
     {
-      "title": "AI is taking away entry-level jobs, South Korea will pay firms Rs 36 lakh to hire them - India Today",
-      "summary": "AI is taking away entry-level jobs, South Korea will pay firms Rs 36 lakh to hire them India Today",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObndPNERlQWF6dDZKWmdOWHlqSWZlU0RyRGoxVGo1VUhFZ2FnV19CYmRKS01YVjJZd0tDWlMwYXYzbkJmQ1oxTDBWUmdTellKRzd2T2pPRV9ic1g5NFRhc0p6Rl9SNF9QeTUwbHRfNFl5YjZMaU9laWUyOGJUYTFSaVZqX2ptS01hMHVab1drUmpYb1R2T0F5dnRUY1haUWc5cGxPRlRxQVZKTk1jbmN0TzJzcDk2NEY5QXVpMVRsemJNR2NIM3VndG00ZDRXNWk3bUpMVWkxR3TSAd4BQVVfeXFMUFcyZkJBZV9qeEdzQllUeHNLUEJxc2RzT3NxVU1tQzZncWZqZll3V0h5QUNiUk4zOC1WY2NacElESTJMd0tSNGEyNWdMenlaTm1jYlBCS1ZPSEtoUkpfUWpOb19ibjktTGNBZEctQVphSmZTekM4czI3SC1oWVpJQ3I3Y3prdlJNZVlrRmNyMjRLS09iMnRJNFR3Sy1zMGZzQmd5OTJTWExQX2RiQ2J6OG9EODlZcmlKSWJzajIxOWlOSE5vMnd2ZFV3TTR1c09pcUllbmkzNDJBNUhTc2xn?oc=5",
-      "source": "Google News · South Korea",
-      "date": "2026-12-30",
-      "category": "South Korea",
-      "subcategory": "South Korea",
-      "region": "Asia",
-      "kind": "news"
-    },
-    {
       "title": "Travelling to South Korea? These 3 credit cards can save you from submitting ITR for visa from January 4 - Livemint",
       "summary": "Travelling to South Korea? These 3 credit cards can save you from submitting ITR for visa from January 4 Livemint",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTEp4ZWkwRVhtZTdwZ21scnlnQXBmeDJlSEVpVXFFWUw4WHJZdFN2ZE4tNERZRV96Z2g2NGZBNllUbm9HbUFRRUlnV2wzYlI4dHdfV3JkRXFOMW01Ql9KcmZPdDdaTDdOb24tQlRLTW5XblYtcXJFdmZteU4xLWh1S2xmTHhRb254UGJGam0tb0dnVWFWaUVYenNvdFdEdElUX1U0cl9jWHRCNFUxRXV5Y1NaNDBXbnNDZ1pzZjRpMzNWZEFaNkNsTFNodTl2bVE5MlJNSk9pVEJ2LWNnOFoyNVpFY2w3MzVCd1IzSmtjSldGbV8xS1pSdkhfVm9EQnFp0gGGAkFVX3lxTE1UVlpoRjZocFlycEFyRUtPRzlTUGhxVE84blgyUjVTY0ZvanlIT1hzVFZ4bzVYYlFLS0pUei02enhlRnI1TlMtM0liZ1dKZlJVOWt3cUJBa0M2UmJESlFRWWU5MGt0amxpT0JodTNUQmIwUW1ZR2x5VEc1WW91eTM1SXlKVEQ4XzVEaEdINmdRb0V5R1Vwd2JUMjJiaFRNeGVvYWxDby15LVVOdWgwSGZPeXNiaXhoSlZlWk1VTENOSnNYb3hSX0tvX2lJZWt5WmVHTEtnMERRWVZYZy1QYXhUUU9oWGdCd3laczR4clpJSm5qUVczMUtibGMweGdNeW1QbkZESVE?oc=5",
@@ -1795,9 +1861,9 @@
       "kind": "news"
     },
     {
-      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters",
-      "summary": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
+      "title": "Abdelatty calls for Korean industrial zone in Suez Canal area in talks with Seoul - Daily News Egypt",
+      "summary": "Abdelatty calls for Korean industrial zone in Suez Canal area in talks with Seoul Daily News Egypt",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkxLZ0NMSDAtdXhXZDFJdVMwMk1MWF9ySkE5UUR3WGxFcjJDbHB5WGZmQ21RRmgwWDE0RE9hSkJFUHpid290VFc2WXBxYl9zbUZhR29wbVZRODc1OVk5RVVQX1kyMEd4UVc0SlI4Rm44cmxINXNURWFCWndoOE85MFNBUW1pT2lXWU1NUTVMM2VTX19VZVRpZ2VRZzc5NjFQek9iNm5JVmJLbUM4YU9Nd1IyWE1zWTMzTG8wVQ?oc=5",
       "source": "Google News · South Korea",
       "date": "2026-12-30",
       "category": "South Korea",
@@ -1828,9 +1894,9 @@
       "kind": "news"
     },
     {
-      "title": "Dharma, Operation Sindoor, Naxalism-free India: Inside NCERT’s new Class 10 book - The Indian Express",
-      "summary": "Dharma, Operation Sindoor, Naxalism-free India: Inside NCERT’s new Class 10 book The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFFsUTNWb2RiaXItSnBCcWZSN0FaMjBXZ3NEMGRwNDlrbzlIR1BmY21QVk8zNEJJOEZPcHpUSTFJQV9VcEV0Z1FBMV9nT0YxdzZlUVRVb1pDUjVua2hEYUltWDBUTWFNRVE3V29ZRGpKQW1YeGlwRHNFQmFvQ2t4R1NzU3k4NENxaHlzUEswYlRqM21IRlNiSnJ1QlrSAaMBQVVfeXFMTjA5SEF5c0ZuN1g2djBiMnlKa1o5S0ZtMFo0SW9uWGN4MVJMbzJlSW1ldVhEWTJ6bGRkSnctUWhFNFVCTXE4dnptRDNTazFsUzBYd2liY2tzYUJTNnU3QzJFdC1aTzc0Z0daVW5ZRFlWbjVqbUM3dzlNcXJzNzZleWxXNTMxeVZVZEk1aG45NFk4NVR5bGFpUW91alZlVUg4Z0dWWQ?oc=5",
+      "title": "Closure of Neutrino Observatory project: What India has lost, as China races ahead - The Indian Express",
+      "summary": "Closure of Neutrino Observatory project: What India has lost, as China races ahead The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDdtXzdBUnFlODVCY3N5STdpMFZlVVVzMjlxYVYwTk9LMGFOaGtKZjdqYm9QcEM4aHlzUGExZFlnel9WSWZySVMteHJyQnJTWTR1MEF0a1FCcm5yZFgtamJwN2hrWDV0RDN2U0szYTd3cGZIZHV4cXFTcXU4T3hOMzJEOTV5OEs5YjF3NHh1b1lrT00wZlJGNzJjWFZpM1NkZDBWZVQ1OU84R2NWcUhFWWoya0NjREVlNDM3TndYbTNpa0x2cERuWTVuc2VvUzBr0gHXAUFVX3lxTE5OWTRiZkViSmdlUEdkU0FBOTNCQ1lmd0xFSVZxLXNpT3R6U3pQYXNjTG5KQzNrdkRPOXpWNjY0Z2NTMlRXYm9jUmNXVGF1U3M1UmVhWDBaR0ZYT0JTeHNuUUJ0aG05a1ZPYXNybFl5eTJsVkU4WFJuOGxhRjJvVHp5UWhiREd3Z1B0Qi1mNTVEeWRiNUhrMnY5eU5NV2hCcDhnS3A4SFdwYnNDSG5LZXlzWG1YM1Rud3hERTF4aDV5NmJaOWpYUGNiaHB1bHZPLUZHV3o2OFlR?oc=5",
       "source": "Google News · India",
       "date": "2026-12-30",
       "category": "India",
@@ -1850,6 +1916,17 @@
       "kind": "news"
     },
     {
+      "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T - The Times of India",
+      "summary": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaXI5OG96MlpyTzkydUtRSFNlLUlTVE5nVXNJNjM3aFlWZHRLQjBEVm5oT3pvZkxUbWJGWC10d1JHMW5kYUgxNHlsSzE3RHIyMmlNOTZYTnZnMHpjQ2lSaFZkV09MY0JoYmxjM1hKYlFRc1U0OWdCN3A0LXl0QXNLMFlwU3JUSlJBS1FNMHR5aDA5NFVTYnpzeGE3bl9MYUhVZ25nTE5mTWVLbmxRcHhOZUxKSzVOOUZ2YlJTNEpqNXUtN3ZLUzBHTVh3ZDlFcEpVQndJcFZZQ0tPTmp4YlVaaktIYUZGcU82Vzl0Tk1LSjlOTFJObC1yTlZSRC14eWplZDNWRGI3dlhiVWxTa2dfYnpUTG5sSlZkMzJ6Q2M5YWF5WGFnYzhKUWtMZ2hhX25ncW43cmplZnVwZ2N1UXpqdHlJTjfSAcoCQVVfeXFMTWo1LWs3OWpsZlR2LXJzQ0wxUW42bWNfTjlPTnJFT2E0VWx0OS1pQUk1NW01MVBVOGYteUZMdzVPcFpieFRhMHVHQnRob2E4OWc3S3NRS2t3X1U5Wk9LRkd2UEVzZG5DWGR0ZXNLOVdzTnhjSjl2dnhVZ0EtZU9sRzZRMW1HV2o0VFZ0Q3ZPSzBFNGdEUUs1YzUxUnNUSDVVZXdXdUowZU84bXFpbWJlUTBISzNNek4xSXJCZ1ZqTnNBWVJsZHhMdkdIbk53b3VSLU5WVmZIdzFFdUNQMjFyeEtZT0dMaGJGTjZ2TDNYT3FzZXdTQkx5NU5XOThzMzRPU05HdFhpeFBMbURhMGpJM0lab2g0QzM3Zmp2VDNtNk9talZRQWJPcjJsQlRCQmFHY3NQMW5KVXZEdC1zRXhfVnhET1dBZ1k3U0xB?oc=5",
+      "source": "Google News · India",
+      "date": "2026-12-30",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Kharge doubles down as his remarks on Hinduism spark row, draw sharp responses from govt, BJP | India News - Hindustan Times",
       "summary": "Kharge doubles down as his remarks on Hinduism spark row, draw sharp responses from govt, BJP | India News Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRUIzaUtFMnpfN3IwX1JuODR4VDlFN2liQ3ZCZ1BrWW43TGNWRFBObTZhM0tCWnFiSm04YnNkaEhSNVd3OFduY1ZuVVY3UDBkV2VIaFhJbDVOaHpCbFhmTkdJeXItYkx5VWJFVFE4VGN2OGVQbDF2UW1tdFU4VUhjMWcyM2VBRmdmNlZScGJiQm5UYUw4RnlrOHBTNGdndm9hVUVJdFlIR0pMS2phUnRzUnkyelBEYmxrM0xVUVFYWHpkMkgyNmZxQ2lXcUNJZnVUY1pfY2M1Q3l1S05mSDRpV2JIbDltblFsUXpiX2FIV2ZTQS1jcDZJdERvajY2ZXdRV0pUaEtzc2J0ZFnSAZACQVVfeXFMT0wtRllueFEyc3RGd2k4aE4xOU1TUkFFYkJySFA1bnZmOFhRVmRQUFBvNEJCcTl6cEVsVmxUSnFLcGNBbDZFbmRRNVM1emN2WjVhblY1b1NMeWNkdmJjUzdEWmlKV0M2Zi05ZGtIWHcySlNPZEZqbXJERUtBbHRBOEtVZnp0ODRJRlFNQmtJTnlVYjIwbklDWnM0dXkzdTVrT3kxa0tnQlY4Y1Y5N1VEZFB6NDBWQVFiTmdrVUNBZjc0dm1RQU0xNWRneE1ndVg2SDJObGxtVElFOXBVdUFpUWNZaVR4NjFvM05OVzlmM3UzcWlGUFl0MHV4YVdvNDQycnZjMHF3bGwyYWVpVjFyTkw?oc=5",
@@ -1861,9 +1938,9 @@
       "kind": "news"
     },
     {
-      "title": "WTC Final Scenarios: What are India's chances after rain washes out Australia vs New Zealand 3rd Test? - The Times of India",
-      "summary": "WTC Final Scenarios: What are India's chances after rain washes out Australia vs New Zealand 3rd Test? The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQa1Y2SVhiNUtFVnR6b1ZzX20wOXN4R0FiaXFMVTZzdnBoQ2pMSjBHak15ZUM5UC00dFVLdkgzaTRhSTZkT3FoNjF5SVltempvRG5ESkEydnFIV2hNbUdJMkY1RjRpR1pKSkllVUVHUml1VC1KQWJzSWN3NkNmdmZCbVowY0tsZi1XN1hkVHdrTXlNVGtSRkhhN0EzWkdYOWlpSmhQQnNmWUc2TURNZlNCZlJkY3k5VkJTQy13WkI5TlFKcGpXVVlPVmUtRTRHVDVYRDBicmVSbTNKaWJCRGRlb3U3SnVpUE5XeHlEVG9qb2FmeGxjZlVXN21IRXlCWm54elhLbnZacDM2Mm1oMmfSAZMCQVVfeXFMT3VRNmVtakNsNG54S1h0MEs3Z3J1YV9zUHl4Wi13MEJmVTJPUjFIeVBLcnZPZnVTWlhwRTlDSk5SRk56N051ajVVbnNub1NrNTF4ZWhnaHRMQ2FLdWEtU3NIUC1Pcm5oMmRtRGh3Qjh3S2daQ01lTFFHQ3pmZ3ZwU3c1V0JxOHRwbGhhb00yV1dLWDNaMXg2RjBSUlVEdEVmY1hvVXc1SDhxYzZJQk10TW1vNFcwMXlndElJcHRjZXFXdmk0cFB1dWZxbmdZSGhaUFRvX2J6UGVFUnpUMXIyd0t0VThBT0N0NmxvM25Cc1pqM1VReEJHRE5aa1VMUXFyWVhrM0dPbXI2cldpRXFuRkRoX2c?oc=5",
+      "title": "JNU engineering student from Andhra found murdered inside hostel room - India Today",
+      "summary": "JNU engineering student from Andhra found murdered inside hostel room India Today",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeWE0bE0xa3FUa3ZYWkFhaFoxU2xLSUQ2LU02MHJBcUJnR3NfZFJpTFFnNnNOS19SWHlEOWZ1NFdrQ2tDZk5yWVJEZ0ZrMFd1WHpZTC02UVN3Z1p5Y2dGS25LWE5PeVRIWVlJVURhUHpuQzFTVnRZQmpWWERXWE43X0pqU25RRURVaWhLV2VFMEpiN0JPVjJpdHJBV0UxdFFJZDBuVGhaclM2SjNYY3AtMDBYSlFpWVl6SENFNUZ3UEF0dUM5WEtSZlVETHlfRVF6STVRdjZLdzRyTlVIMHRIcnRKRjFWYlB2dld1VGxEaldWMEVhTlpfYVV30gH_AUFVX3lxTE9vRkp1ZlNxajcxR1h2cWxOVTVUVDBQZXEza3pDTFV3X2Q3VEVvZzRYdDJNU2ozZkRxN1FlX0dSUVhvQmEzOElJczhLTmlIV0ZTZjhUZHBabVBTZ0M0ZjZlTFJRUEJpWTNoX24tWkFnNmg1N3VFdlotMjRmUG16TWxlaFp6TG9HTEZzNXRlRFl3bngyWk1wWDI4M0tIOEZrbVpJQUl6SFdnY2VDSjlDbFhpZlN0VVZfQUtpWG9kaW9uU1RpUTdjdFMtWndYeHI2cDVJeHZWenVlUE0zSVdjencxLTZXc0prZDlCTXZZZmNGUUEwY3RpUTQ2bmFkb2RnMA?oc=5",
       "source": "Google News · India",
       "date": "2026-12-30",
       "category": "India",
@@ -1883,9 +1960,9 @@
       "kind": "news"
     },
     {
-      "title": "Akhilesh Yadav drops New Year hint amid wait for seat-sharing deal with Congress - India Today",
-      "summary": "Akhilesh Yadav drops New Year hint amid wait for seat-sharing deal with Congress India Today",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdjZOYkhiLTdodjBxdEJ0WGtndi1tazY2UmFIQjRJUzRsb21QUXZsYXB0QmlTbktOWDhWcG5XamZhal9RR2d3SnZVVTF4OWl3RGtQbGpuYTNQSzViWVBLelctcHd1UnJpSE04eV9taWEyNkFCWm5uX0NqNEJNTldiTlp6dS1yd3ZKQmV4SlBPQVhLbVRkWng2TUdVYTg1VlJYbEhfbko3WXZRN0lId1Z2Z1JWM0dnNXVsYnJzZXRjZGRJU1FlZVNDNlFhNTRtbWZUVHJSOWlR?oc=5",
+      "title": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources - NDTV",
+      "summary": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources NDTV",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzVBTmwyMDVjRVc3QzI1X3ZTREpNYTlrV3lZcVhJRWh0Wno2X2NWeVd0aWN3VFA4aXpOaTNVeFpoZzdrQlFCRHl1a0VJaHJpUzlKTnFWS1NGZ0MzYVBtdTNHZTdPTWJTZkJWaW9HWkt3OXRGT1hXLS1NU3ZPdkVVMl9IRkw4VDhxam1ENGhCelNwSEwwU0RvdXBHeEtMSmUxX05ZaUs4aFNDSDV2dGJpUXRLVVR1dl9GeFRsbUFR0gHGAUFVX3lxTE1LVEt3NGdfOGhxVkNaOUVlcm1UNS1icUpuSENabEU1V1FyeFBmeWlNSFhBc0pHODV1N3BsaGVsVUc5UGZXN3ZOalMzSlJnS0lzV2xGOTdvZ1hxYVZKdG11d2NhWnlCbDJhUkxaOUhjSHplZHljT1FZZzFxTzdoYlBmSEZhMWJwVnF4eldpNnlQa1VacWZ4ZUJYWFFDemlUV3kxUWFhRzFEelpEWGpMdmlwYW0tUFNHbUNLd3ZiNERoenFNVjBTZw?oc=5",
       "source": "Google News · India",
       "date": "2026-12-30",
       "category": "India",
@@ -1905,31 +1982,9 @@
       "kind": "news"
     },
     {
-      "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore - NDTV",
-      "summary": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
-      "source": "Google News · India",
-      "date": "2026-12-30",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal - Reuters",
       "summary": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5",
-      "source": "Google News · India",
-      "date": "2026-12-30",
-      "category": "India",
-      "subcategory": "India",
-      "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank - WSJ",
-      "summary": "Sumitomo Mitsui to Take Control of India’s Yes Bank WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5",
       "source": "Google News · India",
       "date": "2026-12-30",
       "category": "India",
@@ -1945,6 +2000,28 @@
       "date": "2026-12-30",
       "category": "Gaming",
       "subcategory": "Gaming",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "The Biggest Celebrity Engagements of 2026",
+      "summary": "The latest couple to share their engagement news in 2026? Model Amelia Gray and her boyfriend, Nicolai Marciano.",
+      "url": "https://www.vogue.com/article/celebrity-engagements-2026",
+      "source": "Vogue",
+      "date": "2026-12-30",
+      "category": "Fashion",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "This Traditional Japanese Way of Eating Might Be a Longevity Hack",
+      "summary": "Ichijū-sansai, the traditional Japanese approach to balanced eating, emphasizes seasonal ingredients, nutritional variety, and habits associated with longevity.",
+      "url": "https://www.vogue.com/article/ichiju-sansai-japanese-diet-longevity",
+      "source": "Vogue",
+      "date": "2026-12-30",
+      "category": "Fashion",
+      "subcategory": "",
       "region": "Global",
       "kind": "news"
     },
@@ -2051,28 +2128,6 @@
       "title": "What I Lost at Fat Camp",
       "summary": "“Whenever fat camp comes up, my dad insists there was no other choice. He’ll tell you he saved me from the bullies and mean girls. His approach was blunt (I mean, Jesus, he could’ve just sent me to a sports camp), but it worked. I finally saw my body the way everyone else did. Or, at least, the way he did.”",
       "url": "https://www.vogue.com/article/what-i-lost-at-fat-camp",
-      "source": "Vogue",
-      "date": "2026-12-30",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Why Soba Noodles Are a Japanese New Year’s Eve Tradition",
-      "summary": "Chef Hirohisa Hayashi of New York’s Soba Ulala shares the history and symbolism of toshikoshi soba and his tips for enjoying it at home.",
-      "url": "https://www.vogue.com/article/toshikoshi-soba-noodles-new-years-eve",
-      "source": "Vogue",
-      "date": "2026-12-30",
-      "category": "Fashion",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The New Year’s Kiss Tradition, Explained",
-      "summary": "Unpack the history of the New Year’s Eve kiss tradition and learn from a relationship expert about how to make the most of your night full of fireworks.",
-      "url": "https://www.vogue.com/article/new-years-kiss-tradition",
       "source": "Vogue",
       "date": "2026-12-30",
       "category": "Fashion",
@@ -2224,6 +2279,72 @@
       "kind": "news"
     },
     {
+      "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
+      "summary": "Charge and play on the Nintendo Switch 2 or Steam Deck at the same time.",
+      "url": "https://www.ign.com/articles/baseus-20000mah-45w-power-bank-deal-december-2026",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Save 43% Off This Massive 49\" Samsung OLED G9 144Hz DQHD Gaming Monitor From Amazon",
+      "summary": "Equivalent to having two 27\" QHD monitors placed side by side (with no bezel).",
+      "url": "https://www.ign.com/articles/samsung-oled-g9-gaming-monitor-deal-december-2026",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+      "summary": "Get two years for 70% off.",
+      "url": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
+      "summary": "Time to start compiling your video game vinyl LP collection.",
+      "url": "https://www.ign.com/articles/sonos-pro-ject-t1-evo-phono-turntable-deal-december-2026",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Soundtrack Your New Year With Three Months of Amazon Music Unlimited Completely Free",
+      "summary": "Stream over 100 million songs ad-free and enjoy a free audiobook every month.",
+      "url": "https://www.ign.com/articles/amazon-music-unlimited-deal-december-2026",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "MCU X-Men Movie Will Reportedly Feature Beast and Gambit, But Don't Expect Channing Tatum to Return",
+      "summary": "Marvel Studios' X-Men film will reportedly feature Beast and Gambit, but they will be played by all-new actors.",
+      "url": "https://www.ign.com/articles/mcu-x-men-movie-will-reportedly-feature-beast-and-gambit-but-dont-expect-channing-tatum-to-return",
+      "source": "IGN",
+      "date": "2026-12-30",
+      "category": "Gaming",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Dexter: Resurrection Season 2 Finale Leaks Online, Producer Responds",
       "summary": "The Season 2 finale of Dexter: Resurrection has leaked online, prompting a response from one of the show's producers.",
       "url": "https://www.ign.com/articles/dexter-resurrection-season-2-finale-leaks-online-producer-responds",
@@ -2290,65 +2411,10 @@
       "kind": "news"
     },
     {
-      "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
-      "summary": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
-      "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
-      "source": "IGN",
-      "date": "2026-12-30",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Today’s Top Deals: SCUF Envision Pro v2 Controller, Samsung 27\" 5K Dual Mode Gaming Monitor, and 50% Off Hardcover Books",
-      "summary": "Take advantage of these year-end savings before they’re gone.",
-      "url": "https://www.ign.com/articles/best-deals-for-december-30-2026",
-      "source": "IGN",
-      "date": "2026-12-30",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
-      "summary": "Resident Evil has been the king of horror gaming, console generation after console generation, by always staying ahead of what gamers would crave from horror.",
-      "url": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve",
-      "source": "IGN",
-      "date": "2026-12-30",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Streamer Stableronaldo Is Subjecting Himself to 72 Hours of White Room Torture",
-      "summary": "Streamer Stableronaldo is subjecting himself to psychological torture for entertainment purposes. He placed himself inside a fully white room, with a white bed, walls, and carpet, and locked it down, with the aim of lasting for 72 hours.",
-      "url": "https://www.ign.com/articles/stableronaldo-72-hours-white-room-torture",
-      "source": "IGN",
-      "date": "2026-12-30",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
-      "summary": "If you've jumped into Hogwarts Legacy following the release of the Harry Potter and the Philosopher's Stone series on HBO or you're just playing on your holiday break, our interactive maps and guide are here to help (yes, maps - we have ones for Hogwarts, Hogsmeade, and The Highlands ). Regardless of whether you're aiming for 100% completion or simply to experience life as a Hogwarts student, our comprehensive interactive map covers collectibles like Demiguise Statues and Field Guide pages, quests, dungeon and Floo Flame locations, and much more - and we have written guides if you need more details . Here are the most important things you nee",
-      "url": "https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool",
-      "source": "IGN",
-      "date": "2026-12-30",
-      "category": "Gaming",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "The Biggest TV Shows Coming to Every Streaming Service in 2027",
-      "summary": "The biggest TV shows coming to every streaming service in 2027: We run down every show and service you need to keep an eye on!",
-      "url": "https://www.ign.com/articles/the-biggest-tv-shows-coming-to-every-streaming-service-in-2027",
-      "source": "IGN",
+      "title": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Since its November release, Grand Theft Auto 6 has taken over my television screen, though my Switch has still received a lot of attention due to a quirky little game I started around the same time. I was late to the party with Tomodachi Life: Living the Dream, which came out in April, but as I fiddled around on my island, I found that I was playing this game and GTA 6 with a very similar mindset. A common experience with early GTA 6 players is taking in the locale of Key Lento in the game’s first story chapt",
+      "url": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
+      "source": "GameSpot",
       "date": "2026-12-30",
       "category": "Gaming",
       "subcategory": "",
@@ -2400,6 +2466,28 @@
       "kind": "news"
     },
     {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "date": "2026-12-30",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "date": "2026-12-30",
+      "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
       "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
@@ -2417,6 +2505,17 @@
       "source": "Ars Technica",
       "date": "2026-12-30",
       "category": "Technology",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "source": "NASA News",
+      "date": "2026-12-30",
+      "category": "Space",
       "subcategory": "",
       "region": "Global",
       "kind": "news"
@@ -2620,9 +2719,31 @@
       "kind": "news"
     },
     {
+      "title": "Stocks drop as AI uncertainty mounts - Reuters",
+      "summary": "Stocks drop as AI uncertainty mounts Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-30",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
       "title": "Stock market in 2026: How NIFTY50, SENSEX and NIFTY Bank fared so far; check top gainers and losers - Upstox",
       "summary": "Stock market in 2026: How NIFTY50, SENSEX and NIFTY Bank fared so far; check top gainers and losers Upstox",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbE1yYjBYc3BGbmFvNjBuZVY5YU9KTWV1VEhtbnoyQXJScUxUcUtjWlBPMGlKNEdUblBKTmNvbUtTVHE2enZuX3hkR2FNUUxSbjR2d2llclFmaTVnYnFVUzFGSFNmRTlDN0hwOWxMSWZOcjlCdWtFb1JpbEthN1cyM0xic2xZY29jSTJtZ2VBb01rUlpRQkhpX0ZRcjBVVFZDcDZFcTNnbFVNSHhQbWJCOEJnNWdscXpIVzR1SjlDM1psdTFZWVUzYlNyTVhBcGs5SXUzREdSeWpkMG9tLXJNT3AyblJkN2lfT0dmYw?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-30",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain - Nasdaq",
+      "summary": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2ZPWGJydHVoMlZEbWFrSm5YWU5wU2x6bzhWWWR0OWViZDRxUWRCMWNuWEY1MXZwakNXb0k3b05Tb2ppczNfcWVKWVMtOU80UERNbVZzUU42eC1oTTlwNFhBU3lnZ3l5VzIteS1uLWlXU3hFS0Z0cmhtRmRKbFY2aTJxZXNhenEwZEtmNWlzYjJCWDFYaWlYWF9QdjVaUQ?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-12-30",
       "category": "Stocks",
@@ -2686,39 +2807,6 @@
       "kind": "news"
     },
     {
-      "title": "Top gainers & losers on Dec 30: BSE lost 6.3%, Shriram Fin down 4%, Tata Con down 3.5%, Power Grid up 2.6% – check movers - Upstox",
-      "summary": "Top gainers & losers on Dec 30: BSE lost 6.3%, Shriram Fin down 4%, Tata Con down 3.5%, Power Grid up 2.6% – check movers Upstox",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdlNzUDZjSnN6WDRoeEQtZXM5SEtvbnRvQU1tM210STgtZWJ1OVFwSWE2UDlhLXVYSElxTVVabDZ1aVA3WW0zdTAyR1NmYU9NejFXWVB5MEhGak9oRXRxTV9xenM3ZGRuckNHMVRqaVJmQ2tjYVRnRUVqMmFucndtdFM4NmdSZlY4dmZjaGpHelEzcjhDMHNHSnpaa3pIaE9hek1KY0hUV3RsYjRGejB2c0J5Z0dmbmNJb2RRZ01PN0dpUlVaQkc2SHZHZV9ienlfTU15OHVrcGJWYzZtazFxM1MtaVB2WmFMelBNOXRMRDg3YmpIb1lVUWJjYUNEc284S3c?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Honasa Consumer to acquire additional stake in Couch Commerce for ₹85 crore; shares jump 2% - Upstox",
-      "summary": "Honasa Consumer to acquire additional stake in Couch Commerce for ₹85 crore; shares jump 2% Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORmlDempJdWpESlUwTmNuNzI3WHdUZldBTGhOdjN2ZEZCRHl3X1RyZ056blNYU3R6NXRWMk9ZaEpIak1uc2VBZWJNWjBQTDJuWmEyejBaT3dNdzJ1TDQwT2stMFFVcGo5dzJpYzZmZFkyQ29uS1N0T04yTjhIVzdyUkw5SU9TU0dXd0dUOFJzVGsxMmRWTE9jd05JeEZlcU1VcS1jZmFhdlVOcG15VDZEaDdkWmRjcWZBN2NxaDJVaWdvelU3dkFwa0x1aHlVOElfd3FDd25HNW5NZlJ6WnlzYw?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Patanjali Foods shares crash 26% to hit lower circuit; here’s what investors need to know - Upstox",
-      "summary": "Patanjali Foods shares crash 26% to hit lower circuit; here’s what investors need to know Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM00tdHhub2prekYxVG0zLXNVTm8wSkVWQmppZkpyY3BlTVRvaDZqWmYzdnZLTGJjNk1DT09PZk1PRHFOSnVfeWxyOFV4Z3U1a3E0djNuRzh5Y0VNQUEzXzdxZ1FMQzhUNDQyemd1QnVnSjU1LWFZNm9mWjk4a2hLTElGb2Z0ZG5mYzZ3MEJsSFU3VUNhb3ZDbXVvNVI2NHJiMmxpZTVUMVkwQ05fZHFLYmJrcHpfZTB2c1VtNXFseGlsMUpwbFV5aFBWbUo4RWo1RFFKcXI3UlVGVmcyWEdN?oc=5",
-      "source": "Google News · Stock Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Cupid shares crash 28% to their lowest level in 3 months on December 30 – what’s behind the fall? - Upstox",
       "summary": "Cupid shares crash 28% to their lowest level in 3 months on December 30 – what’s behind the fall? Upstox",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkswUnN5aExCY3VPOVhqX3NIaDNyaE1NVFlGaTJMVXlxTzFMZjJPMWw1SlNGb3lib2MydWF4eVdyNmk2ZndzOEhtSURrSFFaVFlDR3IwU2JjYW8wR0VYQkNBVTdkQXF4Mktub25HVXlUTThpNkV5bkpMZ3VfVm5CZ1FucUowb3RaTzBTc3JjN0pJUldyNURGSnZUUklqdXA5UmxoWUR6NmdCVUExaTFZME01UVYzSzlQekxiQk1vN1JYNjlTdDhpOFQxVERVbE16ZFkwRFRVc216ZEpTcU5oMXFFaWxvT00?oc=5",
@@ -2733,6 +2821,17 @@
       "title": "NIFTY Smallcap 250 gains over 5% in 2026, outperforms NIFTY50; 19 stocks surge over 100%, while 141 decline - Upstox",
       "summary": "NIFTY Smallcap 250 gains over 5% in 2026, outperforms NIFTY50; 19 stocks surge over 100%, while 141 decline Upstox",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOFplUDlNUlhxLWNyUnlwNHFsVmJhY0FPWHMyYjNBM1VQSFhmVFp4RVY2ZW5JQTBOY29KczJNVmNoRFlBekhhOG16M0tFU2lPVW0zTDBrYUt1SkhsZlJKTmdBdmk5czl2Ql9vNmNKOUU1ejE4Y1MyZXJ0Y0VmUzBkN01fdE9QX1p1aUZsUU9WYjZjSU11ZW9GVHJQQnhUY3ZpWkdVS1hYczJvUG5iaTMyQ0pQdTBDTXpVNGhRR2xSLXczRjRrUEVrSk05QTY2X041NmxKcS04TS1TTmJDcWNfbkVOalBYX0FJWEdHN1E0Tjh4dUxE?oc=5",
+      "source": "Google News · Stock Markets",
+      "date": "2026-12-30",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "Global",
+      "kind": "news"
+    },
+    {
+      "title": "New F&O stocks: Groww hits new high, Wochkardt gains 3%; Cupid tanks 10% - Business Standard",
+      "summary": "New F&O stocks: Groww hits new high, Wochkardt gains 3%; Cupid tanks 10% Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUHhwVWhmWDNoVjdXM2FFaDllRG90NVNqVFU0NGMzSmd1SEx0bTJzMlM4U1Z4d2hhMDZ6WF9pUUdmVjVmWGstMFkwTmg4Y256S3VzMHh5MFBFOHMzOWtYbTRYd3VFMVA0aVdSUnRicXZIZ3JqMXdyUnFLdy1sNk00NklNLWdzTlJTNDdUYmRzWW00VGNBbEZuSFFrRS1XbmJEczdsckw4WDBwZ2hqTkthNTltOVFNVnAxVjZjbHNTNExDejZ1OVNQaFN4VXQ3dDjSAdQBQVVfeXFMT3E0ZUI3ZlBwRzRHQ0t5ZlZzU1ZHMXMwMXN1TGVRQ0tDeVBPM3RFVVNDWHhhdUp1LWZIVWpVaktFWXZXMFdaZ1FYWVVLZWJfWXhvYUlfTkF5UlJSU1V1TklqUEkteUxYMjJUTzNpSzNnN0dtRW5oWDlOaVB4dGNYTDRhcFZqOG9LR29HSnlFM2RUYm00Ulp3MWVFM3ZJc19YYzVsZlhscHRtMmxKTUlUX2ZTNDlTdWFXaVEyT2lXRDQtdFV3MHlNRFptN0h6RTBnQ1gzZ1U?oc=5",
       "source": "Google News · Stock Markets",
       "date": "2026-12-30",
       "category": "Stocks",
@@ -2796,31 +2895,9 @@
       "kind": "news"
     },
     {
-      "title": "Gold Prices Mixed Ahead Of Fed Minutes - Nasdaq",
-      "summary": "Gold Prices Mixed Ahead Of Fed Minutes Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yQVRIOHRKWkZDUUNScTBIWXotUU9KdDlNV2xHT1JRR2JWN00zcDNaZnQ3azVseFd1NzlxVTlwa1BDVk9jT1RqRXAwdnBaOHNTSmt5ZWdZSGZmNGZ5T3FYaXVjUU1VVDROQVdrcVlOYVVNRlZuRGc?oc=5",
-      "source": "Google News · Gold & Commodities",
-      "date": "2026-12-30",
-      "category": "Commodities",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve? - Livemint",
       "summary": "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve? Livemint",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ3IxbzJPM3NWZkt1QUJRWXdFUWlrY2hUam5UUHV0OUFETzZYQ0g0a2RKMHpKM2UyMGhDeWlwcHFmNkg1OS1oUnUyS3BOR2Ytd1BNV0I4NHZsbzJmYzFxNVU1SkI1NkFuZGkyMDFHNjJoNENLRTZkTjcxWDVHLWxXOEp3ZE5tZEY0MEYyNXF4eW42WUFNNE9hdzNnQ0xhdk5veVloYkhYSDJqYVNqX0k4cnVqNW92cGF1eE1pVGlYLVY0TG42SzAxREtNX1BtSVZtVjJuYXhsRC1zdlpnc0ZnLVVuRXhYX000VUN3ajU2NVlMWWk3V3hhTHBVOW5iRFdqSDhF0gGIAkFVX3lxTE1ETjBROEZERkE2TXlaLU5PTzNaMVk5eFE5d3dsQzlvS0I4WVhTNDVvcDI5cVNsbVF2Z2hXZlcyNldLcEVRMlhpWXRjMnhYZW9Bd09YaHBfTjM2dnRrcEY2Z0Fpb2pUSEZfcGFSQWY4QXEtTzM2MVJsRDE5STJ2aklCVjFlZmZ5V0x6VEh1UDJ2ZEhNQlZwYURwTk9nNjNmd0x3QzFHZldYZDdDYU9WSWxZbUplM1M4d0hDY1JDdDZNbWVaSXh0UlpTLWw4UXRPRk1qUHE3Qjh0cTEtZ0U4ckFuZlRRbGlZOC05OERJTHRzcGY3QVVPWDhzTW5lRS1ZUlBKNFJXRTdkWA?oc=5",
-      "source": "Google News · US Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "United States",
-      "kind": "news"
-    },
-    {
-      "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes - Reuters",
-      "summary": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
       "source": "Google News · US Markets",
       "date": "2026-12-30",
       "category": "Stocks",
@@ -2862,19 +2939,8 @@
       "kind": "news"
     },
     {
-      "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History. - The Motley Fool",
-      "summary": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History. The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPd01OMkFsMDVrdDVXaXJldEZZS2ktRXRqR3BXX1d1X1M0T19lMVk2NTFvODNxd09Sc19CcW9rLWg1RkVMNjh5eXpHMmFoc2hWdEFRQnhxLWFfYlZzN0doT0lsYmxmN2RZU0E1cVg4N19sWWlyMWxNVVloM1JoT1lHbU9HbEhPdmdkNHdRQ19VdkJNYjhfWVl1RTBNZ1dzSnU2d3NxQWFvLXdwZngweEhRdUh0MG81Q1YycUp2SVotMVRXMnlOcTBrOVUzSkhIeGFUdXdqaDE4WFRMYWNFS1BvUDZMT1AxdVJ3SGxvWU1nR3FKaTBabDRvekVoTjVydm5mMm1FM1RJbDVfdlRoN1FLX056YVM?oc=5",
-      "source": "Google News · US Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "United States",
-      "kind": "news"
-    },
-    {
       "title": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most - BusinessLine",
-      "summary": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most BusinessLine Stock Market Highlights: Nifty down 150 points; Brent slips below $88 CNBC TV18 Stock Market Today Highlights: Markets close in red; Sensex plunges over 600 points, Nifty below 25,080 The Times of India Sensex Today | Stock Market Highlights: Sensex ends 636 pts lower, Nifty below 25,100; metals, consumer durables lead losses; smallcaps slide 2% Moneycontrol.com Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300; PSU Bank index down 1% Business Standard Stock Market Highlights:",
+      "summary": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most BusinessLine Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea CNBC TV18 Stock Market Today Highlights: Markets close in red; Sensex plunges over 600 points, Nifty below 25,080 The Times of India Sensex Today | Stock Market Highlights: Sensex pares losses to end 340 pts lower, Nifty near 25,300; PSU banks lead losses Moneycontrol.com Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags The Economic Times Market Hi",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzRvTTdYN2pTWVRFVlZkc1hJSzluVnBRblVYLTRmM3MwMkhTZHdsa1Z1RjQzVzg3S2Y0NklUNGJUZG9iakNibHJhd01YNGt2LVQyY1YyNV81eXI1bnFxLVZFSjdNcFBfQ2ZJRDZWdk9LdVZnWE1zNEtMVjNZVHk3b2t0a2lVWk56SlBXS1IzRElTSFBJY1RHUTBnNWZOdWoxYnNuNW9ia29ERWx0RXhhV0pLWjNZb0E4ejFWd21BaWd2NVlpYXJzUTVn0gHQAUFVX3lxTE01SnBmU3VVbDhla2JyYmRiNlhKYV9oR0k2c09vN21OUzNMU1c0REFWcnlhYUJnNUtEX2tOTTJFc2FYMU52V2pkUXRGa25OYW5PeVBNNnNQaERidktYNldmWDg4OF8xMXZHeDZFVXZCN01hRjF1SmE5VGk2azE1ZXBzMU1XbWNmYXBYLWNrVkc0NGR3a3V2ZHNRazNpcjhhSTJzU01QaTh4cXdQZ1lnVmR2N3dSNkJ2ZV9WWk9ZRW9TbmJrbHl2OExwN1VSZkFtMlE?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-12-30",
@@ -2906,17 +2972,6 @@
       "kind": "news"
     },
     {
-      "title": "Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears - Rediff MoneyWiz",
-      "summary": "Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFQwOGtpTFR4NVhtYVNnaHZHTnE4Y0FTUEZTb1NVcnVEWXFDTDZCMmxPb01OM2J6YWZoV28wYWw5bWdFRTFvRGlJNnltcG5XeGdWbHYydldaaTg1ZXRkbWJXb0hqeVRtVU9EaW9jclFEZWtURkQtcW1NaFBkWGllbklrZVdkUWl4Q082Ym5iVWctaF9CbzhpaDRfMFVLZEk3eUN1bEYxclhSVjNMbWdHNVFUdFhxQnBz0gG-AUFVX3lxTE1KRE5sUk5rbjdNMFBoeG0yVF9lU3Bnak1reXNWZ081ckpTdldleEZwbFhjUkdmR3Vzb2lBMC00R2hWcGJsczRkNjFfa0UxVVlOUjBTdWp2eHppUHQ4S1FSVzlEWm5NV0drZkptR3hyY3J2UnFHbnRCWlBxYXBRTUpZN1NjVXFrQVJJbVBJZHktdXNSVnRmRmpwRVNrVXNUS2JnVVdXTzhvU3JHM3pYQV9wbHlZQjZiZEx5YkRNT0E?oc=5",
-      "source": "Google News · Indian Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "Stock Market Update 30 December 2026: Sensex Climbs Over 650 Points; Nifty 50 Trades Above 25,450 in Early Trading - Kotak Neo",
       "summary": "Stock Market Update 30 December 2026: Sensex Climbs Over 650 Points; Nifty 50 Trades Above 25,450 in Early Trading Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMTR4ZExkWkEzSWliNUhyLUQ0ZllSUkZ2Z0M0WWpEbnNndTZ0QW91eUtTZG42bHhBVFRhb0g1UWFqbk9qM0FtOWg5U3pMWm50Zzg5TEVvWHRLWFZQajVOa193MXpkbTViMEZnakR1dTFscEl3Z09GMXIwb3c3OWduUFhKdzEwMkVXTGsyN1hRREdFRF9GYTZveXU3S3ZtSkJnSmozemNhWF83VjBGRlVvUm12YWlqU2ZTQ19Kb01UR3pjemo3MzBfR01ydWZ6em9jNkJ5SG1rS3Z4V20zSnJtSUoxUl9zNFVNSUE?oc=5",
@@ -2939,17 +2994,6 @@
       "kind": "news"
     },
     {
-      "title": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday - CNBC TV18",
-      "summary": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2pBb000R0dMOUdLS2hhOEdDdkdrTFl2bW1zRFJzZFZuX2dzckxmajlEbHUyYjBoMHdOS21SQVNEQmtiQ0thWkJjZk1WZ3NaN0VtVHNPb1hFdTczajFFSUNOY1BBS21aOFhtSGJaLXJKaHBvUWRsVk5KRC1GY3p1OHc0b3haOXdfdG1lYXhjYmJZZ3R3eU40OVFSbmwtSDd6TFN2VmpZYjVUb1FtLVp6Skw5RE1YOWQ5a1JzQzg1Rmk2RlcyUUlNNUNFRVd1bHRJZDdrYkIybV81d2IxdHRNeDJBaXpBcVpORk5J0gHwAUFVX3lxTE5HbXNaVGVCbVRPMmgzOTlYOVRfOEs3a2xtcTk3S2JMZHhzcWQxS2NYSUxUcFpQS1dIWlh5dkhOMHJ4ZUcyTGoyVXA3NVlTWS03dnhabkgtTTZKUDVBaUhIN0cydHVBZGhGX3RwTENsUzZlLVZ2OXlsRkxSdWt3TWtEek1oRlNYQkdwOHlqOW8tc3ltejFaNkhuQUlDM1N2ekYwZFB5SWhnMHhBLXZURVMzYW5UWnRld2FiUDlXVGF3NkFpeDJZU05JTlRnUTBtdVhYR1JRTGVOU09sbGFPUU1iTElySFBjOGxvS0FxbWhucg?oc=5",
-      "source": "Google News · Indian Markets",
-      "date": "2026-12-30",
-      "category": "Stocks",
-      "subcategory": "",
-      "region": "India",
-      "kind": "news"
-    },
-    {
       "title": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade - Livemint",
       "summary": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade Livemint",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXJiUmEweTV1Znh2MTk3cHNmOU9xYlFmTmZqaE9zcDNwN2ZTQl9PZ0dYbWRBOURma2hSdkluanF0RFZIcFNfOVRoa1BSRG1nNTd4bG1fUnJlcV9MUmV3bkk3TG5qc3ZlOGxxV1h0dXVsQTRJUEhxUk1lVHltWE85TVpiUVNNNHJXZm9vWmRDQmtieml0TThKWVlWSXl6c2pHcHZvYlRKNl9TbTl2WnplVi1Da2ppWk9ITm13eEZtTmc5VFJvTE1aM21jUE1LUG40bVE2YWJYY3R1aEUtUDZWeS1DOUozV0FJdEstSG5DUVlxTnVUdGRJX3VLaFh0R3ozU3pNVUg3SHU3TGZBQUtv0gGUAkFVX3lxTE5QS2NfczUxQ3ljcW1NR1lDNnprakhBb19ZRTJ3T0pXUS1VdWFheUFteDJacVNEOUFjWHZQNDU0c2VJNXpPc2tJeGxyUHlVbWl0QzRVdGxiSGFiWUl3VlBsTkxmQ21KQnBuYkFlMnB3YUZpbWRyN21Ea3pVdW5zdFRBLWQ2WnpZb2FYc3lCeEFYOVFVenFSMDY3RGFmNk5jcFZYMjJBMWtPTFpkV0x0Z0FjUHd6emZMRWFfYWR5UGlDT0FqYlVSOHU1Wl94cEpJYy1oNzF2MTY2SG4xMXRCQWtZUDhadUdXajlHY1FhSWVleFZhR2t6UzZGcXFxNW5qZW9hUXBHaWcyY1RibnRRZ0hGT29JUA?oc=5",
@@ -2961,9 +3005,31 @@
       "kind": "news"
     },
     {
+      "title": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday - CNBC TV18",
+      "summary": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2pBb000R0dMOUdLS2hhOEdDdkdrTFl2bW1zRFJzZFZuX2dzckxmajlEbHUyYjBoMHdOS21SQVNEQmtiQ0thWkJjZk1WZ3NaN0VtVHNPb1hFdTczajFFSUNOY1BBS21aOFhtSGJaLXJKaHBvUWRsVk5KRC1GY3p1OHc0b3haOXdfdG1lYXhjYmJZZ3R3eU40OVFSbmwtSDd6TFN2VmpZYjVUb1FtLVp6Skw5RE1YOWQ5a1JzQzg1Rmk2RlcyUUlNNUNFRVd1bHRJZDdrYkIybV81d2IxdHRNeDJBaXpBcVpORk5J?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-12-30",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
       "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine",
       "summary": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive BusinessLine",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkx5TWt6QUk2cFdEaFd0NDBUNDhodHpGYUtTTktfanByNFlOMDR6aXgyaTUtdl9VM0tOS2dlZlVyWnVSc2JITHl4Q0RCbk5ZSVhzWkEzUFlkeW9GNUFyVDBqb2VycEtpNXhGa2NTemlyYk5maGxNbG9mdFQyQ1lSY1lWWEl0SkE3dnFSTnZHVmhpZ25EUk1BQzBBTl96b3h0aW5qV3RDemE3ejFGTU1WTVI3Zkp1S0RQc2cwWWV5dmM2OVRCT1lqbVFFZ2Z5V0tLSGdtQ3J5RDlLSUxRNGdDWdIB5wFBVV95cUxOa05UdWQxNWhROTYtWFV0UEY3VkxhaU55aFJJR3ZGemI2WXVUS3lEN2d6OTZoSzIxVC1Dc1FELVlJMU1HdE82eHVzcmkwOHJyb0VQZEdnRHJWNUV6RHpfSmN1cDgtUmF2c0kxQUlfX0lOdGNvMnNnM2RjU3I2elNQOEZxMmlGajJFVWxOZEJEME00N0dkeTZUMkZqdVowTFhveGVRWkdvclRYUlpXMHVQcGdEaE9hN0JOTjNaWWo1Y3hZUm1md3g4RDlaM1JTZUs4dVNmdmFlTnpIS1hablVtSzJwQ2hXd3M?oc=5",
+      "source": "Google News · Indian Markets",
+      "date": "2026-12-30",
+      "category": "Stocks",
+      "subcategory": "",
+      "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears - Rediff MoneyWiz",
+      "summary": "Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFQwOGtpTFR4NVhtYVNnaHZHTnE4Y0FTUEZTb1NVcnVEWXFDTDZCMmxPb01OM2J6YWZoV28wYWw5bWdFRTFvRGlJNnltcG5XeGdWbHYydldaaTg1ZXRkbWJXb0hqeVRtVU9EaW9jclFEZWtURkQtcW1NaFBkWGllbklrZVdkUWl4Q082Ym5iVWctaF9CbzhpaDRfMFVLZEk3eUN1bEYxclhSVjNMbWdHNVFUdFhxQnBz0gG-AUFVX3lxTE1KRE5sUk5rbjdNMFBoeG0yVF9lU3Bnak1reXNWZ081ckpTdldleEZwbFhjUkdmR3Vzb2lBMC00R2hWcGJsczRkNjFfa0UxVVlOUjBTdWp2eHppUHQ4S1FSVzlEWm5NV0drZkptR3hyY3J2UnFHbnRCWlBxYXBRTUpZN1NjVXFrQVJJbVBJZHktdXNSVnRmRmpwRVNrVXNUS2JnVVdXTzhvU3JHM3pYQV9wbHlZQjZiZEx5YkRNT0E?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-12-30",
       "category": "Stocks",
@@ -2991,6 +3057,17 @@
       "category": "India",
       "subcategory": "",
       "region": "India",
+      "kind": "news"
+    },
+    {
+      "title": "Driver dies after car bursts into flames on Sydney Harbour Bridge",
+      "summary": "Police have established a crime scene after the fire which caused traffic delays.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvgge4lgny2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "date": "2026-12-29",
+      "category": "Asia",
+      "subcategory": "",
+      "region": "Asia",
       "kind": "news"
     },
     {
@@ -3115,17 +3192,6 @@
       "kind": "news"
     },
     {
-      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-      "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment",
-      "date": "2026-12-29",
-      "category": "Entertainment",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
       "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
@@ -3162,17 +3228,6 @@
       "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
       "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the te",
       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
-      "source": "The Guardian Technology",
-      "date": "2026-12-29",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-      "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence . The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
       "source": "The Guardian Technology",
       "date": "2026-12-29",
       "category": "Technology",
@@ -3313,17 +3368,6 @@
       "kind": "news"
     },
     {
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 […]",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "source": "The Verge",
-      "date": "2026-12-29",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
       "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
       "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
@@ -3368,9 +3412,9 @@
       "kind": "news"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "source": "Wired",
       "date": "2026-12-29",
       "category": "Technology",
@@ -3544,9 +3588,9 @@
       "kind": "news"
     },
     {
-      "title": "North Korea Stole Record $7 Billion In Crypto In 2026, Claims South Korea - NDTV",
-      "summary": "North Korea Stole Record $7 Billion In Crypto In 2026, Claims South Korea NDTV",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUNaZENJSEEzV0o3cnd4WVFWV3lUYlRncTRMUm1IVzk5ZXVZeklHTFB0QXM1THpOSUNOdkNndjduWExlQ3ZSb2k5UGZ3T3BmcUNvUlN2aUtlUERkUWNlYmdxMk00V3otZ0Y5TEZyNTRiSHFZQmJQVWlqYk9WeE1RQ0JxaDgwYktVWXZFa1FhNFlTTzNYNkZkSDl2X05lZUFOYUVQYlVOUmRFaVhYVmJUUml30gG6AUFVX3lxTE9TUE9LRUU2QnE0Z2JaRU15ZGF6bHJrckhRY0xvaU9EVHFOTW1HLXVnRHhUQmI4TDVONXMxb2x1ZlpxVTk2Unktc3FtTFpLV1J1cXZZWXJneU1PN2dZdWNqUF8wa1oxMEdHREJvNHY1YjJISlQ3X2tfR1FOWHlmdWRjbXJ4SXlNd0hQalVzSWFqU3FuV3VTVVhlUXN6YXQxeXFTSWRWY2NidkhuWWtNUkZMWUptVFZDRmhDZw?oc=5",
+      "title": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards - Business Standard",
+      "summary": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDlaU3JVMGtuMVZLYW9YM3AwTWdsbmd2aHdHX1VRMkRMSWQxTGRTU2xhaDVBd0JadEV0Z3A1Q0VuMnUwMnV1RmRxNTVnSkpPeGtiZTMyZ1lCRm1heF9hUHFBRndvUkxORDRfWFFvQnIyN2Q2MXJxYjFTc3hEX0FEd0VBSmx2TldNSE9jQUM3WUZ5SGM0U3dFWnZnYUlPSnVjVkJ3MVZocmpyY3VkSGREUjY4RlBtUS1acjJxdlMtTFhDQ1hXMVI1TEtBQzFYR3hBREVtQTln0gHbAUFVX3lxTE1tWVVaTmZrZUVkdDlnc3NlLTBPMWpsaVF3UDdJMS1seWFQenlDSHY1NFdEUkhHbkQ3VEVjbFBPX2xOZnNDMHB5elU0WWF5YkZsWjR6UHNsb1d4UE9yUzZEWUNIalhNVTNjdnBiTldfY2lGbHJVMWJlNlNubE5sWW9RVzVDVVZKbXdEYThjc3pUZHF6R0JyRG9vUk96THhrc2hCcWltbE1MN2ZkcnczZW5odVpoLUFsWVY0N3dnZEVPLVg4MzBCMGZDaGZNeWZHWlRHQUxsaS1YQVBIUQ?oc=5",
       "source": "Google News · South Korea",
       "date": "2026-12-29",
       "category": "South Korea",
@@ -3566,9 +3610,9 @@
       "kind": "news"
     },
     {
-      "title": "South Korea records zero foreign adoptions in 2026 as government takes control of system - The Times of India",
-      "summary": "South Korea records zero foreign adoptions in 2026 as government takes control of system The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQX25UdWlOb3pVX0tFcWRaZFhZQWQzMzJCQ0NzeHEzYmJheXVpMmZfN0hYRU1mUEZzSlZOVzY5WmdQUW9KMExFN0RzUTd6dDQ4UWlsTHU5WjY4VEk0VE9kNkJHckxNRFg4R1YyWE9IRFg1elkyUEdxSXN2cjk2dzZmYVRKOFNNdjY1cnE3Sy1hbm5EWkhqaVYyaFFOT0hPeHBlT0NfSTF2QmpMSXVISWx1Q1ZPQ3lnMmtwNUh3RThfSjNuczk4a29sWFN1Z0E5UEs1d0xfUWNHOWkxLTNOanUyem4zbk03d1ZNeUNHTzJaT3ZQU1lYcGJENXhORjVPZ0nSAYQCQVVfeXFMTS05NFJUd1A2OGluOGhjU2g3UEs4YUNDSkpNZE1qY1N6dlVVTWhXOS1KMjUzWVNnaTlLa3NIa1BQcXJKZzBQYkVWc0FCTGNaWWxOelhuLWpvQ2xiSWtMRGktdmFNOEhCYl9xU2VyckgwTk5VR1NFeEFITW9OTWxxVEVhbDNYWkJEcXdST2hScWVfZFpvVjE0cXNIWkVyeUpQVm9XYlZSU0M3TGdyVFdlQlVFbllyZGdxWVVpYnMwT2lwRXlkdVY5VkFEVUVPdGtLT1NjdWhsb09WdGw4UVRGcUxtRXFRaFV1TE9aVXBWcFBQYXdIUDRlYThUYWRjNkJSZlFQalQ?oc=5",
+      "title": "North Korea Stole Record $7 Billion In Crypto In 2026, Claims South Korea - NDTV",
+      "summary": "North Korea Stole Record $7 Billion In Crypto In 2026, Claims South Korea NDTV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUNaZENJSEEzV0o3cnd4WVFWV3lUYlRncTRMUm1IVzk5ZXVZeklHTFB0QXM1THpOSUNOdkNndjduWExlQ3ZSb2k5UGZ3T3BmcUNvUlN2aUtlUERkUWNlYmdxMk00V3otZ0Y5TEZyNTRiSHFZQmJQVWlqYk9WeE1RQ0JxaDgwYktVWXZFa1FhNFlTTzNYNkZkSDl2X05lZUFOYUVQYlVOUmRFaVhYVmJUUml30gG6AUFVX3lxTE9TUE9LRUU2QnE0Z2JaRU15ZGF6bHJrckhRY0xvaU9EVHFOTW1HLXVnRHhUQmI4TDVONXMxb2x1ZlpxVTk2Unktc3FtTFpLV1J1cXZZWXJneU1PN2dZdWNqUF8wa1oxMEdHREJvNHY1YjJISlQ3X2tfR1FOWHlmdWRjbXJ4SXlNd0hQalVzSWFqU3FuV3VTVVhlUXN6YXQxeXFTSWRWY2NidkhuWWtNUkZMWUptVFZDRmhDZw?oc=5",
       "source": "Google News · South Korea",
       "date": "2026-12-29",
       "category": "South Korea",
@@ -3577,14 +3621,14 @@
       "kind": "news"
     },
     {
-      "title": "14 Grants Worth $37K Fund Massachusetts School Climate Work - Environment+Energy Leader",
-      "summary": "14 Grants Worth $37K Fund Massachusetts School Climate Work Environment+Energy Leader",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1iNmJRVWpwYXNMVW80S0d6cFhrSTZ3THVvMVVudldZUmwweXVfdFJ0NWdTQjVJOVRWcjdOYUd3UWNLRTQ0bkRUQ2ZhMVBCSzdkQUw5LUE2aFRPWE0yanBYMUI1LWlWWXBwU1cwdHZyTVZzRFdVWXBLcEJCRG55Q1JnSnJsUnJDSDRENGpQaEo3M09Ed0JOLU1nZlI3a1phSE9BZ2lyREpSUUd0emVGd2M1UWNyeTA?oc=5",
-      "source": "Google News · Climate",
+      "title": "India news: Seven Naga men shot dead in Manipur - DW.com",
+      "summary": "India news: Seven Naga men shot dead in Manipur DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkc5a2NNaS12bTZHeVFWM0x1ZWgzZF9TTC1DaC14VXp3blNiekJUUEhxY1dWMDh0TUYzZnVQTFRTV215UF8zblZNVGpGUkltN1lTSW9mdnFMVjRBQVhYQmQtZnpGbWl0UlByVTRkSW45dDNsdlYxQ3hGYkcwZVU2X1VCMTYyejNQWlE?oc=5",
+      "source": "Google News · India",
       "date": "2026-12-29",
-      "category": "Climate",
-      "subcategory": "Climate",
-      "region": "Global",
+      "category": "India",
+      "subcategory": "India",
+      "region": "India",
       "kind": "news"
     },
     {
@@ -3918,9 +3962,9 @@
       "kind": "news"
     },
     {
-      "title": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today? - Kotak Neo",
-      "summary": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today? Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
+      "summary": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-12-29",
       "category": "Stocks",
@@ -3929,9 +3973,9 @@
       "kind": "news"
     },
     {
-      "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
-      "summary": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
+      "title": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today? - Kotak Neo",
+      "summary": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today? Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
       "source": "Google News · Indian Markets",
       "date": "2026-12-29",
       "category": "Stocks",
@@ -4204,6 +4248,17 @@
       "kind": "news"
     },
     {
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors - The Block",
+      "summary": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors The Block",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFA5WC11Ql81Vmd6WUk1dFlSNmRxU3JYY3FIaWtUdWg2aC1qU2ZOTWwzWGRiSFVOZURsaHNOd2tOZGhERkEzQ3dDTVlsV2F5eE12b2d3SDBWa2tsektUSlp4dEFqaUhhWU5FanpOMlJNb0lEay0wbVNobFRsV3NuQ05uYVBaV0N1YmJQanp0U1p2N1BmUTdQc0Y5eXp2aUZveUNz?oc=5",
+      "source": "Google News · South Korea",
+      "date": "2026-12-28",
+      "category": "South Korea",
+      "subcategory": "South Korea",
+      "region": "Asia",
+      "kind": "news"
+    },
+    {
       "title": "Dispatch: A Day In Tokyo With Casio And The Man Who Invented The G-Shock",
       "summary": "Going behind closed doors at Casio's R&D Lab, and revisiting horological history with the legendary Kikuo Ibe at the Toshio Kashio Memorial Museum of Invention.",
       "url": "https://www.hodinkee.com/articles/a-day-in-tokyo-with-g-shock-and-its-inventor",
@@ -4314,54 +4369,10 @@
       "kind": "news"
     },
     {
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "source": "Ars Technica",
-      "date": "2026-12-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "date": "2026-12-28",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "source": "NASA News",
-      "date": "2026-12-28",
-      "category": "Space",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
       "title": "What CMOs need to know about Nike’s new strategy: the brand is shifting global marketing resources to country-level teams - Revista Merca2.0",
       "summary": "What CMOs need to know about Nike’s new strategy: the brand is shifting global marketing resources to country-level teams Revista Merca2.0",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmNfOFpzbFQ3Z1puVzk0ZnJKa2RhbjA1am1LclJtOXJKWkdJR1NZSkRxNlpsRnEwNUhmVDlPZjh1VWtwR0liOGZRZkpNVndFeFFBdjdGSXJsUVJiN0N0ZmVsRGtlT3ZjckxVUEhNRzZOMk1kZkotaGx6YjVjWmRib0dWWDV1NTBNZlk2a1ZiSHM2QlZqdUZ5ZzdzdW5UOEt3OGRvOElMRVI5MVMyTE1DNU1fMWs3RXZ4Zk9sM3Nsb200SEhLVVFuWTlYamR5V0c0Q0N4NGd1YW51MzI5?oc=5",
       "source": "Google News · Marketing Strategy",
-      "date": "2026-12-28",
-      "category": "Marketing",
-      "subcategory": "",
-      "region": "Global",
-      "kind": "news"
-    },
-    {
-      "title": "Top 10 AI SEO agencies in Thailand for 2027 - Thaiger",
-      "summary": "Top 10 AI SEO agencies in Thailand for 2027 Thaiger",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3Z0dXBEaVZjZnRhVjRuS1ZpMjdBa1NWMmxWR3VGTnFMVHFfUzY1MkVlbFJmUGhvSFYtSEFhZW8ySzBGZzhYbE1TNXNBalAzbnlzWmU1QklEemxwNHRpYzFXNmV0bTFmOTZGeEZDVkFTTmQwYk1BMHlPdUE5b3doamEwZ21WNi1qSmx2Sw?oc=5",
-      "source": "Google News · Digital Marketing",
       "date": "2026-12-28",
       "category": "Marketing",
       "subcategory": "",
@@ -4608,17 +4619,6 @@
       "category": "India",
       "subcategory": "",
       "region": "India",
-      "kind": "news"
-    },
-    {
-      "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-      "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-      "source": "The Guardian Technology",
-      "date": "2026-12-27",
-      "category": "Technology",
-      "subcategory": "",
-      "region": "Global",
       "kind": "news"
     }
   ],
